@@ -19,18 +19,18 @@
 <hr>
 <h2>Índice</h2>
 <ol>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#1-introducci%C3%B3n">Introducción</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#2-alcance">Alcance</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#3-componentes-bajo-prueba">Componentes bajo prueba</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#4-estrategia-de-pruebas-unitarias">Estrategia de pruebas unitarias</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#5-casos-de-prueba-planificados">Casos de prueba planificados</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#6-herramientas">Herramientas</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#7-entorno-de-pruebas">Entorno de pruebas</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#8-criterios-de-aceptaci%C3%B3n">Criterios de aceptación</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#9-m%C3%A9tricas">Métricas</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#10-riesgos">Riesgos</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#11-cronograma">Cronograma</a></li>
-<li><a href="https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#12-responsables">Responsables</a></li>
+<li><a href="">Introducción</a></li>
+<li><a href="">Alcance</a></li>
+<li><a href="">Componentes bajo prueba</a></li>
+<li><a href="">Estrategia de pruebas unitarias</a></li>
+<li><a href="">Casos de prueba planificados</a></li>
+<li><a href="">Herramientas</a></li>
+<li><a href="">Entorno de pruebas</a></li>
+<li><a href="">Criterios de aceptación</a></li>
+<li><a href="">Métricas</a></li>
+<li><a href="">Riesgos</a></li>
+<li><a href="">Cronograma</a></li>
+<li><a href="">Responsables</a></li>
 </ol>
 <hr>
 <h2>1. Introducción</h2>
@@ -77,18 +77,18 @@ RF | Requisito Funcional
 
 ## Índice
 
-1. [[Introducción](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#1-introducci%C3%B3n)](#1-introducción)  
-2. [[Alcance](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#2-alcance)](#2-alcance)  
-3. [[Componentes bajo prueba](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#3-componentes-bajo-prueba)](#3-componentes-bajo-prueba)  
-4. [[Estrategia de pruebas unitarias](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#4-estrategia-de-pruebas-unitarias)](#4-estrategia-de-pruebas-unitarias)  
-5. [[Casos de prueba planificados](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#5-casos-de-prueba-planificados)](#5-casos-de-prueba-planificados)  
-6. [[Herramientas](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#6-herramientas)](#6-herramientas)  
-7. [[Entorno de pruebas](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#7-entorno-de-pruebas)](#7-entorno-de-pruebas)  
-8. [[Criterios de aceptación](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#8-criterios-de-aceptaci%C3%B3n)](#8-criterios-de-aceptación)  
-9. [[Métricas](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#9-m%C3%A9tricas)](#9-métricas)  
-10. [[Riesgos](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#10-riesgos)](#10-riesgos)  
-11. [[Cronograma](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#11-cronograma)](#11-cronograma)  
-12. [[Responsables](https://claude.ai/chat/53e4f357-6c06-4a32-abd2-79b02f0c62f4#12-responsables)](#12-responsables)  
+1. [[Introducción]()](#1-introducción)  
+2. [[Alcance]()](#2-alcance)  
+3. [[Componentes bajo prueba]()](#3-componentes-bajo-prueba)  
+4. [[Estrategia de pruebas unitarias]()](#4-estrategia-de-pruebas-unitarias)  
+5. [[Casos de prueba planificados]()](#5-casos-de-prueba-planificados)  
+6. [[Herramientas]()](#6-herramientas)  
+7. [[Entorno de pruebas]()](#7-entorno-de-pruebas)  
+8. [[Criterios de aceptación]()](#8-criterios-de-aceptación)  
+9. [[Métricas]()](#9-métricas)  
+10. [[Riesgos]()](#10-riesgos)  
+11. [[Cronograma]()](#11-cronograma)  
+12. [[Responsables]()](#12-responsables)  
 
 ---
 
