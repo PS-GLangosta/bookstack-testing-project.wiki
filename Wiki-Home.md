@@ -26,7 +26,9 @@
 <ul>
 <li><a href="">Repositorio del proyecto</a></li>
 <li><a href="">Presentación del producto (GitHub Pages)</a></li>
-<li><a href="">Tablero Kanban (GitHub Projects)</a></li>
+<li><a href="https://github.com/orgs/PS-GLangosta/projects/1/views/1" target="_blank" rel="noopener noreferrer">
+  Tablero Kanban
+</a></li>
 <li><a href="https://github.com/BookStackApp/BookStack">Repositorio oficial BookStack</a></li>
 </ul>
 <hr>
