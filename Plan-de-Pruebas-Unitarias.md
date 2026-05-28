@@ -54,7 +54,7 @@ Queda fuera de este plan: pruebas de integración, de sistema, de aceptación, p
 ### 1.4 Referencias
 
 - Repositorio oficial BookStack: https://github.com/BookStackApp/BookStack
-- Documentación de desarrollo: https://www.bookstackapp.com/docs/development/
+- Documentación de desarrollo: https://www.bookstackapp.com/docs/
 - PHPUnit: https://phpunit.de/
 - Laravel Testing: https://laravel.com/docs/testing
 - IEEE 29119 – Estándar para pruebas de software
