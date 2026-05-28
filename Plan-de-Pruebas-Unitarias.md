@@ -18,48 +18,6 @@
 <strong>Fecha:</strong> Mayo 2026</p>
 <hr>
 
-<hr>
-<h2>1. Introducción</h2>
-<h3>1.1 Propósito</h3>
-<p>Este documento define el plan de pruebas unitarias para el sistema <strong>BookStack</strong>, una plataforma de documentación y base de conocimiento autoalojada, desarrollada con PHP y el framework Laravel. El plan forma parte del proceso de evaluación técnica requerido para el Hito 1 del proyecto final de la asignatura Pruebas de Software.</p>
-<p>Las pruebas unitarias tienen como objetivo verificar el correcto funcionamiento de los componentes individuales del sistema de manera aislada, sin dependencias externas, asegurando que cada unidad de código se comporte de acuerdo con su especificación.</p>
-<h3>1.2 Alcance del documento</h3>
-<p>Este plan cubre:</p>
-<ul>
-<li>Identificación de componentes críticos a probar.</li>
-<li>Diseño de casos de prueba unitaria.</li>
-<li>Definición de herramientas, entorno y criterios de aceptación.</li>
-<li>Métricas de cobertura mínima esperada.</li>
-</ul>
-<p>Queda fuera de este plan: pruebas de integración, de sistema, de aceptación, pruebas de rendimiento y pruebas de seguridad avanzada (cubiertos en hitos posteriores).</p>
-<h3>1.3 Glosario</h3>
-
-Término | Definición
--- | --
-SUT | System Under Test – sistema bajo prueba
-PHPUnit | Framework de pruebas unitarias para PHP
-Cobertura de código | Porcentaje de líneas/ramas ejecutadas durante las pruebas
-Mock | Objeto simulado que reemplaza dependencias reales en pruebas unitarias
-Laravel | Framework PHP sobre el que está construido BookStack
-Facade | Patrón de diseño de Laravel para acceso estático a servicios del contenedor
-RF | Requisito Funcional
-
-
-<hr>
-<p><em>Documento elaborado en el marco de la asignatura Pruebas de Software – UNSA 2026.</em><br>
-<em>Versión 1.0 – Sprint 1 – Hito 1</em></p></body></html><!--EndFragment-->
-</body>
-</html># Plan de Pruebas Unitarias – BookStack
-
-**Proyecto:** Evaluación y pruebas de software sobre BookStack  
-**Asignatura:** Pruebas de Software  
-**Integrantes:** Joe Flores · Mauricio Zegarra · Cielo Meza · Rommel Chambi · Jeremy Perez · Ower Lopez  
-**Docente:** Ing. Robert Edison Arisaca Mamani  
-**Universidad:** UNSA – Facultad de Producción y Servicios  
-**Sprint:** 1 | **Hito:** 1  
-**Fecha:** Mayo 2026  
-
----
 
 ---
 
