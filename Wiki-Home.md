@@ -24,9 +24,9 @@
 <hr>
 <h2> Recursos principales</h2>
 <ul>
-<li><a href="https://claude.ai/README.md">Repositorio del proyecto</a></li>
-<li><a href="https://tu-usuario.github.io/bookstack-testing-project/">Presentación del producto (GitHub Pages)</a></li>
-<li><a href="https://claude.ai/projects/">Tablero Kanban (GitHub Projects)</a></li>
+<li><a href="">Repositorio del proyecto</a></li>
+<li><a href="">Presentación del producto (GitHub Pages)</a></li>
+<li><a href="">Tablero Kanban (GitHub Projects)</a></li>
 <li><a href="https://github.com/BookStackApp/BookStack">Repositorio oficial BookStack</a></li>
 </ul>
 <hr>
