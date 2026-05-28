@@ -3,7 +3,15 @@
 <!--StartFragment--><html><head></head><body><h1>Plan de Pruebas Unitarias – BookStack</h1>
 <p><strong>Proyecto:</strong> Evaluación y pruebas de software sobre BookStack<br>
 <strong>Asignatura:</strong> Pruebas de Software<br>
-<strong>Integrantes:</strong> Joe Flores · Mauricio Zegarra · Cielo Meza · Rommel Chambi · Jeremy Perez · Ower Lopez<br>
+<strong>Integrantes:</strong>
+<ul>
+  <li>Chambi Velasquez Rommel Abraham</li>
+  <li>Flores Choquehuanca Joe Daniel</li>
+  <li>Lopez Arela Ower Frank</li>
+  <li>Meza Vizcarra Cielo Cristal</li>
+  <li>Perez Huamani Jeremy Joshua</li>
+  <li>Zegarra Puma Mauricio Eduardo</li>
+</ul>
 <strong>Docente:</strong> Ing. Robert Edison Arisaca Mamani<br>
 <strong>Universidad:</strong> UNSA – Facultad de Producción y Servicios<br>
 <strong>Sprint:</strong> 1 | <strong>Hito:</strong> 1<br>
