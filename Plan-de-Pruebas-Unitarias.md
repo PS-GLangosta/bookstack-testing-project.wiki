@@ -17,21 +17,7 @@
 <strong>Sprint:</strong> 1 | <strong>Hito:</strong> 1<br>
 <strong>Fecha:</strong> Mayo 2026</p>
 <hr>
-<h2>Índice</h2>
-<ol>
-<li><a href="">Introducción</a></li>
-<li><a href="">Alcance</a></li>
-<li><a href="">Componentes bajo prueba</a></li>
-<li><a href="">Estrategia de pruebas unitarias</a></li>
-<li><a href="">Casos de prueba planificados</a></li>
-<li><a href="">Herramientas</a></li>
-<li><a href="">Entorno de pruebas</a></li>
-<li><a href="">Criterios de aceptación</a></li>
-<li><a href="">Métricas</a></li>
-<li><a href="">Riesgos</a></li>
-<li><a href="">Cronograma</a></li>
-<li><a href="">Responsables</a></li>
-</ol>
+
 <hr>
 <h2>1. Introducción</h2>
 <h3>1.1 Propósito</h3>
@@ -74,21 +60,6 @@ RF | Requisito Funcional
 **Fecha:** Mayo 2026  
 
 ---
-
-## Índice
-
-1. [[Introducción]()](#1-introducción)  
-2. [[Alcance]()](#2-alcance)  
-3. [[Componentes bajo prueba]()](#3-componentes-bajo-prueba)  
-4. [[Estrategia de pruebas unitarias]()](#4-estrategia-de-pruebas-unitarias)  
-5. [[Casos de prueba planificados]()](#5-casos-de-prueba-planificados)  
-6. [[Herramientas]()](#6-herramientas)  
-7. [[Entorno de pruebas]()](#7-entorno-de-pruebas)  
-8. [[Criterios de aceptación]()](#8-criterios-de-aceptación)  
-9. [[Métricas]()](#9-métricas)  
-10. [[Riesgos]()](#10-riesgos)  
-11. [[Cronograma]()](#11-cronograma)  
-12. [[Responsables]()](#12-responsables)  
 
 ---
 
