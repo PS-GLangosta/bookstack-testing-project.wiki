@@ -26,8 +26,8 @@
 
 | Versión | Autor(es) | Descripción | Fecha |
 |---|---|---|---|
-| 1.0 | Equipo Langosta | Versión inicial del plan de pruebas unitarias para el Hito 2 | 09/06/2026 |
-| 1.1 | Equipo Langosta | Ajuste de componentes reales detectados en BookStack, actualización de cobertura mínima y entorno de pruebas | 10/06/2026 |
+| 1.0 | Equipo Langosta | Versión inicial del plan de pruebas unitarias para el Hito 2 | 07/06/2026 |
+| 1.1 | Equipo Langosta | Ajuste de componentes reales detectados en BookStack, actualización de cobertura mínima y entorno de pruebas | 08/06/2026 |
 
 ---
 
