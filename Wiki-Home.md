@@ -8,22 +8,22 @@ Bienvenido a la documentación técnica del proyecto de Pruebas de Software sobr
 **Equipo:** Langosta – UNSA  
 
 ---
-
-## Hito 1 – Sprint 1
-
-- [[Plan de Pruebas Unitarias]]
-
----
-
-## Hito 2 – Sprint 2
-
-- [[Plan de Pruebas Unitarias – Hito 2]]
-- [[Informe de Pruebas Unitarias y Cobertura]]
-- [[Diseño de Casos de Pruebas Funcionales]]
-- [[Informe de Ejecución de Casos de Pruebas Funcionales]]
-- [[Plan de Pruebas de Integración]]
-- [[Evidencias CI-CD – GitHub Actions]]
-
+ 
+## Páginas de la Wiki
+ 
+### Documentación del sistema
+- [[Requisitos-del-Sistema]] — Requisitos funcionales (RF) y no funcionales (RNF) de BookStack
+### Sprint 1 – Hito 1
+- [[Plan-de-Pruebas-Unitarias]] — Estrategia, casos de prueba y criterios para pruebas unitarias
+### Sprint 2 – Hito 2
+- [[Plan-de-Pruebas-de-Integracion]] — Puntos de integración, casos y estrategia
+- [[Informe-de-Pruebas-Unitarias]] — Resultados, cobertura y defectos de pruebas unitarias
+- [[Informe-de-Pruebas-de-Integracion]] — Resultados, pipeline CI/CD y defectos de integración
+### Sprints 3–4 – Hito 3
+- [[Plan-de-Pruebas-de-Sistema]] — Flujos de sistema y casos extremo a extremo
+- [[Plan-de-Pruebas-de-Aceptacion]] — Escenarios UAT por rol de usuario
+- [[Informe-de-Pruebas-de-Sistema]] — Resultados y métricas consolidadas
+- [[Informe-de-Pruebas-de-Aceptacion]] — Veredicto UAT y recomendaciones
 ---
 
 ## Recursos del proyecto
