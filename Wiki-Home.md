@@ -1,53 +1,47 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Wiki – BookStack Testing Project</h1>
-<p>Bienvenido a la documentación técnica del proyecto de <strong>Pruebas de Software sobre BookStack</strong>.</p>
-<p><strong>Integrantes:</strong> Flores · Zegarra · Meza · Chambi · Perez · Lopez · <strong>Universidad:</strong> UNSA · <strong>Docente:</strong> Ing. Robert Edison Arisaca Mamani</p>
-<hr>
-<h2> Páginas de la Wiki</h2>
-<h3>Sprint 1 – Hito 1</h3>
-<ul>
-<li> [[Plan de Pruebas Unitarias]] — Estrategia, casos y criterios de las pruebas unitarias</li>
-</ul>
-<h3>Sprint 2 – Hito 2 <em>(próximamente)</em></h3>
-<ul>
-<li> Informe de Pruebas Unitarias</li>
-<li> Plan de Pruebas de Integración</li>
-<li> Configuración de CI/CD con GitHub Actions</li>
-</ul>
-<h3>Sprints 3–4 – Hito 3 <em>(próximamente)</em></h3>
-<ul>
-<li> Plan de Pruebas de Sistema</li>
-<li> Plan de Pruebas de Aceptación</li>
-<li> Documentación técnica final del proceso</li>
-</ul>
-<hr>
-<h2> Recursos principales</h2>
-<ul>
-<li><a href="">Repositorio del proyecto</a></li>
-<li><a href="">Presentación del producto (GitHub Pages)</a></li>
-<li><a href="https://github.com/orgs/PS-GLangosta/projects/1/views/1" target="_blank" rel="noopener noreferrer">
-  Tablero Kanban
-</a></li>
-<li><a href="https://github.com/BookStackApp/BookStack">Repositorio oficial BookStack</a></li>
-</ul>
-<hr>
-<h2> Equipo</h2>
+# Wiki – BookStack Testing Project
 
-Nombre | Rol
--- | --
-Joe Daniel Flores Choquehuenca | Test Leader
-Mauricio Eduardo Zegarra Puma | Test Architect
-Cielo Cristal Meza Vizcarra | Test Analyst
-Rommel Abraham Chambi Velasquez | Test Analyst
-Jeremy Joshua Perez Huamani | Test Analyst
-Ower Frank Lopez Arela | Test Designer
+Bienvenido a la documentación técnica del proyecto de Pruebas de Software sobre BookStack.
 
-</body></html><!--EndFragment-->
-</body>
-</html># Wiki – BookStack Testing Project
+**Proyecto:** Evaluación de pruebas sobre BookStack  
+**Asignatura:** Pruebas de Software  
+**Docente:** Ing. Robert Edison Arisaca Mamani  
+**Equipo:** Langosta – UNSA  
 
-Bienvenido a la documentación técnica del proyecto de **Pruebas de Software sobre BookStack**.
+---
 
-**Integrantes:** Flores · Zegarra · Meza · Chambi · Perez · Lopez · **Universidad:** UNSA · **Docente:** Ing. Robert Edison Arisaca Mamani
+## Hito 1 – Sprint 1
 
+- [[Plan de Pruebas Unitarias]]
+
+---
+
+## Hito 2 – Sprint 2
+
+- [[Plan de Pruebas Unitarias – Hito 2]]
+- [[Informe de Pruebas Unitarias y Cobertura]]
+- [[Diseño de Casos de Pruebas Funcionales]]
+- [[Informe de Ejecución de Casos de Pruebas Funcionales]]
+- [[Plan de Pruebas de Integración]]
+- [[Evidencias CI-CD – GitHub Actions]]
+
+---
+
+## Recursos del proyecto
+
+- [Repositorio del proyecto](https://github.com/PS-GLangosta/bookstack-testing-project)
+- [Tablero Kanban](https://github.com/orgs/PS-GLangosta/projects/1/views/1)
+- [Repositorio oficial BookStack](https://github.com/BookStackApp/BookStack)
+- [Documentación oficial BookStack](https://www.bookstackapp.com/docs/)
+
+---
+
+## Equipo
+
+| Nombre | Rol |
+|---|---|
+| Joe Daniel Flores Choquehuenca | Test Leader |
+| Mauricio Eduardo Zegarra Puma | Test Architect |
+| Cielo Cristal Meza Vizcarra | Test Analyst |
+| Rommel Abraham Chambi Velasquez | Test Analyst |
+| Jeremy Joshua Perez Huamani | Test Analyst |
+| Ower Frank Lopez Arela | Test Designer |
