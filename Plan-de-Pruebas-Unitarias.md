@@ -202,11 +202,21 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 
 | ID | Descripción | Entrada | Salida esperada | Prioridad |
 |----|-------------|---------|-----------------|-----------|
-| UT-PG-01 | Crear página con contenido HTML válido | `name`, `html`, `chapter_id` | Página creada con revisión inicial | ALTA |
-| UT-PG-02 | Actualizar página crea revisión histórica | Nuevo contenido | Revisión anterior preservada | ALTA |
-| UT-PG-03 | Restaurar revisión anterior | `revision_id` | Página vuelve al estado previo | ALTA |
-| UT-PG-04 | Exportar página a texto plano | Página con HTML | Texto plano sin etiquetas | MEDIA |
-| UT-PG-05 | Página en borrador no visible al público | `draft = true` | No retornada en listados públicos | ALTA |
+| UT-PG-01 | Crear página como borrador dentro de un libro | Usuario editor autenticado, `book_id` | Página creada como borrador, asociada al libro correcto y con usuario creador/asignado | ALTA |
+| UT-PG-02 | Publicar borrador genera revisión inicial | Borrador existente, `name`, `html` válido | Página publicada con `draft = false`, contenido guardado y revisión inicial creada | ALTA |
+| UT-PG-03 | Actualizar página publicada crea revisión histórica | Página publicada, nuevo `html`, `summary` opcional | Página actualizada, contador de revisiones incrementado y revisión anterior preservada | ALTA |
+| UT-PG-04 | Restaurar revisión anterior | Página con varias revisiones, `revision_id` válido | Página vuelve al contenido de la revisión seleccionada y se registra nueva revisión de restauración | ALTA |
+| UT-PG-05 | Restaurar revisión inexistente o no relacionada | Página existente, `revision_id` inválido | Restauración rechazada y contenido actual de la página sin cambios | ALTA |
+| UT-PG-06 | Exportar página a texto plano | Página publicada con contenido HTML | Texto plano generado sin etiquetas HTML como `<p>`, `<strong>` o `<script>` | MEDIA |
+| UT-PG-07 | Exportar página con contenido potencialmente inseguro | Página con HTML que contiene etiquetas peligrosas o script | Contenido exportado sin scripts ejecutables ni etiquetas HTML peligrosas | ALTA |
+| UT-PG-08 | Página en borrador no visible como contenido publicado | Página con `draft = true` | No retornada en listados públicos ni visible para usuarios no autorizados | ALTA |
+| UT-PG-09 | Página publicada visible para usuarios con permisos | Página con `draft = false` y permisos de lectura | Retornada en el listado del libro para usuarios autorizados | ALTA |
+| UT-PG-10 | Borrador de un usuario no visible para otro usuario | Usuario A crea borrador, Usuario B consulta el libro | Usuario B no visualiza el borrador creado por Usuario A | ALTA |
+| UT-PG-11 | Actualizar página con contenido vacío válido | Página publicada, `html = ''` | Página actualizada sin errores, contenido vacío controlado y revisión registrada si corresponde | MEDIA |
+| UT-PG-12 | Actualizar página con caracteres especiales | Página publicada, contenido con `áéíóú`, `ñ`, símbolos y caracteres escapables | Contenido conservado o escapado correctamente según la lógica de BookStack | MEDIA |
+| UT-PG-13 | Usuario sin permisos no puede actualizar o publicar página | Usuario sin permisos de edición, página existente | Operación rechazada y página sin cambios en base de datos | ALTA |
+| UT-PG-14 | Publicar actualización elimina borradores temporales | Página publicada con borrador de edición previo | Borradores temporales del usuario eliminados tras guardar la actualización oficial | MEDIA |
+| UT-PG-15 | Actualización con resumen registra trazabilidad | Página publicada, mismo contenido, `summary` informado | Revisión o historial registrado con el resumen proporcionado | MEDIA |
 
 ### 5.4 PermissionService
 
