@@ -175,6 +175,39 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 - Servicios de correo y notificaciones.
 
 ---
+### 4.5 Dependencias Externas y Estrategia de Aislamiento
+
+Durante el análisis de los módulos asignados al equipo se identificaron diversas dependencias externas que, en un enfoque de pruebas unitarias puras, podrían ser reemplazadas mediante mocks o stubs para aislar completamente la lógica de negocio.
+
+Entre las dependencias identificadas se encuentran:
+
+- Acceso a base de datos mediante Eloquent y Query Builder.
+- Repositorios de entidades.
+- Servicios de actividad y auditoría.
+- Servicios de generación de slugs.
+- Componentes de permisos y autorización.
+- Objetos Request de Laravel.
+- Servicios de exportación de contenido.
+- Componentes de ordenamiento y resolución de referencias.
+
+En proyectos Laravel, estas dependencias suelen simularse mediante herramientas como PHPUnit Mocks o Mockery para evitar efectos secundarios durante la ejecución de pruebas unitarias.
+
+Sin embargo, para el presente proyecto se optó principalmente por una estrategia de pruebas de integración utilizando el entorno de pruebas de Laravel, base de datos de testing y transacciones automáticas (`DatabaseTransactions`). Esta decisión permitió validar el comportamiento real de modelos, repositorios, consultas y controladores, reduciendo el riesgo de falsos positivos asociados a configuraciones incorrectas de mocks.
+
+Las clases sin dependencias externas, como estructuras de datos y objetos de valor, fueron evaluadas mediante pruebas unitarias puras utilizando `PHPUnit\Framework\TestCase`.
+
+#### Resumen de dependencias identificadas
+
+| Capa | Dependencias principales |
+|--------|-------------------------|
+| Repositorios | Base de datos, Activity Logger, Slug Generator |
+| Queries | Permission Applicator, Eloquent Builder |
+| Controladores Web | Repositorios, Queries, Request |
+| Controladores API | Repositorios, Request |
+| Exportaciones | Export Formatter, Queries, Permisos |
+| Sorting | Database Manager, Activity Logger |
+| Referencias | Modelos Eloquent, Url Generator |
+| Modelos y Value Objects | Sin dependencias relevantes o mínimas |
 
 ## 5. Casos de prueba planificados
 ### 5.1 BookService
