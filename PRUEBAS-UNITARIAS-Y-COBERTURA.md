@@ -316,20 +316,30 @@ Tests: 31, Assertions: 56, PHPUnit Deprecations: 35.
 **Archivo creado:** `tests/Unit/PageServiceTest.php`
 **Issue:** #16
 
-| ID       | Descripción                                                       | Resultado |
-| -------- | ----------------------------------------------------------------- | --------- |
-| UT-PG-01 | Crear página con HTML válido genera revisión inicial              | ✅ PASS    |
-| UT-PG-02 | Actualizar página crea revisión histórica preservando la anterior | ✅ PASS    |
-| UT-PG-03 | Restaurar revisión anterior vuelve el contenido al estado previo  | ✅ PASS    |
-| UT-PG-04 | Exportar página a texto plano elimina etiquetas HTML              | ✅ PASS    |
-| UT-PG-05 | Página en borrador no visible como página publicada               | ✅ PASS    |
+| ID       | Descripción                                                               | Resultado |
+| -------- | ------------------------------------------------------------------------- | --------- |
+| UT-PG-01 | Crear página con HTML válido genera revisión inicial                      | ✅ PASS    |
+| UT-PG-02 | Actualizar página crea revisión histórica preservando la anterior         | ✅ PASS    |
+| UT-PG-03 | Restaurar revisión anterior vuelve el contenido al estado previo          | ✅ PASS    |
+| UT-PG-04 | Exportar página a texto plano elimina etiquetas HTML                      | ✅ PASS    |
+| UT-PG-05 | Página en borrador no visible como página publicada                       | ✅ PASS    |
+| UT-PG-06 | Restaurar revisión inexistente no modifica la página                      | ✅ PASS    |
+| UT-PG-07 | Exportar página con contenido inseguro no expone scripts ejecutables      | ✅ PASS    |
+| UT-PG-08 | Página publicada aparece correctamente como contenido publicado            | ✅ PASS    |
+| UT-PG-09 | Borrador de un usuario no aparece como página publicada para otro usuario | ✅ PASS    |
+| UT-PG-10 | Actualizar página con HTML vacío se procesa como operación válida          | ✅ PASS    |
+| UT-PG-11 | Actualizar página con caracteres especiales conserva el contenido esperado | ✅ PASS    |
+| UT-PG-12 | Exportar página con caracteres especiales conserva el texto plano          | ✅ PASS    |
+| UT-PG-13 | Usuario sin permisos no debe actualizar una página                        | ✅ PASS    |
+| UT-PG-14 | Publicar actualización elimina borradores temporales de edición           | ✅ PASS    |
+| UT-PG-15 | Actualización con resumen registra trazabilidad en la revisión            | ✅ PASS    |
 
 **Resultado de ejecución:**
 
 ```text
 php artisan test tests/Unit/PageServiceTest.php
 
-Tests: 5 passed
+Tests: 15 passed
 ```
 
 ---
