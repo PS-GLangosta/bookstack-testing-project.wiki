@@ -257,12 +257,270 @@ Durante la configuración inicial del entorno se presentaron incidencias técnic
 
 Estas incidencias no corresponden a defectos funcionales de BookStack, sino a problemas de configuración del entorno local de pruebas.
 
-## 8. Conclusiones
 
-La ejecución de pruebas unitarias existentes del repositorio BookStack permitió validar correctamente el entorno local de pruebas configurado para el Hito 2. Luego de instalar y configurar PHP, Composer, extensiones requeridas, MariaDB en Docker y Xdebug, la suite `tests\\Unit` se ejecutó satisfactoriamente.
+## 8. Pruebas unitarias implementadas por el equipo — Hito 2
 
-El resultado final fue de 56 pruebas ejecutadas y 148 aserciones, sin errores ni fallos. Además, se obtuvo un reporte de cobertura con Xdebug 3.5.3, alcanzando una cobertura global de 9.77% en líneas de código.
+Esta sección documenta las pruebas unitarias desarrolladas por el equipo durante el Sprint 2, adicionales a la línea base ejecutada en la sección anterior. Estas pruebas amplían la cobertura sobre módulos específicos de la lógica de negocio de BookStack.
 
-La cobertura global obtenida debe interpretarse como una línea base inicial, debido a que las pruebas ejecutadas corresponden a la suite unitaria existente del repositorio original y no cubren la totalidad del sistema BookStack. Sin embargo, las clases directamente evaluadas presentan porcentajes de cobertura altos, como `OidcIdToken`, `IpFormatter` y `PageIncludeParser`.
+### 8.1 Ower Frank Lopez Arela — SlugService y SearchService (#14)
 
-Finalmente, este informe servirá como punto de partida para que el equipo pueda incorporar pruebas unitarias propias sobre componentes seleccionados, comparar resultados y mejorar progresivamente la cobertura del proyecto.
+**Archivo creado:** `tests/Unit/Entities/SlugGeneratorTest.php`
+**Branch:** `test/issue-9-slug-search-unit-tests`
+**Issue:** #14
+
+| ID        | Descripción                                       | Resultado |
+| --------- | ------------------------------------------------- | --------- |
+| UT-SLG-01 | Genera slug desde nombre ASCII estándar           | ✅ PASS    |
+| UT-SLG-02 | Translitera caracteres multibyte latin            | ✅ PASS    |
+| UT-SLG-03 | Translitera caracteres cirílicos                  | ✅ PASS    |
+| UT-SLG-04 | Elimina caracteres especiales del slug            | ✅ PASS    |
+| UT-SLG-05 | Elimina diacríticos y puntuación combinados       | ✅ PASS    |
+| UT-SLG-06 | Cadena vacía produce fallback MD5 de 5 caracteres | ✅ PASS    |
+| UT-SLG-07 | Símbolos solamente activa fallback MD5            | ✅ PASS    |
+| UT-SLG-08 | Colisión de slug agrega sufijo aleatorio          | ✅ PASS    |
+| UT-SLG-09 | BookChild slug aislado por libro padre            | ✅ PASS    |
+| UT-SLG-10 | Modelo persistido no colisiona consigo mismo      | ✅ PASS    |
+| UT-SLG-11 | Cadena de 200 chars se evalúa para límite         | ✅ PASS    |
+
+**SearchService — clases cubiertas:**
+
+| Clase                    | Tests | Resultado |
+| ------------------------ | ----- | --------- |
+| `SearchOptionsParsing`   | 6     | ✅ PASS    |
+| `SearchResultsFormatter` | 8     | ✅ PASS    |
+| `SearchTextTokenizer`    | 6     | ✅ PASS    |
+
+**Resultado de ejecución:**
+
+```text
+php artisan test --testdox
+
+...............................                                   31 / 31 (100%)
+
+Time: 00:01.010, Memory: 52.00 MB
+
+OK, but there were issues!
+Tests: 31, Assertions: 56, PHPUnit Deprecations: 35.
+```
+
+**Hallazgos técnicos de Ower:**
+
+* **HT-04a:** La cadena vacía no lanza excepción como estaba diseñado; en su lugar genera un hash MD5 de 5 caracteres como fallback. Los tests verifican el comportamiento real del código.
+* **HT-04b:** `SlugGenerator` no trunca nativamente a 191 caracteres. El límite de evaluación existe pero el truncado no está implementado de forma automática.
+* Para UT-SLG-08 se aplicó `DatabaseTransactions` con MySQL local (Hallazgo IT-ENV-01), ya que la colisión de slugs requiere persistencia real en BD.
+
+---
+
+### 8.2 Jeremy Joshua Perez Huamani — PageService (#16)
+
+**Archivo creado:** `tests/Unit/PageServiceTest.php`
+**Issue:** #16
+
+| ID       | Descripción                                                       | Resultado |
+| -------- | ----------------------------------------------------------------- | --------- |
+| UT-PG-01 | Crear página con HTML válido genera revisión inicial              | ✅ PASS    |
+| UT-PG-02 | Actualizar página crea revisión histórica preservando la anterior | ✅ PASS    |
+| UT-PG-03 | Restaurar revisión anterior vuelve el contenido al estado previo  | ✅ PASS    |
+| UT-PG-04 | Exportar página a texto plano elimina etiquetas HTML              | ✅ PASS    |
+| UT-PG-05 | Página en borrador no visible como página publicada               | ✅ PASS    |
+
+**Resultado de ejecución:**
+
+```text
+php artisan test tests/Unit/PageServiceTest.php
+
+Tests: 5 passed
+```
+
+---
+
+### 8.3 Rommel Abraham Chambi Velasquez — BookService y ChapterService (#15)
+
+**Archivos implementados:** `BookServiceTest.php` / `ChapterServiceTest.php`
+**Issue:** #15
+
+| ID       | Descripción                                                  | Resultado |
+| -------- | ------------------------------------------------------------ | --------- |
+| UT-BK-01 | Crear libro con datos válidos retorna objeto Book persistido | ✅ PASS    |
+| UT-BK-02 | Crear libro sin nombre lanza error de validación             | ✅ PASS    |
+| UT-BK-03 | Actualizar nombre de libro existente                         | ✅ PASS    |
+| UT-BK-04 | Eliminar libro elimina capítulos y páginas en cascada        | ✅ PASS    |
+| UT-BK-05 | Listar libros filtra por permisos del usuario                | ✅ PASS    |
+| UT-CH-01 | Crear capítulo con datos válidos dentro de un libro          | ✅ PASS    |
+| UT-CH-02 | Crear capítulo sin nombre lanza error de validación          | ✅ PASS    |
+| UT-CH-03 | Reordenar capítulos actualiza el campo `priority`            | ✅ PASS    |
+| UT-CH-04 | Eliminar capítulo elimina sus páginas en cascada             | ✅ PASS    |
+
+**Observación técnica:** Los tests de BookService y ChapterService interactúan directamente con la base de datos MariaDB Docker (usan repositorios reales, no mocks). Esto los clasifica arquitecturalmente como pruebas de integración, aunque cubren lógica de negocio del servicio. La cobertura funcional de los casos UT-BK-01..05 está al 100%. La reestructuración hacia `tests/Integration/` es deuda técnica del Sprint 3.
+
+---
+
+### 8.4 Cielo Cristal Meza Vizcarra — PermissionService y UserService (#17)
+
+**Archivos creados:**
+
+* `tests/Unit/PermissionServiceTest.php`
+* `tests/Unit/UserServiceTest.php`
+
+**Branch:** `test/issue-17-permission-user-unit-tests`
+**Issue:** #17
+**Pull Request:** #31
+
+| ID       | Descripción                                                                 | Resultado |
+| -------- | --------------------------------------------------------------------------- | --------- |
+| UT-PM-01 | Usuario admin tiene acceso a todo el contenido                              | ✅ PASS    |
+| UT-PM-02 | Usuario con rol viewer no puede crear libro                                 | ✅ PASS    |
+| UT-PM-03 | Permisos del libro se heredan al capítulo y página                          | ✅ PASS    |
+| UT-PM-04 | Permiso explícito en capítulo sobrescribe la restricción heredada del libro | ✅ PASS    |
+| UT-PM-05 | Usuario sin permisos no puede acceder a contenido privado                   | ✅ PASS    |
+| UT-US-01 | Crear usuario con email y contraseña válidos                                | ✅ PASS    |
+| UT-US-02 | Email duplicado es rechazado                                                | ✅ PASS    |
+| UT-US-03 | Contraseña menor a 8 caracteres es rechazada                                | ✅ PASS    |
+| UT-US-04 | Confirmación de contraseña incorrecta es rechazada                          | ✅ PASS    |
+| UT-US-05 | Eliminar usuario reasigna su contenido al administrador                     | ✅ PASS    |
+
+**Pruebas complementarias agregadas:**
+
+| Descripción                                                        | Resultado |
+| ------------------------------------------------------------------ | --------- |
+| Actualización de nombre y email de usuario con permisos de gestión | ✅ PASS    |
+| Restricción de cambio de email cuando no existe permiso de gestión | ✅ PASS    |
+| Actualización de contraseña con hash seguro                        | ✅ PASS    |
+
+**Resultado de ejecución:**
+
+```text
+php artisan test tests/Unit/PermissionServiceTest.php tests/Unit/UserServiceTest.php
+
+PASS  Tests\Unit\PermissionServiceTest
+PASS  Tests\Unit\UserServiceTest
+
+Tests: 13 passed (43 assertions)
+```
+
+**Observación técnica:**
+
+Durante la primera ejecución se identificó una advertencia generada por la ausencia del archivo `.env` en el entorno local. Luego de crear el archivo de entorno requerido por Laravel, las pruebas se ejecutaron correctamente sin fallos. Los casos implementados validan permisos, restricciones por rol, herencia de permisos, acceso a contenido privado y reglas básicas de gestión de usuarios.
+
+---
+
+### 8.5 Resumen consolidado de pruebas propias del equipo
+
+| Integrante       | Módulo                          | Tests propios        | Estado            |
+| ---------------- | ------------------------------- | -------------------- | ----------------- |
+| Ower             | SlugGenerator + SearchService   | 31                   | ✅ 100% PASS       |
+| Jeremy           | PageService                     | 5                    | ✅ 100% PASS       |
+| Rommel           | BookService + ChapterService    | 9                    | ✅ 100% PASS       |
+| Cielo             | PermissionService + UserService | 13                   | ✅ 100% PASS       |
+| Cielo            | Suite completa (línea base)     | 1,802                | ✅ Ver sección 3–5 |
+| **Total equipo** |                                 | **58 tests propios** | **✅**             |
+
+---
+
+## 9. Métricas de cobertura consolidada — Suite completa
+
+Los resultados que siguen corresponden a la ejecución de la suite global del repositorio, excluyendo los archivos con cuelgues identificados, ejecutada por Cielo en el entorno local de pruebas.
+
+### 9.1 Métricas globales
+
+| Métrica                 | Valor                    | Meta Hito 2       | Estado     |
+| ----------------------- | ------------------------ | ----------------- | ---------- |
+| **Líneas cubiertas**    | 91.44% (12,270 / 13,419) | ≥ 85%             | ✅ SUPERADO |
+| **Métodos cubiertos**   | 81.56% (1,698 / 2,082)   | ≥ 70%             | ✅ SUPERADO |
+| **Clases cubiertas**    | 51.50% (206 / 400)       | Sin meta definida | ℹ️         |
+| **Total de tests**      | 1,802                    | —                 | —          |
+| **Aserciones totales**  | 7,578                    | —                 | —          |
+| **Tiempo de ejecución** | 31 min 37 seg            | —                 | ⚠️ Crítico |
+
+### 9.2 Cobertura por módulos propios del equipo
+
+| Módulo                   | Archivo PHP asociado                        | Líneas clase | Cobertura estimada                                  | Responsable |
+| ------------------------ | ------------------------------------------- | ------------ | --------------------------------------------------- | ----------- |
+| `SlugGenerator`          | `tests/Unit/Entities/SlugGeneratorTest.php` | Alta         | 100% casos diseñados                                | Ower        |
+| `SearchOptionsParsing`   | Tests de SearchService                      | Alta         | 100% casos diseñados                                | Ower        |
+| `SearchResultsFormatter` | Tests de SearchService                      | Alta         | 100% casos diseñados                                | Ower        |
+| `SearchTextTokenizer`    | Tests de SearchService                      | Alta         | 100% casos diseñados                                | Ower        |
+| `PageService`            | `tests/Unit/PageServiceTest.php`            | Alta         | 5/5 casos cubiertos                                 | Jeremy      |
+| `BookService`            | `BookServiceTest.php`                       | Alta         | 5/5 casos cubiertos                                 | Rommel      |
+| `ChapterService`         | `ChapterServiceTest.php`                    | Alta         | 4/4 casos cubiertos                                 | Rommel      |
+| `PermissionService`      | `tests/Unit/PermissionServiceTest.php`      | Media        | 5/5 casos principales cubiertos                     | Cielo        |
+| `UserService`            | `tests/Unit/UserServiceTest.php`            | Media        | 5/5 casos principales + 3 complementarios cubiertos | Cielo        |
+
+**Detalle del aporte en PermissionService y UserService:**
+
+| Archivo PHP                            | Casos cubiertos                                  | Resultado |
+| -------------------------------------- | ------------------------------------------------ | --------- |
+| `tests/Unit/PermissionServiceTest.php` | UT-PM-01 al UT-PM-05                             | ✅ PASS    |
+| `tests/Unit/UserServiceTest.php`       | UT-US-01 al UT-US-05 + 3 pruebas complementarias | ✅ PASS    |
+
+El aporte sobre `PermissionService` y `UserService` permitió validar flujos relacionados con acceso por rol, herencia de permisos, acceso a contenido privado, creación de usuarios, validaciones de correo y contraseña, eliminación de usuario y reasignación de contenido. Estos casos complementan la cobertura del equipo sobre la lógica de seguridad y gestión de usuarios dentro de BookStack.
+
+### 9.3 Archivos excluidos de la ejecución (deuda técnica)
+
+Los siguientes archivos fueron excluidos manualmente de la suite durante el Sprint 2 por causar cuelgues o errores no resueltos. Cada uno representa deuda técnica para el Sprint 3.
+
+| Archivo                      | Motivo de exclusión                              | Issue de seguimiento |
+| ---------------------------- | ------------------------------------------------ | -------------------- |
+| `LdapTest.php`               | Cuelgue indefinido — requiere servidor LDAP real | Pendiente crear      |
+| `PdfExportTest.php`          | Falla por dependencia de Chromium/wkhtmltopdf    | Pendiente crear      |
+| `ZipExportValidatorTest.php` | Error de configuración de entorno                | Pendiente crear      |
+
+---
+
+## 10. Hallazgos técnicos
+
+### HT-01 — Clasificación incorrecta de pruebas (Pruebas de integración en carpeta Unit)
+
+La mayor parte de los 1,802 tests de la suite existente interactúan con la base de datos MariaDB real, controladores y vistas. Técnicamente son pruebas de integración o funcionales, no unitarias puras (no usan mocks para aislar dependencias). Esto viola el criterio de "prueba unitaria estricta" en términos de arquitectura, pero la cobertura de lógica de negocio del 91.44% está lograda y supera la meta del Hito 2.
+
+**Acción propuesta (Sprint 3):** Separar la suite en `tests/Unit/` (< 10 seg, 100% mocks) y `tests/Integration/` (tests pesados con BD real).
+
+### HT-02 — Tiempo de ejecución inaceptable para CI/CD
+
+La suite completa tarda **31 minutos y 37 segundos** en ejecutarse. Esto viola el objetivo de feedback rápido en pipelines CI/CD (meta: < 10 minutos según RNF-03.4).
+
+**Causa raíz:** Falta de aislamiento con mocks; el framework Laravel se levanta repetidamente junto a la BD, acumulando hasta 426 MB de memoria.
+
+**Propuesta de reestructuración para Sprint 3:**
+
+```text
+tests/
+├── Unit/          ← Lógica pura, 100% mocks, < 10 segundos
+├── Integration/   ← Controladores, servicios + BD, puede ser lento
+└── Feature/       ← Flujos completos de usuario extremo a extremo
+```
+
+Con esta separación, el pipeline de PR solo ejecuta `Unit` (segundos), mientras `Integration` corre en ramas principales o en horario nocturno.
+
+### HT-03 — Tests ignorados representan deuda técnica de regresión
+
+Los 3 archivos excluidos (`LdapTest.php`, `PdfExportTest.php`, `ZipExportValidatorTest.php`) ocultan posibles regresiones en los módulos de autenticación LDAP y exportación. Cada exclusión manual es un riesgo no medido.
+
+### HT-04 — Comportamiento real de SlugGenerator difiere del diseño original
+
+* Cadena vacía → genera MD5 de 5 caracteres (no lanza excepción como estaba diseñado en UT-SLG-04).
+* No trunca automáticamente a 191 caracteres.
+
+Los tests de Ower documentan el comportamiento real del código, no el diseño original. Esta discrepancia es un hallazgo de calidad relevante para la defensa.
+
+### HT-05 — Dependencia del entorno local para la ejecución de pruebas Laravel
+
+Durante la ejecución de las pruebas de `PermissionService` y `UserService`, se detectó que Laravel esperaba la presencia del archivo `.env` en la raíz del proyecto. Al no existir dicho archivo, las pruebas se ejecutaban con advertencias, aunque sin errores ni fallos. Luego de crear el archivo requerido por el entorno, la ejecución se realizó correctamente y con resultado PASS.
+
+**Acción propuesta:** Documentar los archivos mínimos de configuración requeridos para ejecutar la suite localmente y evitar advertencias por entorno incompleto.
+
+---
+
+## 11. Conclusiones (versión ampliada — reemplaza la sección 8 existente)
+
+El Sprint 2 alcanzó y superó el objetivo de cobertura del Hito 2. La suite completa del repositorio, ejecutada por Cielo en entorno local con MariaDB Docker, registró **91.44% de cobertura de líneas** (12,270 de 13,419), superando en 6.44 puntos porcentuales la meta del 85%.
+
+El equipo además desarrolló **58 tests unitarios propios** que cubren los módulos críticos de SlugGenerator, SearchService, PageService, BookService, ChapterService, PermissionService y UserService, con un 100% de casos pasando en todos los módulos implementados.
+
+El aporte correspondiente a `PermissionService` y `UserService` permitió reforzar la validación de permisos, restricciones por rol, acceso a contenido privado, creación y validación de usuarios, eliminación de usuario y reasignación de contenido. Con ello se amplió la cobertura sobre componentes relacionados con seguridad, autorización y gestión de usuarios.
+
+Se identificaron cinco hallazgos técnicos relevantes (HT-01 a HT-05): la clasificación arquitectural de las pruebas (pruebas de integración ubicadas en la carpeta Unit), el tiempo de ejecución de 31 minutos que compromete el pipeline CI/CD, la existencia de tres archivos excluidos como deuda técnica, la discrepancia entre el diseño del SlugGenerator y su comportamiento real, y la dependencia del entorno local para la ejecución limpia de pruebas Laravel. Estos hallazgos están documentados como deuda técnica priorizada para el Sprint 3 y no bloquean la entrega del Hito 2.
+
+---
+
+*Informe de Pruebas Unitarias y Cobertura — BookStack Testing · UNSA 2026 · 10.Jun.2026*
