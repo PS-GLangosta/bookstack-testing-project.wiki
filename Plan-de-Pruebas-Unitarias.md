@@ -206,21 +206,6 @@ La estrategia propuesta contempla el uso de herramientas de mocking compatibles 
 | Referencias | Modelos Eloquent, Url Generator |
 | Modelos de dominio | Dependencias mínimas o inexistentes |
 
-Las clases que no presentan dependencias externas significativas podrán ser evaluadas mediante pruebas unitarias puras utilizando PHPUnit Framework TestCase.
-
-#### Resumen de dependencias identificadas
-
-| Capa | Dependencias principales |
-|--------|-------------------------|
-| Repositorios | Base de datos, Activity Logger, Slug Generator |
-| Queries | Permission Applicator, Eloquent Builder |
-| Controladores Web | Repositorios, Queries, Request |
-| Controladores API | Repositorios, Request |
-| Exportaciones | Export Formatter, Queries, Permisos |
-| Sorting | Database Manager, Activity Logger |
-| Referencias | Modelos Eloquent, Url Generator |
-| Modelos y Value Objects | Sin dependencias relevantes o mínimas |
-
 ## 5. Casos de prueba planificados
 ### 5.1 BookService
 
