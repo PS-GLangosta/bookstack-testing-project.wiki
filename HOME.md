@@ -1,6 +1,6 @@
 # BookStack Testing Project
  
-<img width="1000" height="370" alt="Camping Moodboard  Instagram Collage 9 Photos (7)" src="https://github.com/user-attachments/assets/59b87bd1-f64f-49da-a7e4-30cca802f905" />
+<img width="850" height="304" alt="Camping Moodboard  Instagram Collage 9 Photos (7)" src="https://github.com/user-attachments/assets/59b87bd1-f64f-49da-a7e4-30cca802f905" />
 
 **Integrantes:** Flores · Zegarra · Meza · Chambi · Perez · Lopez  
 **Universidad:** UNSA · **Docente:** Ing. Robert Edison Arisaca Mamani
