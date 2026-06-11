@@ -21,11 +21,11 @@
 ### Sprint 2 – Hito 2
 | Página | Descripción |
 |--------|-------------|
-| [[Plan de Pruebas Unitarias – Hito 2]] | Plan extendido de pruebas unitarias para la fase de ejecución |
-| [[Plan de Pruebas de Integración]] | Puntos de integración, casos y estrategia con RefreshDatabase |
-| [[Informe de Pruebas Unitarias y Cobertura]] | Resultados de ejecución, métricas de cobertura y defectos encontrados |
-| [[Informe de Ejecución de Casos de Pruebas Funcionales]] | Resultados de los casos funcionales ejecutados |
-| [[Evidencias CI CD – GitHub Actions]] | Capturas y logs del pipeline de integración continua |
+| [[PLAN DE PRUEBAS UNITARIAS (HITO 2)]] | Plan extendido de pruebas unitarias para la fase de ejecución |
+| [[PLAN DE PRUEBAS DE INTEGRACIÓN]] | Puntos de integración, casos y estrategia con RefreshDatabase |
+| [[PRUEBAS UNITARIAS Y COBERTURA]] | Resultados de ejecución, métricas de cobertura y defectos encontrados |
+| [[DISEÑO DE CASOS DE PRUEBAS FUNCIONALES]] | Resultados de los casos funcionales ejecutados |
+| [[EVIDENCIAS CI CD]] | Capturas y logs del pipeline de integración continua |
  
 ### Sprints 3–4 – Hito 3 *(pendiente)*
 | Página | Descripción |
