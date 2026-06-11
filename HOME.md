@@ -1,4 +1,4 @@
-# Wiki – BookStack Testing Project
+# BookStack Testing Project
  
 **Integrantes:** Flores · Zegarra · Meza · Chambi · Perez · Lopez  
 **Universidad:** UNSA · **Docente:** Ing. Robert Edison Arisaca Mamani
