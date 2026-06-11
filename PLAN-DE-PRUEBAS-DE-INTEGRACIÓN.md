@@ -63,20 +63,15 @@ Las pruebas de integración verifican que los módulos individuales del sistema 
 
 BookStack sigue la arquitectura MVC de Laravel con capas bien definidas. Los puntos de integración más críticos son los siguientes:
 
-```
-[HTTP Request]
-      │
-      ▼
-[Controller]  ←→  [FormRequest / Validation]
-      │
-      ▼
-[Service Layer]  ←→  [PermissionService]
-      │
-      ▼
-[Repository / Eloquent]  ←→  [MariaDB]
-      │
-      ▼
-[Response / JSON / View]
+```mermaid
+flowchart TD
+    Req[HTTP Request] --> Ctrl[Controller]
+    Ctrl <--> Val[FormRequest / Validation]
+    Ctrl --> Svc[Service Layer]
+    Svc <--> Perm[PermissionService]
+    Svc --> Repo[Repository / Eloquent]
+    Repo <--> DB[(MariaDB)]
+    Repo --> Res[Response / JSON / View]
 ```
 
 Las integraciones se verifican recorriendo este stack desde la petición HTTP hasta la respuesta, sin aislar las capas con mocks (a diferencia de las pruebas unitarias).
