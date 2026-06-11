@@ -1,4 +1,4 @@
-# Plan de Pruebas de Integración – BookStack
+# Plan de Pruebas de Integración
 
 **Proyecto:** BookStack Testing · UNSA 2026
 **Hito:** 2 – Sprint 2 (solo plan; ejecución en Hito 3)
