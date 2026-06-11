@@ -1,10 +1,10 @@
-# Requisitos del Sistema — BookStack
+# Requisitos 
 ## Para el Proyecto de Pruebas de Software
  
 **Repositorio:** PS-GLangosta/bookstack-testing-project  
 **Sistema evaluado:** BookStack v24.x (PHP/Laravel)  
 **Estándar de referencia:** IEEE 29148 — Requisitos de sistemas y software  
-**Versión:** 1.0 — Sprint 1
+**Versión:** 1.2 — Sprint 1
  
 ---
  
