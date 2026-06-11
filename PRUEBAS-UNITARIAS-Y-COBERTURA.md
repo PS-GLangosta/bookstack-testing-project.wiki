@@ -431,6 +431,8 @@ Durante la primera ejecución se identificó una advertencia generada por la aus
 
 Los resultados que siguen corresponden a la ejecución de la suite global del repositorio, excluyendo los archivos con cuelgues identificados, ejecutada por Cielo en el entorno local de pruebas.
 
+<img width="937" height="247" alt="imagen_2026-06-11_111253429" src="https://github.com/user-attachments/assets/633db44d-3b31-41e9-bbe7-936ecef2b0fa" />
+
 ### 9.1 Métricas globales
 
 | Métrica                 | Valor                    | Meta Hito 2       | Estado     |
