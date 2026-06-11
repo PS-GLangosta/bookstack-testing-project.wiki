@@ -249,9 +249,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El capítulo aparece dentro del libro con el nombre indicado. Se genera un slug automático. El orden de presentación lo ubica al final del libro. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/ff34edf7-8e65-42fd-83a1-3295cbb6e2a6" />
- |
+| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/ff34edf7-8e65-42fd-83a1-3295cbb6e2a6" /> |
 
 ---
 
