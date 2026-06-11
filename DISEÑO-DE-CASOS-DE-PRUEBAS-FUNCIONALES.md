@@ -79,8 +79,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Redirige al Dashboard (`/`). Nombre del usuario visible en barra superior. Sin mensajes de error. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** |(<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f0887ce7-af19-410e-b159-2ed2c0ad9c75" />)
- |
+| **Evidencia** |<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f0887ce7-af19-410e-b159-2ed2c0ad9c75" /> |
 
 ---
 
@@ -141,9 +140,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El estante se crea exitosamente. Aparece en el listado de estantes con nombre "A". |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="1917" height="904" alt="image" src="https://github.com/user-attachments/assets/b41e797c-81bb-460d-b0e6-5f9729082720" />
- |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/b41e797c-81bb-460d-b0e6-5f9729082720" /> |
 
 ---
 
@@ -159,7 +156,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El estante se crea exitosamente con el nombre completo de 100 caracteres. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-005](evidencia-cpf-005.png) |
+| **Evidencia** | 
+<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/6e76b283-03dc-41e7-a4e1-f441e13563e8" />
+ |
 
 ---
 
@@ -175,7 +174,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema no crea el estante. Muestra mensaje de validación indicando que el nombre es obligatorio. Permanece en el formulario. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-006](evidencia-cpf-006.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/eafdb785-28e2-4406-9af8-2dc0fb7d6e97" /> |
 
 ---
 
@@ -197,7 +196,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El libro se crea y aparece en el listado de libros con el nombre indicado. El slug generado refleja el nombre (ej. `manual-de-pruebas-qa-2026`). |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-007](evidencia-cpf-007.png) |
+| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/e6b88417-8dbd-4fa9-b7b1-956d84536a48" /> |
 
 ---
 
