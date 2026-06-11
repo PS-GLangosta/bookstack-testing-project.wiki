@@ -177,8 +177,53 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 ---
 
 ## 5. Casos de prueba planificados
+### 5.1 BookService
 
-### 5.1 SlugService
+| ID | Descripción | Entrada | Salida esperada | Componente |
+|----|-------------|----------|----------------|------------|
+| UT-BK-01 | Crear libro devuelve instancia válida | `create(['name'=>'Mi Libro'])` | Instancia de `Book` creada | BookRepo |
+| UT-BK-02 | Crear libro persiste información en BD | Nombre y descripción válidos | Registro almacenado correctamente | BookRepo |
+| UT-BK-03 | Crear libro genera slug único | `name='Mi Libro'` | Slug generado automáticamente | BookRepo |
+| UT-BK-04 | Crear libro registra actividad | Datos válidos | Evento `BOOK_CREATE` registrado | BookRepo |
+| UT-BK-05 | Actualizar libro modifica nombre | Nuevo nombre | Nombre actualizado en BD | BookRepo |
+| UT-BK-06 | Actualizar libro registra actividad | Datos modificados | Evento `BOOK_UPDATE` registrado | BookRepo |
+| UT-BK-07 | Eliminar libro realiza soft delete | Libro existente | Campo `deleted_at` actualizado | BookRepo |
+| UT-BK-08 | Eliminar libro registra actividad | Libro existente | Evento `BOOK_DELETE` registrado | BookRepo |
+| UT-BK-09 | Listar libros accesible para administrador | `GET /books` | HTTP 200 | BookController |
+| UT-BK-10 | Crear libro desde interfaz web | `POST /books` | Libro persistido y redirección | BookController |
+| UT-BK-11 | Crear libro sin nombre | `POST /books` sin `name` | Error de validación | BookController |
+| UT-BK-12 | Visualizar libro existente | `GET /books/{slug}` | Información visible correctamente | BookController |
+| UT-BK-13 | Obtener libro mediante API | `GET /api/books/{id}` | JSON válido con datos del libro | BookApiController |
+| UT-BK-14 | Crear libro mediante API | `POST /api/books` | HTTP 200 y registro persistido | BookApiController |
+| UT-BK-15 | Eliminar libro mediante API | `DELETE /api/books/{id}` | HTTP 204 | BookApiController |
+| UT-BK-16 | Exportar libro a HTML | Solicitud de exportación | Archivo HTML generado | BookExportController |
+| UT-BK-17 | Exportar libro a PDF | Solicitud de exportación | Archivo PDF generado | BookExportController |
+| UT-BK-18 | Exportar libro a Markdown | Solicitud de exportación | Archivo Markdown generado | BookExportController |
+| UT-BK-19 | Ordenar contenido del libro | Mapa de ordenamiento | Prioridades actualizadas | BookSorter |
+| UT-BK-20 | Resolver referencia de libro | URL válida | Instancia `Book` retornada | BookLinkModelResolver |
+
+---
+
+### 5.2 ChapterService
+
+| ID | Descripción | Entrada | Salida esperada | Componente |
+|----|-------------|----------|----------------|------------|
+| UT-CH-01 | Crear capítulo asociado a libro | Libro válido | Capítulo creado correctamente | ChapterRepo |
+| UT-CH-02 | Registrar actividad de creación | Datos válidos | Evento `CHAPTER_CREATE` registrado | ChapterRepo |
+| UT-CH-03 | Mover capítulo a otro libro | Nuevo libro destino | `book_id` actualizado | ChapterRepo |
+| UT-CH-04 | Movimiento inválido genera error | Libro inexistente | Excepción controlada | ChapterRepo |
+| UT-CH-05 | Visualizar formulario de movimiento | Solicitud GET válida | HTTP 200 | ChapterController |
+| UT-CH-06 | Mover capítulo mediante controlador | Solicitud PUT válida | Capítulo reasignado correctamente | ChapterController |
+| UT-CH-07 | Obtener capítulo vía API | `GET /api/chapters/{id}` | JSON válido | ChapterApiController |
+| UT-CH-08 | Crear capítulo vía API | `POST /api/chapters` | HTTP 200 | ChapterApiController |
+| UT-CH-09 | Actualizar capítulo vía API | `PUT /api/chapters/{id}` | Datos actualizados | ChapterApiController |
+| UT-CH-10 | Eliminar capítulo vía API | `DELETE /api/chapters/{id}` | HTTP 204 | ChapterApiController |
+| UT-CH-11 | Exportar capítulo a HTML | Solicitud de exportación | Archivo HTML generado | ChapterExportController |
+| UT-CH-12 | Exportar capítulo a PDF | Solicitud de exportación | Archivo PDF generado | ChapterExportController |
+| UT-CH-13 | Resolver referencia de capítulo | URL válida | Instancia `Chapter` retornada | ChapterLinkModelResolver |
+| UT-CH-14 | Resolver referencia inexistente | URL inválida | Resultado nulo | ChapterLinkModelResolver |
+
+### 5.3 SlugService
 
 | ID | Descripción | Entrada | Salida esperada | Prioridad |
 |----|-------------|---------|-----------------|-----------|
@@ -198,7 +243,7 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 | UT-BK-04 | Eliminar libro elimina capítulos y páginas | Book con contenido | Cascada eliminada | ALTA |
 | UT-BK-05 | Obtener libros visibles según usuario | `user` con permisos restringidos | Solo libros accesibles | MEDIA |
 
-### 5.3 PageService
+### 5.4 PageService
 
 | ID | Descripción | Entrada | Salida esperada | Prioridad |
 |----|-------------|---------|-----------------|-----------|
@@ -218,7 +263,7 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 | UT-PG-14 | Publicar actualización elimina borradores temporales | Página publicada con borrador de edición previo | Borradores temporales del usuario eliminados tras guardar la actualización oficial | MEDIA |
 | UT-PG-15 | Actualización con resumen registra trazabilidad | Página publicada, mismo contenido, `summary` informado | Revisión o historial registrado con el resumen proporcionado | MEDIA |
 
-### 5.4 PermissionService
+### 5.5 PermissionService
 
 | ID | Descripción | Entrada | Salida esperada | Prioridad |
 |----|-------------|---------|-----------------|-----------|
@@ -228,7 +273,7 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 | UT-PM-04 | Permiso explícito sobrescribe herencia | Override en capítulo | Permiso del capítulo prevalece | MEDIA |
 | UT-PM-05 | Verificar permiso para usuario no autenticado | `user = null` | Solo contenido público accesible | ALTA |
 
-### 5.5 UserService
+### 5.6 UserService
 
 | ID | Descripción | Entrada | Salida esperada | Prioridad |
 |----|-------------|---------|-----------------|-----------|
