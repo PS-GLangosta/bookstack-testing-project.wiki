@@ -1,8 +1,8 @@
-# Evidencias CI/CD – GitHub Actions
+# Evidencias CI/CD (GH Actions)
 
-**Proyecto:** BookStack Testing · UNSA 2026
-**Hito:** 2 – Sprint 2
-**Issue:** #20 — Configurar GitHub Actions – CI para pruebas unitarias
+**Proyecto:** BookStack Testing · UNSA 2026 \
+**Hito:** 2 – Sprint 2 \
+**Issue:** #20 — Configurar GitHub Actions – CI para pruebas unitarias \
 **Fecha de última actualización:** 10.Jun.2026
 
 ---
