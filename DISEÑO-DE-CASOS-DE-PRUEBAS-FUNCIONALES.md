@@ -265,9 +265,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El capítulo no se crea. Mensaje de validación en el campo Name. Permanece en el formulario. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/026d0035-b63e-4982-b13b-daf0bb539bf0" />
-|
+| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/026d0035-b63e-4982-b13b-daf0bb539bf0" /> |
 
 ---
 
@@ -312,7 +310,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La página aparece en el capítulo con el título indicado. La URL contiene el slug generado. El contenido es visible para cualquier usuario con acceso al libro. No aparece indicador de borrador. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/aa0f1a0a-78a4-4e1b-bbf1-725e8805911a" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/0a6fb01e-4b84-46dc-83b7-483b5c00c7a2" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/7a0e5eaf-e99c-4a82-ad07-74cdbe4886f0" /> |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/aa0f1a0a-78a4-4e1b-bbf1-725e8805911a" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/0a6fb01e-4b84-46dc-83b7-483b5c00c7a2" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/7a0e5eaf-e99c-4a82-ad07-74cdbe4886f0" /> |
 
 ---
 
@@ -402,9 +400,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El Viewer no obtiene ningún resultado que corresponda al contenido del libro restringido. El contenido privado no aparece en resultados aunque el término esté en él. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/cdd343aa-33be-4e80-8e35-6f59a0cf5ff6" />
-|
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/cdd343aa-33be-4e80-8e35-6f59a0cf5ff6" /> |
 
 ---
 
@@ -432,8 +428,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema guarda los cambios. El historial de revisiones registra la edición. Sin mensajes de error o restricción. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/5386a182-7d79-4f80-8533-cefa958cfbc5" /> 
-<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/bb9084b1-20fc-4cd2-8252-f57b092bcd9f" /> |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/5386a182-7d79-4f80-8533-cefa958cfbc5" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/bb9084b1-20fc-4cd2-8252-f57b092bcd9f" /> |
 
 ---
 
@@ -487,9 +482,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La imagen se sube correctamente y se muestra incrustada en el contenido de la página. Se genera una URL de la imagen en el servidor de BookStack. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/9181f60e-6a66-4a55-b081-7f22de855293" /> 
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f13d1052-9581-43c9-ba42-7a721f58e118" />
- |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/9181f60e-6a66-4a55-b081-7f22de855293" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f13d1052-9581-43c9-ba42-7a721f58e118" /> |
 
 ---
 
@@ -543,8 +536,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Se descarga un archivo `.pdf` con el contenido de la página. El PDF abre correctamente y refleja el contenido y título de la página. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/1bc4ad29-c7d6-4215-b989-1c1ba903b56c" /> 
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/ad200ac7-ad83-407b-95b4-29caf7a4ec18" /> |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/1bc4ad29-c7d6-4215-b989-1c1ba903b56c" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/ad200ac7-ad83-407b-95b4-29caf7a4ec18" /> |
 
 ---
 
@@ -603,8 +595,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El usuario aparece en el listado de usuarios. Al iniciar sesión con `nuevo.tester@bookstack.test`, el sistema permite el acceso con rol Editor. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/23d2f285-01ac-4c92-bff1-f8147e6bc5a5" />
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/4e865415-9946-4b3e-82a8-f6104fc707bb" /> |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/23d2f285-01ac-4c92-bff1-f8147e6bc5a5" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/4e865415-9946-4b3e-82a8-f6104fc707bb" /> |
 
 ---
 
