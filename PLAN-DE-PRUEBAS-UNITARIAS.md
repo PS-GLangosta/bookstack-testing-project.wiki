@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Plan de Pruebas Unitarias – BookStack</h1>
+<!--StartFragment--><html><head></head><body><h1>Plan de Pruebas Unitarias</h1>
 <p><strong>Proyecto:</strong> Evaluación y pruebas de software sobre BookStack<br>
 <strong>Asignatura:</strong> Pruebas de Software<br>
 <strong>Equipo:</strong> Langosta<br>
