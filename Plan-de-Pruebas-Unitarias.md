@@ -177,24 +177,36 @@ Se usarán mocks de Laravel (`Mockery`) para aislar dependencias como:
 ---
 ### 4.5 Dependencias Externas y Estrategia de Aislamiento
 
-Durante el análisis de los módulos asignados al equipo se identificaron diversas dependencias externas que, en un enfoque de pruebas unitarias puras, podrían ser reemplazadas mediante mocks o stubs para aislar completamente la lógica de negocio.
+Para garantizar el aislamiento de las unidades bajo prueba, se identificaron las dependencias externas presentes en los módulos ChapterService y BookService. Estas dependencias deberán ser sustituidas mediante mocks, stubs o fakes durante la implementación de las pruebas unitarias, evitando efectos secundarios sobre otros componentes del sistema.
 
-Entre las dependencias identificadas se encuentran:
+Las principales dependencias identificadas son:
 
-- Acceso a base de datos mediante Eloquent y Query Builder.
-- Repositorios de entidades.
-- Servicios de actividad y auditoría.
+- Acceso a base de datos mediante Eloquent ORM.
+- Repositorios de acceso a datos.
+- Servicios de registro de actividad (Activity Logger).
 - Servicios de generación de slugs.
 - Componentes de permisos y autorización.
-- Objetos Request de Laravel.
+- Objetos Request del framework Laravel.
 - Servicios de exportación de contenido.
-- Componentes de ordenamiento y resolución de referencias.
+- Componentes de ordenamiento.
+- Resolutores de referencias y generación de URLs.
 
-En proyectos Laravel, estas dependencias suelen simularse mediante herramientas como PHPUnit Mocks o Mockery para evitar efectos secundarios durante la ejecución de pruebas unitarias.
+La estrategia propuesta contempla el uso de herramientas de mocking compatibles con PHPUnit y Laravel, tales como Mockery, para reemplazar dependencias externas y verificar únicamente la lógica interna de cada componente.
 
-Sin embargo, para el presente proyecto se optó principalmente por una estrategia de pruebas de integración utilizando el entorno de pruebas de Laravel, base de datos de testing y transacciones automáticas (`DatabaseTransactions`). Esta decisión permitió validar el comportamiento real de modelos, repositorios, consultas y controladores, reduciendo el riesgo de falsos positivos asociados a configuraciones incorrectas de mocks.
+#### Resumen de dependencias identificadas
 
-Las clases sin dependencias externas, como estructuras de datos y objetos de valor, fueron evaluadas mediante pruebas unitarias puras utilizando `PHPUnit\Framework\TestCase`.
+| Capa | Dependencias principales a mockear |
+|--------|----------------------------------|
+| Repositorios | Base de datos, Activity Logger, Slug Generator |
+| Queries | Permission Applicator, Eloquent Builder |
+| Controladores Web | Repositorios, Queries, Request |
+| Controladores API | Repositorios, Request |
+| Exportaciones | Export Formatter, Queries, Permisos |
+| Sorting | Database Manager, Activity Logger |
+| Referencias | Modelos Eloquent, Url Generator |
+| Modelos de dominio | Dependencias mínimas o inexistentes |
+
+Las clases que no presentan dependencias externas significativas podrán ser evaluadas mediante pruebas unitarias puras utilizando PHPUnit Framework TestCase.
 
 #### Resumen de dependencias identificadas
 
