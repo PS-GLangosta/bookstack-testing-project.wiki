@@ -79,7 +79,8 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Redirige al Dashboard (`/`). Nombre del usuario visible en barra superior. Sin mensajes de error. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-001](evidencia-cpf-001.png) |
+| **Evidencia** |(<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f0887ce7-af19-410e-b159-2ed2c0ad9c75" />)
+ |
 
 ---
 
@@ -95,7 +96,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Permanece en `/login`. Mensaje: "These credentials do not match our records". Campo contraseña vacío. Sin sesión creada. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-002](evidencia-cpf-002.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/5c670e55-00e7-443a-9062-fb91f8c40763" /> |
 
 ---
 
@@ -111,7 +112,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Permanece en `/login`. Mismo mensaje genérico que CPF-002 (no revela si el email existe). Sin sesión creada. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-003](evidencia-cpf-003.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/00e938e0-2890-4f54-bb21-41a97ab46734" /> |
 
 ---
 
@@ -140,7 +141,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El estante se crea exitosamente. Aparece en el listado de estantes con nombre "A". |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-004](evidencia-cpf-004.png) |
+| **Evidencia** | 
+<img width="1917" height="904" alt="image" src="https://github.com/user-attachments/assets/b41e797c-81bb-460d-b0e6-5f9729082720" />
+ |
 
 ---
 
