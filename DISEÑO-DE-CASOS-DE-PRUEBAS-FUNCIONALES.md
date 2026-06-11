@@ -227,8 +227,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El libro desaparece del listado. El capítulo y la página que contenía ya no son accesibles ni aparecen en búsquedas. No quedan registros huérfanos. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/b5bec3d6-99f6-4b90-8a96-9614611903d7" />
-                  <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/936fe4c1-dc4a-4b1f-8f86-6dcf149e66bf" /> |
+| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/b5bec3d6-99f6-4b90-8a96-9614611903d7" /> <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/936fe4c1-dc4a-4b1f-8f86-6dcf149e66bf" /> |
 
 ---
 
@@ -286,10 +285,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | "Capítulo B" aparece en primera posición y "Capítulo A" en segunda. El orden persiste tras recargar la página. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/62819a1c-0c5c-4120-a83c-0e6077ce75e4" />
-
-|
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/62819a1c-0c5c-4120-a83c-0e6077ce75e4" /> |
 
 ---
 
@@ -318,9 +314,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La página aparece en el capítulo con el título indicado. La URL contiene el slug generado. El contenido es visible para cualquier usuario con acceso al libro. No aparece indicador de borrador. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/aa0f1a0a-78a4-4e1b-bbf1-725e8805911a" /> |
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/0a6fb01e-4b84-46dc-83b7-483b5c00c7a2" />
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/7a0e5eaf-e99c-4a82-ad07-74cdbe4886f0" />
+| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/aa0f1a0a-78a4-4e1b-bbf1-725e8805911a" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/0a6fb01e-4b84-46dc-83b7-483b5c00c7a2" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/7a0e5eaf-e99c-4a82-ad07-74cdbe4886f0" /> |
 
 ---
 
@@ -352,14 +346,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El contenido de la página vuelve al estado de la revisión seleccionada. La restauración genera una nueva entrada en el historial de revisiones. El contenido nuevo (del borrador) ya no se muestra como versión actual. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/a1b62a09-c2ae-443e-877e-3d9127b17b40" />
-
-<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/06b19b49-4e62-4685-9d27-dfd0a99ae5bd" />
-
-
-|
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/a1b62a09-c2ae-443e-877e-3d9127b17b40" /> <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/06b19b49-4e62-4685-9d27-dfd0a99ae5bd" /> |
 
 ---
 
@@ -385,7 +372,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Se muestra una página de resultados con al menos 1 resultado agrupado por tipo (página). El resultado enlaza a "Página de Bienvenida CPF-013". |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-016](evidencia-cpf-016.png) |
+| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/e44f41dc-4fab-477a-ab32-abd250c3bbf4" /> |
 
 ---
 
@@ -401,7 +388,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema muestra la página de resultados vacía o un mensaje indicando que no hay resultados. No genera errores ni excepciones. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-017](evidencia-cpf-017.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/e21bab7b-debe-4c34-8ffa-666a480f7da7" /> |
 
 ---
 
@@ -417,7 +404,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El Viewer no obtiene ningún resultado que corresponda al contenido del libro restringido. El contenido privado no aparece en resultados aunque el término esté en él. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-018](evidencia-cpf-018.png) |
+| **Evidencia** | 
+<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/cdd343aa-33be-4e80-8e35-6f59a0cf5ff6" />
+|
 
 ---
 
@@ -445,7 +434,8 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema guarda los cambios. El historial de revisiones registra la edición. Sin mensajes de error o restricción. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-019](evidencia-cpf-019.png) |
+| **Evidencia** | <img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/5386a182-7d79-4f80-8533-cefa958cfbc5" /> 
+<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/bb9084b1-20fc-4cd2-8252-f57b092bcd9f" /> |
 
 ---
 
@@ -461,7 +451,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El botón "Edit" no aparece en la interfaz para el Viewer. Acceso directo a la URL devuelve HTTP 403 o redirige con mensaje de permiso denegado. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-020](evidencia-cpf-020.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/86798e52-6a52-4474-aa18-cf9f163cde95" /> |
 
 ---
 
@@ -477,7 +467,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Botón Edit no visible dentro del libro restringido. URL directa retorna 403. El Editor puede leer las páginas (permiso View concedido) pero no editarlas. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-021](evidencia-cpf-021.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/42f6bc25-fe4d-4356-8958-d3fb0b20a6e5" /> |
 
 ---
 
@@ -499,7 +489,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La imagen se sube correctamente y se muestra incrustada en el contenido de la página. Se genera una URL de la imagen en el servidor de BookStack. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-022](evidencia-cpf-022.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/9181f60e-6a66-4a55-b081-7f22de855293" /> 
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/f13d1052-9581-43c9-ba42-7a721f58e118" />
+ |
 
 ---
 
@@ -515,7 +507,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema rechaza el archivo con un mensaje de error indicando que el tipo de archivo no está permitido. El archivo no se almacena en el servidor. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-023](evidencia-cpf-023.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/e099ccc0-c338-4842-a44b-69111fbced39" /> |
 
 ---
 
@@ -531,7 +523,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El PDF aparece como adjunto en la sección de adjuntos de la página. Se puede descargar haciendo clic en el enlace generado. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-024](evidencia-cpf-024.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/baff60aa-68f9-4af6-bab1-a773033e04cd" /> |
 
 ---
 
@@ -553,7 +545,8 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Se descarga un archivo `.pdf` con el contenido de la página. El PDF abre correctamente y refleja el contenido y título de la página. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-025](evidencia-cpf-025.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/1bc4ad29-c7d6-4215-b989-1c1ba903b56c" /> 
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/ad200ac7-ad83-407b-95b4-29caf7a4ec18" /> |
 
 ---
 
@@ -569,7 +562,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | Se descarga un archivo `.md` con el contenido de la página convertido a sintaxis Markdown. Las etiquetas HTML del editor se convierten a equivalentes Markdown. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-026](evidencia-cpf-026.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/cece41ca-ebab-4cd3-9316-0fd3ba90433e" /> |
 
 ---
 
@@ -585,7 +578,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema devuelve HTTP 403 o redirige con mensaje de permiso denegado. El PDF no se genera ni descarga. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-027](evidencia-cpf-027.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/01e3d47c-bd31-49fe-9d4b-df3a3f6c7908" /> |
 
 ---
 
@@ -612,7 +605,8 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El usuario aparece en el listado de usuarios. Al iniciar sesión con `nuevo.tester@bookstack.test`, el sistema permite el acceso con rol Editor. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-028](evidencia-cpf-028.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/23d2f285-01ac-4c92-bff1-f8147e6bc5a5" />
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/4e865415-9946-4b3e-82a8-f6104fc707bb" /> |
 
 ---
 
@@ -628,7 +622,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El sistema no crea el usuario. Muestra mensaje de error indicando que el email ya está en uso. Permanece en el formulario. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-029](evidencia-cpf-029.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/db5bc719-f383-482e-a6ef-ecd99efc78f1" /> |
 
 ---
 
@@ -644,7 +638,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El perfil del usuario refleja el nuevo rol Viewer. Al iniciar sesión como ese usuario, el botón "Edit" no aparece en las páginas. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-030](evidencia-cpf-030.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/6d8eedff-ff06-4a01-bec8-e6d2436e696a" /> |
 
 ---
 
