@@ -2,7 +2,7 @@
 
 **Proyecto:** BookStack Testing · UNSA 2026 \
 **Hito:** 2 – Sprint 2 \
-**Issue:** #20 — Configurar GitHub Actions – CI para pruebas unitarias \
+**Issue:** #20 — Configurar GitHub Actions (CI para pruebas unitarias) \
 ---
 
 ## 1. Objetivo
