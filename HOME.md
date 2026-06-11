@@ -10,7 +10,7 @@
 ### Sistema bajo prueba
 | Página | Descripción |
 |--------|-------------|
-| [[Requisitos‐del‐Sistema]] | Requisitos funcionales (RF) y no funcionales (RNF) de BookStack |
+| [[REQUISITOS DEL SISTEMA]] | Requisitos funcionales (RF) y no funcionales (RNF) de BookStack |
  
 ### Sprint 1 – Hito 1
 | Página | Descripción |
