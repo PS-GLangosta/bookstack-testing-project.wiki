@@ -511,7 +511,7 @@ Durante la ejecución de las pruebas de `PermissionService` y `UserService`, se 
 
 ---
 
-## 11. Conclusiones (versión ampliada — reemplaza la sección 8 existente)
+## 11. Conclusiones
 
 El Sprint 2 alcanzó y superó el objetivo de cobertura del Hito 2. La suite completa del repositorio, ejecutada por Cielo en entorno local con MariaDB Docker, registró **91.44% de cobertura de líneas** (12,270 de 13,419), superando en 6.44 puntos porcentuales la meta del 85%.
 
