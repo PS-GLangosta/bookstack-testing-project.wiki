@@ -228,7 +228,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
 | **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/b5bec3d6-99f6-4b90-8a96-9614611903d7" />
-<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/936fe4c1-dc4a-4b1f-8f86-6dcf149e66bf" /> |
+                  <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/936fe4c1-dc4a-4b1f-8f86-6dcf149e66bf" /> |
 
 ---
 
