@@ -156,9 +156,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El estante se crea exitosamente con el nombre completo de 100 caracteres. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | 
-<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/6e76b283-03dc-41e7-a4e1-f441e13563e8" />
- |
+| **Evidencia** | <img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/6e76b283-03dc-41e7-a4e1-f441e13563e8" /> |
 
 ---
 
@@ -196,7 +194,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El libro se crea y aparece en el listado de libros con el nombre indicado. El slug generado refleja el nombre (ej. `manual-de-pruebas-qa-2026`). |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/e6b88417-8dbd-4fa9-b7b1-956d84536a48" /> |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/e6b88417-8dbd-4fa9-b7b1-956d84536a48" /> |
 
 ---
 
@@ -212,7 +210,8 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El libro no se crea. El sistema muestra mensaje de validación en el campo Name. Permanece en el formulario. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-008](evidencia-cpf-008.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/9d87ca5d-b000-44ec-936d-4d63d2197ac5" />
+|
 
 ---
 
@@ -228,7 +227,10 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El libro desaparece del listado. El capítulo y la página que contenía ya no son accesibles ni aparecen en búsquedas. No quedan registros huérfanos. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-009](evidencia-cpf-009.png) |
+| **Evidencia** | E
+<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/b5bec3d6-99f6-4b90-8a96-9614611903d7" />
+<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/936fe4c1-dc4a-4b1f-8f86-6dcf149e66bf" />
+ |
 
 ---
 
@@ -250,7 +252,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El capítulo aparece dentro del libro con el nombre indicado. Se genera un slug automático. El orden de presentación lo ubica al final del libro. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-010](evidencia-cpf-010.png) |
+| **Evidencia** | 
+<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/ff34edf7-8e65-42fd-83a1-3295cbb6e2a6" />
+ |
 
 ---
 
@@ -266,7 +270,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El capítulo no se crea. Mensaje de validación en el campo Name. Permanece en el formulario. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-011](evidencia-cpf-011.png) |
+| **Evidencia** | 
+<img width="820" height="420" alt="image" src="https://github.com/user-attachments/assets/026d0035-b63e-4982-b13b-daf0bb539bf0" />
+|
 
 ---
 
@@ -282,7 +288,10 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | "Capítulo B" aparece en primera posición y "Capítulo A" en segunda. El orden persiste tras recargar la página. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-012](evidencia-cpf-012.png) |
+| **Evidencia** | 
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/62819a1c-0c5c-4120-a83c-0e6077ce75e4" />
+
+|
 
 ---
 
@@ -311,7 +320,9 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La página aparece en el capítulo con el título indicado. La URL contiene el slug generado. El contenido es visible para cualquier usuario con acceso al libro. No aparece indicador de borrador. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-013](evidencia-cpf-013.png) |
+| **Evidencia** | <img width="1919" height="907" alt="image" src="https://github.com/user-attachments/assets/aa0f1a0a-78a4-4e1b-bbf1-725e8805911a" /> |
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/0a6fb01e-4b84-46dc-83b7-483b5c00c7a2" />
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/7a0e5eaf-e99c-4a82-ad07-74cdbe4886f0" />
 
 ---
 
@@ -327,7 +338,7 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | La página muestra indicador visual de borrador (ej. banner "Draft"). El contenido modificado no es visible para otros usuarios hasta ser publicado. El autor ve el borrador. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-014](evidencia-cpf-014.png) |
+| **Evidencia** | <img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/61449504-805e-4e28-b4b3-e9c4ae36bcf4" /> |
 
 ---
 
@@ -343,7 +354,14 @@ Se identifican los estados válidos del sistema y las transiciones entre ellos. 
 | **Resultado esperado** | El contenido de la página vuelve al estado de la revisión seleccionada. La restauración genera una nueva entrada en el historial de revisiones. El contenido nuevo (del borrador) ya no se muestra como versión actual. |
 | **Resultado obtenido** | El sistema se comportó conforme al resultado esperado. |
 | **Estado** | **PASS** |
-| **Evidencia** | ![Evidencia CPF-015](evidencia-cpf-015.png) |
+| **Evidencia** | 
+
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/a1b62a09-c2ae-443e-877e-3d9127b17b40" />
+
+<img width="820" height="480" alt="image" src="https://github.com/user-attachments/assets/06b19b49-4e62-4685-9d27-dfd0a99ae5bd" />
+
+
+|
 
 ---
 
