@@ -517,8 +517,6 @@ El Sprint 2 alcanzó y superó el objetivo de cobertura del Hito 2. La suite com
 
 El equipo además desarrolló **58 tests unitarios propios** que cubren los módulos críticos de SlugGenerator, SearchService, PageService, BookService, ChapterService, PermissionService y UserService, con un 100% de casos pasando en todos los módulos implementados.
 
-El aporte correspondiente a `PermissionService` y `UserService` permitió reforzar la validación de permisos, restricciones por rol, acceso a contenido privado, creación y validación de usuarios, eliminación de usuario y reasignación de contenido. Con ello se amplió la cobertura sobre componentes relacionados con seguridad, autorización y gestión de usuarios.
-
 Se identificaron cinco hallazgos técnicos relevantes (HT-01 a HT-05): la clasificación arquitectural de las pruebas (pruebas de integración ubicadas en la carpeta Unit), el tiempo de ejecución de 31 minutos que compromete el pipeline CI/CD, la existencia de tres archivos excluidos como deuda técnica, la discrepancia entre el diseño del SlugGenerator y su comportamiento real, y la dependencia del entorno local para la ejecución limpia de pruebas Laravel. Estos hallazgos están documentados como deuda técnica priorizada para el Sprint 3 y no bloquean la entrega del Hito 2.
 
 ---
