@@ -1,207 +1,157 @@
-# Requisitos 
-## Para el Proyecto de Pruebas de Software
- 
-**Repositorio:** PS-GLangosta/bookstack-testing-project  
-**Sistema evaluado:** BookStack v24.x (PHP/Laravel)  
-**Estándar de referencia:** IEEE 29148 — Requisitos de sistemas y software  
-**Versión:** 1.2 — Sprint 1
- 
+# REQUISITOS DEL SISTEMA
+
+## 1. Información general
+
+- **Repositorio:** `PS-GLangosta/bookstack-testing-project`
+- **Sistema evaluado:** BookStack v24.x
+- **Tipo de sistema:** Plataforma wiki autohospedada para gestión de documentación
+- **Estándar de referencia:** IEEE 29148 — Requisitos de sistemas y software
+- **Versión:** 1.2 — Sprint 1
+
 ---
- 
-## 1. Requisitos Funcionales (RF)
- 
-Derivados del análisis del código fuente de BookStack y de su documentación oficial.
-Cada requisito está vinculado al módulo que lo implementa y a los casos de prueba que lo verifican.
- 
----
- 
+
+## 2. Requisitos funcionales
+
+Los siguientes requisitos funcionales han sido derivados del análisis del sistema BookStack y de su documentación oficial. Cada requisito se vincula con un módulo funcional del sistema y con los casos de prueba que lo verifican.
+
 ### RF-01 — Gestión de libros
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `BookService` |
-| **Casos de prueba** | UT-BK-01 al UT-BK-05, IT-BK-01 al IT-BK-05 |
- 
+**Módulo:** Gestión de libros  
+**Casos de prueba:** UT-BK-01 al UT-BK-05, IT-BK-01 al IT-BK-05
+
 - RF-01.1: El sistema debe permitir crear un libro con nombre obligatorio y descripción opcional.
-- RF-01.2: Al crear un libro, el sistema debe generar automáticamente un slug único a partir del nombre.
+- RF-01.2: Al crear un libro, el sistema debe generar automáticamente un identificador amigable único a partir del nombre.
 - RF-01.3: El sistema debe permitir editar el nombre y la descripción de un libro existente.
-- RF-01.4: Al eliminar un libro, el sistema debe eliminar en cascada todos sus capítulos y páginas.
-- RF-01.5: El listado de libros debe filtrar el contenido según los permisos del usuario autenticado.
----
- 
+- RF-01.4: Al eliminar un libro, el sistema debe eliminar su contenido asociado conforme a las reglas de negocio definidas.
+- RF-01.5: El listado de libros debe mostrar únicamente el contenido permitido para el usuario autenticado.
+
 ### RF-02 — Gestión de capítulos
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `ChapterService` |
-| **Casos de prueba** | Casos de ChapterService en UT |
- 
+**Módulo:** Gestión de capítulos  
+**Casos de prueba:** UT-CH-01 al UT-CH-05
+
 - RF-02.1: El sistema debe permitir crear capítulos dentro de un libro existente.
-- RF-02.2: Los capítulos deben poder reordenarse; el orden se refleja en el campo `priority`.
-- RF-02.3: Al eliminar un capítulo, el sistema debe eliminar en cascada todas sus páginas.
-- RF-02.4: Un capítulo debe heredar los permisos de acceso del libro al que pertenece.
----
- 
+- RF-02.2: Los capítulos deben poder reordenarse dentro del libro.
+- RF-02.3: Al eliminar un capítulo, el sistema debe eliminar su contenido asociado conforme a las reglas de negocio definidas.
+- RF-02.4: Un capítulo debe respetar la configuración de acceso definida para el libro al que pertenece.
+
 ### RF-03 — Gestión de páginas
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `PageService` |
-| **Casos de prueba** | UT-PG-01 al UT-PG-05 |
- 
-- RF-03.1: El sistema debe permitir crear páginas con contenido en formato HTML o Markdown.
-- RF-03.2: Cada actualización de una página debe generar una revisión histórica que preserve el contenido anterior.
-- RF-03.3: El sistema debe permitir restaurar una página a cualquier revisión histórica previa.
-- RF-03.4: El sistema debe permitir exportar el contenido de una página en los formatos: texto plano, HTML y PDF.
-- RF-03.5: Las páginas marcadas como borrador no deben ser visibles para usuarios que no sean su autor.
----
- 
-### RF-04 — Control de acceso por roles (RBAC)
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `PermissionService` |
-| **Casos de prueba** | UT-PM-01 al UT-PM-05, IT-PM-01 al IT-PM-06 |
- 
-- RF-04.1: El sistema debe implementar tres roles base: `admin`, `editor` y `viewer`.
-- RF-04.2: El rol `admin` debe tener acceso irrestricto a todo el contenido y configuración del sistema.
-- RF-04.3: El rol `editor` debe poder crear y editar contenido en los libros para los que tenga permiso.
-- RF-04.4: El rol `viewer` debe tener acceso de solo lectura al contenido accesible.
-- RF-04.5: Los permisos deben heredarse en la jerarquía: libro → capítulo → página.
-- RF-04.6: Un permiso explícito definido en un nivel inferior debe sobrescribir la herencia del nivel superior.
-- RF-04.7: El contenido sin permiso explícito de acceso público debe ser inaccesible para usuarios no autenticados.
----
- 
+**Módulo:** Gestión de páginas  
+**Casos de prueba:** UT-PG-01 al UT-PG-05
+
+- RF-03.1: El sistema debe permitir crear páginas con contenido editable.
+- RF-03.2: Cada actualización de una página debe generar una revisión histórica.
+- RF-03.3: El sistema debe permitir restaurar una página a una revisión anterior.
+- RF-03.4: El sistema debe permitir exportar el contenido de una página según los formatos soportados por el sistema.
+- RF-03.5: Las páginas en estado borrador deben respetar las restricciones de visibilidad definidas por el sistema.
+
+### RF-04 — Control de acceso por roles
+**Módulo:** Permisos y roles  
+**Casos de prueba:** UT-PM-01 al UT-PM-05, IT-PM-01 al IT-PM-06
+
+- RF-04.1: El sistema debe permitir administrar el acceso a nivel de libro, capítulo y página.
+- RF-04.2: El usuario administrador debe tener acceso completo a la administración del sistema.
+- RF-04.3: El usuario editor debe poder crear y modificar contenido en los recursos autorizados.
+- RF-04.4: El usuario lector debe tener acceso de solo lectura a los recursos permitidos.
+- RF-04.5: Los permisos deben respetar la jerarquía de contenido definida por el sistema.
+- RF-04.6: Un permiso definido en un nivel inferior debe poder sobrescribir la configuración heredada cuando aplique.
+- RF-04.7: El contenido restringido no debe ser accesible para usuarios no autenticados.
+
 ### RF-05 — Gestión de usuarios
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `UserService` |
-| **Casos de prueba** | UT-US-01 al UT-US-05 |
- 
-- RF-05.1: El sistema debe permitir crear usuarios con nombre, email único y contraseña.
-- RF-05.2: El email de un usuario debe ser único en el sistema; duplicados deben ser rechazados.
-- RF-05.3: La contraseña debe tener un mínimo de 8 caracteres; valores menores deben ser rechazados.
-- RF-05.4: Al eliminar un usuario, el contenido de su autoría debe reasignarse al administrador del sistema.
-- RF-05.5: El sistema debe admitir autenticación externa mediante LDAP y SAML2 como proveedores de identidad.
----
- 
+**Módulo:** Gestión de usuarios  
+**Casos de prueba:** UT-US-01 al UT-US-05
+
+- RF-05.1: El sistema debe permitir crear usuarios con nombre, correo electrónico y contraseña.
+- RF-05.2: El correo electrónico de un usuario debe ser único.
+- RF-05.3: El sistema debe validar la contraseña conforme a la política de seguridad definida.
+- RF-05.4: El sistema debe permitir administrar la pertenencia de usuarios a grupos o roles.
+- RF-05.5: El sistema debe admitir mecanismos de autenticación externa cuando estén habilitados.
+
 ### RF-06 — Búsqueda de contenido
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `SearchService` |
-| **Casos de prueba** | Casos SearchService, ST-03 |
- 
-- RF-06.1: El sistema debe indexar el contenido de libros, capítulos y páginas para búsqueda de texto libre.
-- RF-06.2: La búsqueda debe retornar resultados agrupados por tipo de entidad (libro, capítulo, página).
-- RF-06.3: La búsqueda con término inexistente debe retornar una colección vacía sin generar errores.
-- RF-06.4: El sistema debe respetar los permisos del usuario al retornar resultados de búsqueda.
----
- 
-### RF-07 — Generación de slugs
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | `SlugService` / `SlugGenerator` |
-| **Casos de prueba** | UT-SLG-01 al UT-SLG-05 |
- 
-- RF-07.1: El sistema debe generar slugs en minúsculas con palabras separadas por guiones a partir del nombre de cualquier entidad.
-- RF-07.2: Los caracteres especiales, tildes y signos de puntuación deben ser normalizados o eliminados del slug.
-- RF-07.3: Si el slug generado ya existe, el sistema debe agregar un sufijo numérico incremental para garantizar unicidad.
-- RF-07.4: Los slugs no deben exceder 191 caracteres; cadenas más largas deben ser truncadas.
-- RF-07.5: Una cadena vacía como entrada debe producir un error de validación.
----
- 
+**Módulo:** Búsqueda  
+**Casos de prueba:** ST-03
+
+- RF-06.1: El sistema debe indexar contenido de libros, capítulos y páginas para búsqueda.
+- RF-06.2: La búsqueda debe retornar resultados relacionados con el texto ingresado por el usuario.
+- RF-06.3: La búsqueda con un término inexistente debe retornar una respuesta vacía.
+- RF-06.4: El sistema debe respetar los permisos del usuario al mostrar resultados.
+
+### RF-07 — Identificadores amigables
+**Módulo:** Slugs / identificadores amigables  
+**Casos de prueba:** UT-SLG-01 al UT-SLG-05
+
+- RF-07.1: El sistema debe generar identificadores amigables en formato legible a partir del nombre de la entidad.
+- RF-07.2: El sistema debe normalizar caracteres especiales y eliminar signos no válidos.
+- RF-07.3: Si el identificador ya existe, el sistema debe generar una variante única.
+- RF-07.4: El sistema debe validar que el identificador generado cumpla con las restricciones de longitud.
+- RF-07.5: El sistema debe rechazar entradas vacías o inválidas.
+
 ### RF-08 — API REST
- 
-| Campo | Detalle |
-|-------|---------|
-| **Módulo** | Controladores de API (`/api/`) |
-| **Casos de prueba** | IT-API-01 al IT-API-06 |
- 
-- RF-08.1: El sistema debe exponer una API REST para operaciones CRUD sobre libros, capítulos y páginas.
-- RF-08.2: Toda solicitud a la API debe autenticarse mediante token; solicitudes sin token deben retornar HTTP 401.
-- RF-08.3: Las respuestas de la API deben seguir el formato JSON con los campos: `id`, `name`, `slug`, `created_at`, `updated_at`.
-- RF-08.4: La solicitud de un recurso inexistente debe retornar HTTP 404 con mensaje descriptivo.
-- RF-08.5: La eliminación exitosa de un recurso debe retornar HTTP 204 sin cuerpo.
+**Módulo:** API  
+**Casos de prueba:** IT-API-01 al IT-API-06
+
+- RF-08.1: El sistema debe exponer una API REST para operaciones sobre los recursos principales.
+- RF-08.2: Toda solicitud a la API debe autenticarse según el mecanismo definido.
+- RF-08.3: La API debe responder con formato JSON.
+- RF-08.4: La solicitud de un recurso inexistente debe retornar el código HTTP correspondiente.
+- RF-08.5: La eliminación exitosa de un recurso debe retornar una respuesta sin contenido.
+
 ---
- 
-## 2. Requisitos No Funcionales (RNF)
- 
-Derivados de las características del sistema y del modelo de calidad ISO/IEC 25010.
- 
----
- 
+
+## 3. Requisitos no funcionales
+
+Los siguientes requisitos no funcionales se derivan de las características del sistema y del modelo de calidad ISO/IEC 25010.
+
 ### RNF-01 — Rendimiento
- 
-| Atributo ISO 25010 | Eficiencia de desempeño |
-|--------------------|------------------------|
- 
-- RNF-01.1: La búsqueda de contenido indexado debe retornar resultados en menos de 2 segundos para bases de datos con hasta 10,000 páginas.
-- RNF-01.2: Las operaciones CRUD básicas sobre libros, capítulos y páginas vía API deben completarse en menos de 500 ms bajo carga normal.
-- RNF-01.3: El sistema debe soportar al menos 50 usuarios concurrentes sin degradación visible del tiempo de respuesta.
-- RNF-01.4: La generación de exportaciones PDF de páginas de hasta 50,000 palabras no debe superar los 5 segundos.
----
- 
+**Atributo ISO 25010:** Eficiencia de desempeño
+
+- RNF-01.1: La búsqueda de contenido indexado debe responder en un tiempo aceptable bajo carga normal.
+- RNF-01.2: Las operaciones CRUD básicas vía interfaz o API deben completarse en tiempos consistentes bajo carga normal.
+- RNF-01.3: El sistema debe soportar múltiples usuarios concurrentes sin degradación significativa.
+- RNF-01.4: La generación de exportaciones de páginas extensas debe completarse en un tiempo razonable.
+
 ### RNF-02 — Seguridad
- 
-| Atributo ISO 25010 | Seguridad |
-|--------------------|-----------|
- 
-- RNF-02.1: Las contraseñas deben almacenarse con hash bcrypt; nunca en texto plano.
-- RNF-02.2: El sistema debe proteger todos los endpoints contra ataques CSRF mediante tokens de formulario.
-- RNF-02.3: Los tokens de API deben tener longitud mínima de 32 caracteres y generarse con entropía criptográfica.
-- RNF-02.4: El acceso a contenido restringido por un usuario no autorizado debe retornar HTTP 403, nunca revelar el contenido parcialmente.
-- RNF-02.5: El sistema debe sanitizar el contenido HTML de las páginas para prevenir ataques XSS.
----
- 
+**Atributo ISO 25010:** Seguridad
+
+- RNF-02.1: Las contraseñas deben almacenarse mediante un algoritmo de hashing seguro.
+- RNF-02.2: El sistema debe proteger las operaciones sensibles contra ataques CSRF.
+- RNF-02.3: Los tokens de acceso de la API deben generarse de forma segura.
+- RNF-02.4: El acceso no autorizado a contenido restringido debe ser denegado.
+- RNF-02.5: El sistema debe sanitizar contenido HTML para reducir el riesgo de XSS.
+
 ### RNF-03 — Mantenibilidad
- 
-| Atributo ISO 25010 | Mantenibilidad |
-|--------------------|---------------|
- 
-- RNF-03.1: La cobertura de pruebas unitarias del código de servicios debe ser igual o superior al 80% de líneas.
-- RNF-03.2: La cobertura de ramas (branch coverage) en los servicios bajo prueba debe ser igual o superior al 70%.
-- RNF-03.3: Cada clase de servicio debe tener responsabilidad única (principio SRP); no debe superar las 300 líneas de código.
-- RNF-03.4: El pipeline CI/CD debe ejecutar la suite completa de pruebas en menos de 10 minutos.
----
- 
+**Atributo ISO 25010:** Mantenibilidad
+
+- RNF-03.1: La cobertura de pruebas unitarias del código bajo prueba debe cumplir el umbral definido por el proyecto.
+- RNF-03.2: El pipeline de integración continua debe ejecutar la suite de pruebas en un tiempo adecuado al proyecto.
+- RNF-03.3: Las clases y módulos del sistema deben mantener una responsabilidad clara y acotada.
+
 ### RNF-04 — Portabilidad
- 
-| Atributo ISO 25010 | Portabilidad |
-|--------------------|-------------|
- 
-- RNF-04.1: El sistema debe ser instalable en Linux (Ubuntu 22.04+), macOS 13+ y Windows 10+ con WSL2.
-- RNF-04.2: El sistema debe funcionar con PHP 8.1, 8.2 y 8.3 sin cambios en el código fuente.
-- RNF-04.3: El sistema debe ser compatible con MySQL 8.0+, MariaDB 10.4+ y SQLite 3 (modo testing).
-- RNF-04.4: El sistema debe poder desplegarse mediante Docker sin configuración adicional del entorno anfitrión.
----
- 
+**Atributo ISO 25010:** Portabilidad
+
+- RNF-04.1: El sistema debe poder ejecutarse en entornos compatibles con la pila tecnológica definida por el proyecto.
+- RNF-04.2: El sistema debe funcionar con las versiones de PHP soportadas por el proyecto.
+- RNF-04.3: El sistema debe ser desplegable mediante Docker.
+- RNF-04.4: El sistema debe poder utilizar motores de base de datos compatibles con el entorno de pruebas.
+
 ### RNF-05 — Usabilidad
- 
-| Atributo ISO 25010 | Usabilidad |
-|--------------------|-----------|
- 
-- RNF-05.1: Un usuario nuevo con rol editor debe ser capaz de crear su primer libro, capítulo y página en menos de 5 minutos sin documentación adicional.
-- RNF-05.2: Los mensajes de error de validación deben indicar el campo específico que falló y la razón del fallo.
-- RNF-05.3: La interfaz debe ser responsive y utilizable en dispositivos con ancho de pantalla mínimo de 320px.
----
- 
+**Atributo ISO 25010:** Usabilidad
+
+- RNF-05.1: Un usuario nuevo debe poder realizar las tareas principales sin requerir asistencia adicional.
+- RNF-05.2: Los mensajes de error deben ser claros y específicos.
+- RNF-05.3: La interfaz debe ser usable en pantallas de distintos tamaños.
+
 ### RNF-06 — Fiabilidad
- 
-| Atributo ISO 25010 | Fiabilidad |
-|--------------------|-----------|
- 
-- RNF-06.1: Las operaciones de escritura (crear, editar, eliminar) deben ser atómicas; un fallo parcial no debe dejar datos en estado inconsistente.
-- RNF-06.2: El sistema de revisiones históricas de páginas debe garantizar que ninguna versión previa se pierda por una actualización.
-- RNF-06.3: La eliminación en cascada (libro → capítulos → páginas) debe completarse íntegramente o no ejecutarse (transacción).
+**Atributo ISO 25010:** Fiabilidad
+
+- RNF-06.1: Las operaciones de escritura deben ser atómicas.
+- RNF-06.2: El historial de revisiones de páginas debe preservarse correctamente.
+- RNF-06.3: Las eliminaciones en cascada deben ejecutarse de forma consistente.
+
 ---
- 
-## 3. Matriz de trazabilidad RF → Casos de prueba
- 
+
+## 4. Matriz de trazabilidad
+
 | Requisito | Sprint 1 (diseño) | Sprint 2 Unit | Sprint 2 Integración | Sprint 3 Sistema |
-|-----------|-------------------|---------------|----------------------|------------------|
+| --- | --- | --- | --- | --- |
 | RF-01 | #6 | #15 | #22 | ST-01 |
 | RF-02 | #6 | #15 | #22 | ST-01 |
 | RF-03 | #7 | #16 | — | ST-03 |
@@ -214,9 +164,3 @@ Derivados de las características del sistema y del modelo de calidad ISO/IEC 25
 | RNF-02 | — | #17 | #24 | ST-02 |
 | RNF-03 | — | #18 | — | — |
 | RNF-04 | #13 | #13 | — | — |
- 
-> Los números de la columna Sprint 1 corresponden a issues GitHub (#6, #7, etc.).
- 
----
- 
-*Documento de Requisitos — BookStack Testing · UNSA 2026 · Versión 1.0*  
