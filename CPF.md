@@ -404,18 +404,25 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 **Catálogo de pruebas**
 
+**Catálogo de pruebas**
+
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | CPF-05-01 | Listar usuarios desde panel de administración | Mostrar usuarios registrados y opciones administrativas. | f+ |
-| 2 | CPF-05-02 | Crear usuario con rol Administrador y External Authentication ID vacío | Crear usuario administrador y permitir dejar vacío el identificador externo cuando se usa autenticación por correo. | f+ |
-| 3 | CPF-05-03 | Crear usuario con rol Editor y External Authentication ID vacío | Crear usuario editor y permitir acciones de creación/edición según los permisos asignados. | f+ |
-| 4 | CPF-05-04 | Crear usuario con rol Viewer y External Authentication ID vacío | Crear usuario viewer y limitarlo a consulta según los permisos asignados. | f+ |
-| 5 | CPF-05-05 | Crear usuario con External Authentication ID informado | Guardar el usuario con identificador externo para vinculación SAML2, OIDC o LDAP cuando el entorno lo utilice. | f+ |
-| 6 | CPF-05-06 | Crear usuario con nombre vacío | Rechazar creación por campo obligatorio. | f- |
-| 7 | CPF-05-07 | Crear usuario con correo inválido o duplicado | Rechazar creación por formato incorrecto o por duplicidad de cuenta. | f- |
-| 8 | CPF-05-08 | Editar nombre, correo, rol y External Authentication ID de usuario existente | Guardar cambios y reflejar rol y vinculación externa cuando corresponda. | f+ |
-| 9 | CPF-05-09 | Intentar eliminar el último administrador | Bloquear la acción para evitar dejar el sistema sin administrador. | f- |
-| 10 | CPF-05-10 | Buscar usuario por nombre o correo | Filtrar resultados coincidentes correctamente. | f+ |
+| 1 | CPF-05-01 | Listar usuarios desde el panel de administración | Mostrar los usuarios registrados con sus opciones de gestión. | f+ |
+| 2 | CPF-05-02 | Crear usuario con rol Administrador y External Authentication ID vacío | Crear correctamente el usuario administrador permitiendo el identificador externo vacío cuando se utiliza autenticación por correo. | f+ |
+| 3 | CPF-05-03 | Crear usuario con External Authentication ID informado | Registrar correctamente el identificador externo para autenticación mediante SAML2, OIDC o LDAP. | f+ |
+| 4 | CPF-05-04 | Crear usuario con nombre vacío | Rechazar la creación por tratarse de un campo obligatorio. | f- |
+| 5 | CPF-05-05 | Crear usuario con correo de formato inválido | Rechazar la creación indicando formato de correo inválido. | f- |
+| 6 | CPF-05-06 | Crear usuario con correo duplicado | Impedir la creación por duplicidad de correo electrónico. | f- |
+| 7 | CPF-05-07 | Editar nombre de un usuario existente | Guardar el nuevo nombre y reflejar el cambio en el listado de usuarios. | f+ |
+| 8 | CPF-05-08 | Editar correo, rol y External Authentication ID de un usuario | Guardar correctamente los cambios realizados. | f+ |
+| 9 | CPF-05-09 | Actualizar usuario con nombre de un solo carácter | Aceptar el valor límite y guardar el cambio correctamente. | f+ |
+| 10 | CPF-05-10 | Eliminar un usuario que no es administrador | Eliminar el usuario y retirarlo del listado. | f+ |
+| 11 | CPF-05-11 | Eliminar usuario reasignando la propiedad de su contenido | Reasignar correctamente el contenido al nuevo propietario indicado. | f+ |
+| 12 | CPF-05-12 | Intentar eliminar el último administrador del sistema | Bloquear la operación para evitar dejar el sistema sin administradores. | f- |
+| 13 | CPF-05-13 | Intentar eliminar el usuario Guest | Impedir la eliminación del usuario Guest mostrando el mensaje correspondiente. | f- |
+| 14 | CPF-05-14 | Usuario sin permiso "Administrar usuarios" intenta gestionar cuentas | Denegar la creación, edición y eliminación de usuarios. | f- |
+| 15 | CPF-05-15 | Buscar usuario por nombre o correo | Mostrar únicamente los usuarios que coincidan con el criterio de búsqueda. | f+ |
 
 ---
 
@@ -444,10 +451,21 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | CPF-06-01 | Crear token API con nombre válido | Generar token y mostrarlo una sola vez. | f+ |
-| 2 | CPF-06-02 | Crear token API con nombre vacío | Rechazar creación por campo obligatorio. | f- |
-| 3 | CPF-06-03 | Consultar lista de tokens existentes | Mostrar tokens registrados sin exponer secreto completo. | f+ |
-| 4 | CPF-06-04 | Revocar token activo y usarlo luego en API | Revocar token y rechazar solicitudes posteriores. | f- |
+| 1 | CPF-06-01 | Crear un token API para un usuario | Generar el token y mostrar el secreto únicamente durante su creación. | f+ |
+| 2 | CPF-06-02 | Crear un token sin fecha de expiración | Asignar automáticamente una expiración de largo plazo. | f+ |
+| 3 | CPF-06-03 | Visualizar el secreto del token después de creado | No volver a mostrar el secreto del token. | f+ |
+| 4 | CPF-06-04 | Listar los tokens API de un usuario | Mostrar correctamente el nombre, identificador y fecha de expiración. | f+ |
+| 5 | CPF-06-05 | Editar nombre y fecha de expiración de un token | Guardar correctamente las modificaciones realizadas. | f+ |
+| 6 | CPF-06-06 | Revocar un token API activo | Eliminar el token e impedir su uso posterior. | f+ |
+| 7 | CPF-06-07 | Usuario sin permiso "Acceder a la API" visualiza su perfil | Ocultar la sección de Tokens API. | f- |
+| 8 | CPF-06-08 | Administrador visualiza los tokens de otro usuario | Permitir la visualización, pero impedir la creación de nuevos tokens. | f- |
+| 9 | CPF-06-09 | Administrador elimina el token de otro usuario | Eliminar correctamente el token seleccionado. | f+ |
+| 10 | CPF-06-10 | Realizar una petición a la API sin token | Rechazar la solicitud con error de autenticación. | f- |
+| 11 | CPF-06-11 | Realizar una petición con un token de formato inválido | Rechazar la solicitud por token inválido. | f- |
+| 12 | CPF-06-12 | Realizar una petición con un token inexistente | Rechazar la solicitud por token no registrado. | f- |
+| 13 | CPF-06-13 | Realizar una petición con un secreto incorrecto | Rechazar la solicitud por credenciales inválidas. | f- |
+| 14 | CPF-06-14 | Utilizar un token API expirado | Denegar el acceso indicando que el token ha expirado. | f- |
+| 15 | CPF-06-15 | Usuario sin permiso "Acceder a la API" utiliza un token válido | Rechazar la petición por falta de permisos. | f- |
 
 ---
 
@@ -476,16 +494,22 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | CPF-07-01 | Crear rol personalizado con permisos de lectura | Crear rol y mostrarlo en la lista. | f+ |
-| 2 | CPF-07-02 | Crear rol con nombre vacío | Rechazar el formulario por campo obligatorio. | f- |
-| 3 | CPF-07-03 | Crear rol con nombre duplicado | Impedir duplicidad de rol. | f- |
-| 4 | CPF-07-04 | Editar permisos de un rol existente | Guardar cambios y aplicar permisos actualizados. | f+ |
-| 5 | CPF-07-05 | Eliminar rol personalizado sin usuarios asociados | Eliminar rol correctamente. | f+ |
-| 6 | CPF-07-06 | Intentar eliminar rol crítico del sistema | Bloquear eliminación o mostrar advertencia. | f- |
-| 7 | CPF-07-07 | Asignar permiso global de creación de contenido | Permitir al usuario crear contenido autorizado. | f+ |
-| 8 | CPF-07-08 | Usuario Viewer intenta acceder a Settings | Denegar acceso al panel administrativo. | f- |
-| 9 | CPF-07-09 | Usuario Editor accede a funciones de edición permitidas | Mostrar opciones de edición en contenido autorizado. | f+ |
-| 10 | CPF-07-10 | Usuario sin permiso accede directo a ruta restringida | Retornar 403 o redirigir con acceso denegado. | f- |
+| 1 | CPF-07-01 | Crear un rol personalizado con permisos asignados | Crear el rol y mostrarlo correctamente en la lista de roles. | f+ |
+| 2 | CPF-07-02 | Crear un rol con nombre vacío | Rechazar la creación por campo obligatorio. | f- |
+| 3 | CPF-07-03 | Crear un rol con nombre duplicado | Impedir la creación de un rol duplicado. | f- |
+| 4 | CPF-07-04 | Modificar los permisos de un rol existente | Guardar los cambios y aplicar inmediatamente los nuevos permisos. | f+ |
+| 5 | CPF-07-05 | Eliminar un rol personalizado sin usuarios asociados | Eliminar correctamente el rol. | f+ |
+| 6 | CPF-07-06 | Intentar eliminar un rol crítico del sistema | Bloquear la eliminación del rol. | f- |
+| 7 | CPF-07-07 | Asignar permisos globales de creación de contenido | Permitir la creación de contenido según los permisos asignados. | f+ |
+| 8 | CPF-07-08 | Usuario sin permiso "users-manage" intenta acceder a Settings | Denegar el acceso al panel de administración. | f- |
+| 9 | CPF-07-09 | Validar permisos sobre contenido propio y ajeno | Permitir únicamente las acciones autorizadas según el tipo de permiso. | f+ |
+| 10 | CPF-07-10 | Usuario sin permiso accede directamente a una ruta restringida | Redirigir o denegar el acceso a la ruta protegida. | f- |
+| 11 | CPF-07-11 | Eliminar un rol con usuarios asociados | Reasignar correctamente los usuarios al rol seleccionado antes de eliminarlo. | f+ |
+| 12 | CPF-07-12 | Intentar retirar el rol Admin al último administrador | Bloquear la operación mostrando el mensaje correspondiente. | f- |
+| 13 | CPF-07-13 | Eliminar un rol con permisos de entidad asociados | Eliminar también los permisos vinculados al rol. | f+ |
+| 14 | CPF-07-14 | Crear un rol copiando otro existente | Crear el nuevo rol heredando correctamente la configuración del rol origen. | f+ |
+| 15 | CPF-07-15 | Registrar un External Authentication ID superior al límite permitido | Rechazar el valor por exceder la longitud máxima permitida. | f- |
+
 
 ---
 
