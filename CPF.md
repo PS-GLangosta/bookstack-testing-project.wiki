@@ -579,12 +579,12 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | Elemento | Valor válido | Valor inválido |
 | :--- | :--- | :--- |
-| Nombre del rol | Nombre no vacío y único dentro del sistema. | Nombre vacío o ya registrado por otro rol. |
-| Permisos del rol | Permisos asignados según la configuración establecida. | Permisos inexistentes o insuficientes para realizar la acción solicitada. |
-| Administración de roles | El usuario posee permisos para crear, editar o eliminar roles. | El usuario no posee permisos para administrar roles. |
-| Eliminación de roles | El rol es personalizado y puede eliminarse. | El rol corresponde a un rol del sistema (Admin o Public) o la operación no está permitida. |
-| Roles con usuarios asociados | Los usuarios son reasignados antes de eliminar el rol. | Se intenta eliminar el rol sin resolver la reasignación cuando corresponde. |
-| Acceso a funcionalidades administrativas | El usuario cuenta con el permiso requerido para acceder a Settings y gestionar roles. | El usuario intenta acceder o modificar recursos administrativos sin autorización. |
+| Nombre del rol | Cadena no vacía de hasta 100 caracteres. Puede contener letras, números, espacios y caracteres especiales permitidos (por ejemplo: `-`, `_`). Debe ser único dentro del sistema. | Nombre vacío, que exceda la longitud máxima permitida o que ya exista otro rol con el mismo nombre. |
+| Permisos asignados | Uno o más permisos válidos seleccionados de la lista definida por el sistema. | Permisos inexistentes, inválidos o sin seleccionar cuando la operación los requiere. |
+| Administración de roles | El usuario posee el permiso requerido para crear, editar o eliminar roles. | El usuario no posee permisos suficientes para administrar roles. |
+| Eliminación de roles | El rol corresponde a un rol personalizado permitido para su eliminación. | Se intenta eliminar un rol del sistema (por ejemplo, **Admin** o **Public**) o un rol cuya eliminación está restringida. |
+| Roles con usuarios asociados | Los usuarios son reasignados correctamente antes de eliminar el rol. | Se intenta eliminar el rol sin realizar la reasignación requerida. |
+| Acceso a funcionalidades administrativas | El usuario posee los permisos necesarios para acceder a **Settings** y administrar roles. | El usuario intenta acceder o modificar funcionalidades administrativas sin autorización. |
 
 **Catálogo de pruebas**
 
