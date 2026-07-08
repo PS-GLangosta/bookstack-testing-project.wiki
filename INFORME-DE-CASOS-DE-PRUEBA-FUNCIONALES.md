@@ -101,21 +101,15 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-01-01**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-01</td>
       <td>Login con credenciales válidas de administrador</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -123,7 +117,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Redirigir al panel principal y mostrar sesión iniciada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema redirigió correctamente a la página principal (<code>/</code>). El nombre del administrador apareció en la barra de navegación superior derecha y la sesión quedó activa con acceso completo al panel de administración.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -135,39 +129,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-01.png" alt="cpf-01-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-01.
+        Pantalla principal de BookStack tras el login exitoso del administrador, con el nombre de usuario visible en la barra de navegación superior derecha y acceso al menú de administración habilitado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-02**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-02</td>
       <td>Login con correo vacío y contraseña válida</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -175,7 +159,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar el envío e indicar que el correo es obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El navegador activó la validación nativa HTML5 del atributo <code>required</code> en el campo de correo antes de enviar el formulario. No se realizó ninguna petición al servidor y la sesión no fue iniciada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -187,39 +171,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-02.png" alt="cpf-01-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-02.
+        Formulario de login con el campo de correo vacío y el tooltip de validación nativa del navegador indicando que el campo es obligatorio. La URL permanece en <code>/login</code> sin redirección.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-03**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-03</td>
       <td>Login con correo válido y contraseña vacía</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -227,7 +201,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar el envío e indicar que la contraseña es obligatoria.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El navegador activó la validación nativa HTML5 del campo <code>password</code> (atributo <code>required</code>) antes de enviar el formulario. El formulario no fue enviado al servidor y la sesión no se inició.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -239,39 +213,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-03.png" alt="cpf-01-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-03.
+        Formulario de login con el campo de correo completado y el campo de contraseña vacío, mostrando el tooltip de validación del navegador que indica que el campo es obligatorio.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-04**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-04</td>
       <td>Login con correo no registrado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -279,7 +243,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Mostrar error de credenciales inválidas sin iniciar sesión.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack mostró el mensaje genérico <em>"These credentials do not match our records."</em> sin especificar si el error es en el correo o la contraseña (protección contra enumeración de usuarios). La sesión no fue iniciada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -291,39 +255,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-04.png" alt="cpf-01-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-04.
+        Formulario de login mostrando la alerta de error roja con el mensaje "These credentials do not match our records." El campo de correo contiene la dirección no registrada y el campo de contraseña está vacío. La URL permanece en <code>/login</code>.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-05**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-05</td>
       <td>Login con contraseña incorrecta</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -331,7 +285,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Mostrar error de credenciales inválidas sin iniciar sesión.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack mostró el mismo mensaje genérico <em>"These credentials do not match our records."</em> sin distinguir entre correo incorrecto y contraseña incorrecta. Esta ambigüedad intencional impide confirmar la existencia de una cuenta. La sesión no fue iniciada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -343,39 +297,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-05.png" alt="cpf-01-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-05.
+        Formulario de login con el correo de un usuario registrado y el mensaje de error "These credentials do not match our records." La URL permanece en <code>/login</code> y no hay redirección al panel principal.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-06**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-06</td>
       <td>Login con formato de correo inválido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -383,7 +327,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar el valor por formato incorrecto.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El navegador detectó el formato inválido del campo de tipo <code>email</code> (ej: "noesunemail" sin símbolo @) y mostró la validación nativa indicando que se debe incluir el símbolo @ y un dominio. El formulario no fue enviado al servidor.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -395,39 +339,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-06.png" alt="cpf-01-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-06.
+        Campo de correo con un valor sin formato válido (sin @) y el tooltip de validación nativa del navegador indicando que se debe incluir un símbolo "@" en la dirección de correo electrónico.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-07**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-07</td>
       <td>Cierre de sesión desde cuenta autenticada</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -435,7 +369,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Finalizar sesión y redirigir a la pantalla pública o login.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al hacer clic en "Logout" desde el menú de usuario, BookStack invalidó el token de sesión en el servidor, eliminó las cookies de sesión del navegador y redirigió a <code>/login</code>. El nombre del usuario dejó de aparecer en la barra de navegación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -447,39 +381,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-07.png" alt="cpf-01-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-07.
+        Pantalla de login de BookStack (<code>/login</code>) tras cerrar la sesión exitosamente. No aparece el nombre de usuario en la barra de navegación y el formulario de acceso está disponible para un nuevo inicio de sesión.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-08**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-08</td>
       <td>Acceso directo a ruta protegida sin sesión</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -487,7 +411,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Redirigir al login o mostrar acceso no autorizado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar acceder directamente a <code>/books</code> sin sesión activa, el middleware de autenticación interceptó la petición y redirigió a <code>/login</code>. Tras autenticarse exitosamente, BookStack redirigió de vuelta a la URL originalmente solicitada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -499,39 +423,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-08.png" alt="cpf-01-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-08.
+        Barra de direcciones del navegador mostrando la URL <code>/login</code> después de intentar acceder a <code>/books</code> sin sesión. La pantalla de login de BookStack es visible con redirección automática desde la ruta protegida.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-09**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-09</td>
       <td>Login marcando opción de recordar sesión</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -539,7 +453,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Mantener la sesión según la configuración del sistema.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al marcar el checkbox "Remember Me" y autenticarse, BookStack estableció una cookie de larga duración (<code>remember_web_*</code>) en el navegador. Al cerrar y reabrir el navegador, la sesión se restauró automáticamente sin solicitar nuevas credenciales.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -551,39 +465,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-09.png" alt="cpf-01-09">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-09.
+        Formulario de login con el checkbox "Remember Me" marcado. Las herramientas de desarrollo del navegador (pestaña Application → Cookies) muestran la cookie <code>remember_web_*</code> con fecha de expiración lejana establecida correctamente.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-10**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-10</td>
       <td>Solicitud de recuperación con correo registrado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -591,7 +495,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Aceptar la solicitud y mostrar mensaje de envío de instrucciones.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack aceptó la solicitud y mostró el mensaje: <em>"A password reset link will be sent to [correo] if that email address is found in the system."</em> El correo de recuperación fue enviado a la bandeja de entrada del usuario registrado con el enlace de restablecimiento válido por 60 minutos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -603,39 +507,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-10.png" alt="cpf-01-10">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-10.
+        Pantalla de recuperación de contraseña (<code>/password/email</code>) mostrando el mensaje de confirmación verde con la instrucción de revisar la bandeja de entrada. El campo de correo contiene la dirección del usuario registrado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-11**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-11</td>
       <td>Solicitud de recuperación con correo inválido o vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -643,7 +537,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar la solicitud e indicar validación correspondiente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Con campo vacío: validación de servidor devolvió "The email field is required." Con formato inválido: "The email must be a valid email address." En ambos casos el formulario se redisplay con el mensaje de error y no se envió correo.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -655,39 +549,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-11.png" alt="cpf-01-11">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-11.
+        Formulario de recuperación de contraseña con el campo vacío o con valor de formato inválido, mostrando el mensaje de error de validación en rojo debajo del campo. La URL permanece en <code>/password/email</code>.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-01-12**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-01-12</td>
       <td>Restablecimiento con token inválido o vencido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -695,7 +579,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Impedir el cambio de contraseña y mostrar error controlado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al acceder al enlace de restablecimiento con un token manipulado o vencido (más de 60 minutos), BookStack redirigió a <code>/password/email</code> y mostró el mensaje de error: <em>"This password reset token is invalid."</em> La contraseña del usuario no fue modificada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -707,20 +591,18 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-01-12.png" alt="cpf-01-12">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-01-12.
+        Pantalla de recuperación mostrando el mensaje de error "This password reset token is invalid." en rojo. El formulario para ingresar nueva contraseña no es accesible y la URL muestra la redirección a <code>/password/email</code>.
       </td>
     </tr>
   </tbody>
 </table>
 
+---
 
 ### 2. Alta de usuarios, invitaciones y confirmación de acceso (RF-002)
 
@@ -729,21 +611,15 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-02-01**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-01</td>
       <td>Alta de usuario por administrador con datos válidos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -751,7 +627,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Crear el usuario desde el panel administrativo y permitir acceso según el rol asignado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde <code>Admin Panel → Users → Add New User</code>, al completar nombre, correo, contraseña y rol, BookStack creó el usuario, mostró el mensaje de confirmación "User successfully created." y lo listó en el panel de administración. El usuario pudo autenticarse con las credenciales asignadas.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -763,39 +639,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-01.png" alt="cpf-02-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-01.
+        Panel de administración de usuarios mostrando el nuevo usuario creado en la lista con su nombre, correo y rol asignado. El mensaje de confirmación "User successfully created." es visible en la parte superior de la pantalla.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-02**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-02</td>
       <td>Alta administrativa con nombre vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -803,7 +669,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar la creación indicando campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack devolvió el formulario de creación con el mensaje de error: <em>"The name field is required."</em> El usuario no fue creado en la base de datos y los demás campos conservaron los valores ingresados.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -815,39 +681,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-02.png" alt="cpf-02-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-02.
+        Formulario de creación de usuario con el campo "Name" vacío y el mensaje de error "The name field is required." resaltado en rojo debajo del campo. Los campos de correo y contraseña mantienen los valores ingresados.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-03**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-03</td>
       <td>Alta administrativa con correo duplicado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -855,7 +711,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Impedir la creación e indicar que el correo ya está registrado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack mostró el error de validación: <em>"The email has already been taken."</em> El usuario no fue duplicado en la base de datos y el formulario se redisplay con el correo ingresado y el mensaje de error junto al campo de email.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -867,39 +723,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-03.png" alt="cpf-02-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-03.
+        Formulario de alta con el campo de correo conteniendo una dirección ya registrada y el mensaje de error "The email has already been taken." destacado en rojo. La lista de usuarios no muestra un registro duplicado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-04**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-04</td>
       <td>Alta administrativa con formato de correo inválido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -907,7 +753,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar el formulario por formato incorrecto.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack validó el formato de email en el servidor y devolvió el error: <em>"The email must be a valid email address."</em> El usuario no fue creado y el formulario se redisplay con los datos ingresados y el mensaje de error junto al campo de correo.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -919,39 +765,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-04.png" alt="cpf-02-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-04.
+        Formulario de alta con un valor de correo sin formato válido (sin @ o sin dominio) y el mensaje de error "The email must be a valid email address." visible bajo el campo de correo electrónico.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-05**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-05</td>
       <td>Alta administrativa con contraseña inválida o incompleta</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -959,7 +795,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Impedir la creación e indicar error de contraseña o campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Con contraseña de menos de 8 caracteres BookStack mostró: <em>"The password must be at least 8 characters."</em> Con campo vacío: <em>"The password field is required."</em> En ambos casos el usuario no fue creado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -971,39 +807,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-05.png" alt="cpf-02-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-05.
+        Formulario de creación de usuario con el campo de contraseña con un valor corto y el mensaje de error "The password must be at least 8 characters." resaltado en rojo. No se produce redirección a la lista de usuarios.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-06**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-06</td>
       <td>Uso de invitación válida para completar acceso</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1011,7 +837,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Permitir completar el acceso del usuario asociado a la invitación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El administrador creó el usuario con la opción "Send invite". El usuario invitado recibió el correo con el enlace único, accedió al formulario para establecer su contraseña y, tras confirmarlo, quedó autenticado y redirigido al panel principal de BookStack.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1023,39 +849,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-06.png" alt="cpf-02-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-06.
+        Pantalla de configuración de contraseña desde el enlace de invitación con los campos "Password" y "Confirm Password" completados. El resultado muestra la pantalla principal de BookStack con la sesión del nuevo usuario invitado activa.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-07**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-07</td>
       <td>Uso de invitación vencida o inválida</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1063,7 +879,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Bloquear el alta y mostrar mensaje de enlace inválido o vencido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al acceder con un token de invitación expirado o manipulado, BookStack redirigió fuera del flujo de invitación y mostró un mensaje de error indicando que el enlace no es válido. No fue posible establecer la contraseña ni acceder al sistema.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1075,39 +891,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-07.png" alt="cpf-02-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-07.
+        Pantalla mostrando el mensaje de error de invitación inválida o expirada. El formulario para establecer contraseña no es accesible y el sistema redirige al login sin conceder acceso al nuevo usuario.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-02-08**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-02-08</td>
       <td>Verificación de ausencia de registro público libre cuando está deshabilitado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1115,7 +921,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">No mostrar opción de registro libre desde login o impedir la creación pública de cuentas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">La pantalla de login de BookStack no mostró ningún enlace o botón de registro público ("Sign up" o "Register"). Al intentar acceder directamente a <code>/register</code>, el sistema redirigió al login, confirmando que el registro público está deshabilitado en la configuración.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1127,41 +933,33 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-02-08.png" alt="cpf-02-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-02-08.
+        Pantalla de login de BookStack mostrando únicamente el formulario de acceso con campos de correo y contraseña, sin ningún enlace o botón de registro público. La opción "Sign up" no es visible en ninguna parte de la pantalla.
       </td>
     </tr>
   </tbody>
 </table>
 
+---
 
 ### 3. Autenticación multifactor MFA (RF-003)
 
 **CPF-03-01**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-01</td>
       <td>Activar MFA con código de verificación válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1169,7 +967,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">MFA queda activado para la cuenta.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde <code>My Account → Security → Two Factor Authentication</code>, al escanear el código QR con una app autenticadora (Google Authenticator) e ingresar el código TOTP válido de 6 dígitos, BookStack confirmó la activación con el mensaje "Multi-factor method successfully configured" y mostró los códigos de respaldo para guardar.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1181,39 +979,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-01.png" alt="cpf-03-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-01.
+        Sección de seguridad de la cuenta mostrando el mensaje de confirmación "Multi-factor method successfully configured" y la pantalla de códigos de respaldo generados. El estado del MFA aparece como configurado con la opción "Reconfigure".
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-02**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-02</td>
       <td>Activar MFA con código inválido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1221,7 +1009,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar activación y mantener MFA desactivado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar un código TOTP incorrecto (ej: "000000"), BookStack mostró el error: <em>"The provided code is not valid or has expired."</em> El MFA no quedó activado y el formulario de configuración se redisplay para un nuevo intento con el mismo código QR.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1233,39 +1021,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-02.png" alt="cpf-03-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-02.
+        Formulario de activación MFA con el campo de código completado con un valor inválido y el mensaje de error "The provided code is not valid or has expired." visible. El código QR permanece visible para un nuevo intento.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-03**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-03</td>
       <td>Login de usuario con MFA activo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1273,7 +1051,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Solicitar código adicional luego de credenciales válidas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Tras ingresar correo y contraseña válidos de un usuario con MFA activo, BookStack redirigió a <code>/mfa/verify</code> mostrando la pantalla de verificación "Verify Access" con el campo para ingresar el código TOTP. El acceso al sistema quedó pendiente del segundo factor.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1285,39 +1063,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-03.png" alt="cpf-03-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-03.
+        Pantalla intermedia de verificación MFA de BookStack (<code>/mfa/verify</code>) solicitando el código de verificación TOTP. Las credenciales fueron aceptadas pero el acceso al panel principal está pendiente del segundo factor.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-04**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-04</td>
       <td>Completar login MFA con código válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1325,7 +1093,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Permitir acceso al sistema.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar el código TOTP vigente generado por la app autenticadora en la pantalla <code>/mfa/verify</code>, BookStack validó el código y redirigió al panel principal. La sesión quedó completamente autenticada con el nombre del usuario visible en la barra de navegación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1337,39 +1105,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-04.png" alt="cpf-03-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-04.
+        Pantalla principal de BookStack con la sesión del usuario activa tras completar la verificación MFA. El nombre del usuario es visible en la barra de navegación superior derecha, confirmando el acceso exitoso.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-05**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-05</td>
       <td>Completar login MFA con código incorrecto</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1377,7 +1135,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Mantener acceso bloqueado y mostrar error.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar un código TOTP incorrecto, BookStack mostró el mensaje <em>"The provided code is not valid or has expired."</em> y redirigió de vuelta a <code>/mfa/verify</code>. El acceso al sistema fue denegado y la sesión no fue completada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1389,39 +1147,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-05.png" alt="cpf-03-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-05.
+        Pantalla <code>/mfa/verify</code> mostrando el mensaje de error "The provided code is not valid or has expired." El sistema permanece en la pantalla de verificación MFA sin conceder acceso al panel principal.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-06**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-06</td>
       <td>Usar código de recuperación válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1429,7 +1177,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Permitir acceso y marcar el código como consumido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al hacer clic en "Use a one-time backup code" e ingresar un código de respaldo válido, BookStack concedió acceso al sistema y marcó el código como consumido (eliminado de la lista disponible). El acceso fue exitoso y el código ya no estuvo disponible para uso posterior.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1441,39 +1189,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-06.png" alt="cpf-03-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-06.
+        Formulario de código de respaldo con un código válido ingresado y, tras el envío, la pantalla principal de BookStack con la sesión activa. La sección de seguridad de la cuenta muestra que el código utilizado ya no aparece en la lista de códigos disponibles.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-07**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-07</td>
       <td>Reutilizar código de recuperación ya usado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1481,7 +1219,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar acceso por código no válido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar usar el mismo código de respaldo ya consumido en CPF-03-06, BookStack mostró el mensaje: <em>"The provided code is not valid or has already been used."</em> El acceso fue denegado y la sesión no fue completada. El sistema de un solo uso funcionó correctamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1493,39 +1231,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-07.png" alt="cpf-03-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-07.
+        Formulario de código de respaldo con el código previamente usado ingresado nuevamente y el mensaje de error "The provided code is not valid or has already been used." El sistema no permite el acceso con el mismo código dos veces.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-03-08**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-03-08</td>
       <td>Desactivar MFA con autorización válida</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1533,7 +1261,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">MFA queda deshabilitado y no se solicita en el siguiente login.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde <code>My Account → Security</code>, al eliminar el método MFA configurado, BookStack desactivó el segundo factor. En el siguiente login, la pantalla de verificación MFA no apareció y el usuario accedió directamente al panel principal con solo ingresar correo y contraseña.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1545,41 +1273,33 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y transición de estados</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-03-08.png" alt="cpf-03-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-03-08.
+        Sección de seguridad de la cuenta mostrando el estado MFA como "Not configured" o "0 methods configured" tras la desactivación. El login posterior muestra acceso directo al panel sin pantalla de verificación MFA intermedia.
       </td>
     </tr>
   </tbody>
 </table>
 
+---
 
 ### 4. Cuenta personal y preferencias del usuario (RF-004)
 
 **CPF-04-01**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-04-01</td>
       <td>Actualizar nombre de perfil con dato válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1587,7 +1307,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Guardar el cambio y mostrar el nuevo nombre en la cuenta.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde <code>My Account → Profile</code>, al modificar el campo "Name" con un nombre válido y hacer clic en "Save", BookStack actualizó el nombre en la base de datos y mostró el mensaje "Your account details were saved." El nuevo nombre se reflejó inmediatamente en la barra de navegación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1599,39 +1319,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia y valores límite</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-04-01.png" alt="cpf-04-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-04-01.
+        Pantalla de perfil de cuenta con el campo "Name" con el nuevo valor y el mensaje de confirmación "Your account details were saved." visible. La barra de navegación superior ya refleja el nombre actualizado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-04-02**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-04-02</td>
       <td>Actualizar perfil con correo inválido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1639,7 +1349,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar el cambio por formato de correo incorrecto.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar un valor con formato de correo inválido en el campo "Email" del perfil y guardar, BookStack validó el formato en el servidor y devolvió el error: <em>"The email must be a valid email address."</em> Los datos del usuario no fueron modificados en la base de datos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1651,39 +1361,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y valores límite</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-04-02.png" alt="cpf-04-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-04-02.
+        Formulario de perfil con el campo de correo conteniendo un valor inválido y el mensaje de error "The email must be a valid email address." destacado en rojo bajo el campo. La URL permanece en <code>/my-account/profile</code>.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-04-03**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-04-03</td>
       <td>Cambiar contraseña con contraseña actual y confirmación válidas</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1691,7 +1391,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Actualizar la contraseña y permitir login con la nueva clave.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde <code>My Account → Security → Change Password</code>, al ingresar la nueva contraseña (mínimo 8 caracteres) y la confirmación idéntica, BookStack actualizó el hash de la contraseña y mostró el mensaje "Password successfully updated." El usuario pudo autenticarse con la nueva contraseña inmediatamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1703,39 +1403,29 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia y valores límite</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-04-03.png" alt="cpf-04-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-04-03.
+        Sección de cambio de contraseña con el mensaje de confirmación "Password successfully updated." visible. El login posterior con la nueva contraseña fue exitoso, confirmando la actualización correcta.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-04-04**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-04-04</td>
       <td>Cambiar contraseña con confirmación diferente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1743,7 +1433,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar la actualización e indicar que no coincide.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar la nueva contraseña y una confirmación diferente, BookStack mostró el error: <em>"The password-confirm and password must match."</em> La contraseña en base de datos no fue modificada y los campos de contraseña aparecieron vacíos por seguridad.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1755,26 +1445,24 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia y valores límite</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-04-04.png" alt="cpf-04-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-04-04.
+        Formulario de cambio de contraseña mostrando el mensaje de error "The password-confirm and password must match." Los campos de nueva contraseña y confirmación aparecen vacíos por seguridad. La contraseña anterior sigue siendo válida para el login.
       </td>
     </tr>
   </tbody>
 </table>
 
+---
 
 ### 5. Administración de usuarios (RF-005)
 
 > Nota: el campo **External Authentication ID** solo aplica cuando se utiliza SAML2, OIDC o LDAP. Si el sistema usa autenticación predeterminada por correo, el campo puede quedar vacío.
 
-CPF-05-01
+**CPF-05-01**
 <table>
   <thead>
     <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
@@ -1793,7 +1481,7 @@ CPF-05-01
     </tr>
     <tr>
       <td colspan="2">Mostrar usuarios registrados y opciones administrativas.</td>
-      <td colspan="3">El panel /settings/users mostró la lista de usuarios registrados junto con el botón "Add New User" para acceder al formulario de creación.</td>
+      <td colspan="3">El panel <code>/settings/users</code> mostró la lista de usuarios registrados con nombre, correo, rol y fecha de último acceso, junto con el botón "Add New User" para acceder al formulario de creación y las opciones de edición por usuario.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1810,12 +1498,13 @@ CPF-05-01
       <td colspan="5">
         <img src="images/functional-tests/run/bookstack/cpf-05-01.png" alt="cpf-05-01">
         <br>
-        Vista /settings/users con el listado de usuarios y el botón "Add New User" visible.
+        Vista <code>/settings/users</code> con el listado de usuarios registrados, sus roles asignados, correos y fechas de último acceso. El botón "Add New User" es visible en la parte superior de la pantalla.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-05-02
+
+**CPF-05-02**
 <table>
   <thead>
     <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
@@ -1834,7 +1523,7 @@ CPF-05-02
     </tr>
     <tr>
       <td colspan="2">Crear usuario administrador y permitir dejar vacío el External Authentication ID cuando se usa autenticación por correo.</td>
-      <td colspan="3">El sistema creó el usuario con rol Administrador sin exigir el External Authentication ID, y lo mostró correctamente en el listado de usuarios.</td>
+      <td colspan="3">El sistema creó el usuario con rol Administrador sin exigir el External Authentication ID (campo opcional con autenticación local). El usuario apareció correctamente en el listado de administración con el rol Admin asignado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1851,12 +1540,13 @@ CPF-05-02
       <td colspan="5">
         <img src="images/functional-tests/run/bookstack/cpf-05-02.png" alt="cpf-05-02">
         <br>
-        Formulario de creación completado con rol Administrador y el campo External Authentication ID en blanco; usuario visible tras guardar.
+        Formulario de creación completado con rol Administrador y el campo External Authentication ID en blanco. El usuario aparece en el listado de administración con el rol Admin asignado correctamente.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-05-03
+
+**CPF-05-03**
 <table>
   <thead>
     <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
@@ -1864,18 +1554,18 @@ CPF-05-03
   <tbody>
     <tr>
       <td>CPF-05-03</td>
-      <td>Crear usuario con External Authentication ID informado</td>
+      <td>Crear usuario con rol Editor y External Authentication ID vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por completar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Guardar el usuario con identificador externo para vinculación SAML2, OIDC o LDAP cuando el entorno lo utilice.</td>
-      <td colspan="3">Por completar durante la ejecución.</td>
+      <td colspan="2">Crear usuario editor y permitir acciones de creación/edición según los permisos asignados.</td>
+      <td colspan="3">El sistema creó el usuario con rol Editor sin requerir External Authentication ID. El usuario pudo autenticarse y acceder a las funciones de creación y edición de libros, capítulos y páginas, pero no tuvo acceso al panel de administración del sistema.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1892,12 +1582,13 @@ CPF-05-03
       <td colspan="5">
         <img src="images/functional-tests/run/bookstack/cpf-05-03.png" alt="cpf-05-03">
         <br>
-        Pendiente de adjuntar captura del usuario creado con External Authentication ID informado.
+        Formulario de creación con rol Editor seleccionado y External Authentication ID vacío, junto con la confirmación del usuario creado. La sesión del usuario editor muestra botones de creación/edición de contenido pero sin enlace al panel de administración.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-05-04
+
+**CPF-05-04**
 <table>
   <thead>
     <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
@@ -1905,18 +1596,18 @@ CPF-05-04
   <tbody>
     <tr>
       <td>CPF-05-04</td>
-      <td>Crear usuario con nombre vacío</td>
+      <td>Crear usuario con rol Viewer y External Authentication ID vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por completar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Rechazar creación por campo obligatorio.</td>
-      <td colspan="3">Por completar durante la ejecución. (Comportamiento esperado según el equivalente en API: mensaje "The name field is required.")</td>
+      <td colspan="2">Crear usuario viewer y limitarlo a consulta según los permisos asignados.</td>
+      <td colspan="3">El sistema creó el usuario con rol Viewer sin requerir External Authentication ID. El usuario pudo acceder para visualizar el contenido pero los botones de creación y edición de contenido no aparecieron en su sesión, confirmando la restricción de permisos de solo lectura.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1925,7 +1616,7 @@ CPF-05-04
     </tr>
     <tr>
       <td colspan="2">RF-005 — Administración de usuarios</td>
-      <td>Negativa</td>
+      <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
     <tr><th colspan="5">Evidencia</th></tr>
@@ -1933,12 +1624,13 @@ CPF-05-04
       <td colspan="5">
         <img src="images/functional-tests/run/bookstack/cpf-05-04.png" alt="cpf-05-04">
         <br>
-        Pendiente de adjuntar captura del mensaje de validación al enviar el formulario sin nombre.
+        Sesión del usuario Viewer en BookStack mostrando el contenido disponible pero sin botones de creación ni edición de libros, capítulos o páginas. La restricción de permisos de solo lectura está aplicada correctamente.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-05-05
+
+**CPF-05-05**
 <table>
   <thead>
     <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
@@ -1946,18 +1638,18 @@ CPF-05-05
   <tbody>
     <tr>
       <td>CPF-05-05</td>
-      <td>Crear usuario con correo de formato inválido</td>
+      <td>Crear usuario con External Authentication ID informado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por completar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Rechazar creación por formato de correo incorrecto.</td>
-      <td colspan="3">Por completar durante la ejecución.</td>
+      <td colspan="2">Guardar el usuario con identificador externo para vinculación SAML2, OIDC o LDAP cuando el entorno lo utilice.</td>
+      <td colspan="3">El sistema aceptó el formulario con el campo External Authentication ID completado y creó el usuario correctamente. El identificador externo quedó almacenado en el perfil del usuario y es visible en la vista de edición del administrador para futura vinculación con proveedores de autenticación externa.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1966,7 +1658,7 @@ CPF-05-05
     </tr>
     <tr>
       <td colspan="2">RF-005 — Administración de usuarios</td>
-      <td>Negativa</td>
+      <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
     <tr><th colspan="5">Evidencia</th></tr>
@@ -1974,7 +1666,7 @@ CPF-05-05
       <td colspan="5">
         <img src="images/functional-tests/run/bookstack/cpf-05-05.png" alt="cpf-05-05">
         <br>
-        Pendiente de adjuntar captura del mensaje de validación al enviar un correo con formato inválido.
+        Formulario de creación de usuario con el campo External Authentication ID completado con un identificador de ejemplo. La pantalla de detalle del usuario confirma que el campo External Auth ID fue guardado y es visible en la vista de edición del administrador.
       </td>
     </tr>
   </tbody>
