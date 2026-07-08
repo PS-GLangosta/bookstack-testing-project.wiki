@@ -471,10 +471,49 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 **Análisis de técnicas**
 
+### Técnicas aplicadas
+
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Partición de equivalencia | Se separan escenarios válidos e inválidos para formularios, permisos, recursos y acciones principales. |
-| Transición de estados | Se revisan cambios entre estados como activo/inactivo, borrador/publicado, vigente/revocado o eliminado/restaurado. |
+| Partición de equivalencia | Se evalúan distintos tipos de tokens y solicitudes, considerando tokens válidos, inexistentes, expirados, con formato incorrecto y usuarios con o sin permiso de acceso a la API. |
+| Análisis de valores límite | Se verifica el comportamiento cuando no se especifica una fecha de expiración, asignando el valor por defecto establecido por el sistema. |
+| Casos de uso | Se validan los flujos completos de creación, consulta, actualización, revocación y utilización de tokens API. |
+| Transición de estados | Se comprueba el cambio de estado de un token durante su ciclo de vida (creado, activo, expirado y revocado), verificando que el sistema responda correctamente en cada transición. |
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee el permiso **Acceder a la API** | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ |
+| El token existe | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| El token está vigente | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El token no ha sido revocado | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El formato del token es válido | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| El secreto del token es correcto | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| **Acciones** | | | | | | | | |
+| Permitir el acceso a la API | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Rechazar la solicitud | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### Criterios de validación utilizados
+
+| Elemento | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Nombre del token | Cadena de texto válida que identifica el token. | Vacío o formato no aceptado por el sistema (si aplica). |
+| Fecha de expiración | Fecha futura o sin especificar (el sistema asigna automáticamente el valor por defecto). | Fecha ya vencida al momento de utilizar el token. |
+| Token API | Existe en el sistema y pertenece al usuario correspondiente. | Token inexistente o eliminado (revocado). |
+| Formato del token | Cumple la estructura generada por el sistema. | Token incompleto, alterado o con formato incorrecto. |
+| Secreto del token | Coincide exactamente con el generado durante su creación. | Secreto modificado o incorrecto. |
+| Permiso **Acceder a la API** | El usuario posee el permiso requerido para realizar solicitudes mediante la API. | El usuario no posee el permiso, aunque el token sea válido. |
+
+### Transición de estados del token API
+
+| Estado actual | Evento | Estado siguiente |
+| :--- | :--- | :--- |
+| Creado | El token es generado y queda disponible para su utilización. | Activo |
+| Activo | Se alcanza la fecha de expiración configurada. | Expirado |
+| Activo | El usuario revoca o elimina el token. | Revocado |
+| Expirado | El usuario genera un nuevo token. | Creado |
+| Revocado | El usuario genera un nuevo token. | Creado |
 
 **Catálogo de pruebas**
 
@@ -518,6 +557,34 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | :--- | :--- |
 | Tabla de decisión | Se validan combinaciones de rol, permiso, estado del recurso y acción solicitada. |
 | Pruebas negativas | Se fuerzan entradas inválidas, permisos insuficientes o rutas no autorizadas para verificar control de errores. |
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee permisos para administrar roles | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| El nombre del rol es válido | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El nombre del rol no está duplicado | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El rol corresponde a un rol del sistema (Admin/Public) | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ |
+| El rol tiene usuarios asociados | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+| El usuario intenta acceder a una función restringida sin permiso | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✓ | ✓ |
+| **Acciones** | | | | | | | | |
+| Crear o actualizar el rol | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Mostrar error de validación | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Denegar acceso a la funcionalidad | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✓ | ✓ |
+| Bloquear eliminación del rol | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ |
+| Solicitar reasignación de usuarios antes de eliminar el rol | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+
+### Criterios de validación utilizados
+
+| Elemento | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Nombre del rol | Nombre no vacío y único dentro del sistema. | Nombre vacío o ya registrado por otro rol. |
+| Permisos del rol | Permisos asignados según la configuración establecida. | Permisos inexistentes o insuficientes para realizar la acción solicitada. |
+| Administración de roles | El usuario posee permisos para crear, editar o eliminar roles. | El usuario no posee permisos para administrar roles. |
+| Eliminación de roles | El rol es personalizado y puede eliminarse. | El rol corresponde a un rol del sistema (Admin o Public) o la operación no está permitida. |
+| Roles con usuarios asociados | Los usuarios son reasignados antes de eliminar el rol. | Se intenta eliminar el rol sin resolver la reasignación cuando corresponde. |
+| Acceso a funcionalidades administrativas | El usuario cuenta con el permiso requerido para acceder a Settings y gestionar roles. | El usuario intenta acceder o modificar recursos administrativos sin autorización. |
 
 **Catálogo de pruebas**
 
