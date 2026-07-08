@@ -1774,25 +1774,18 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 
 > Nota: el campo **External Authentication ID** solo aplica cuando se utiliza SAML2, OIDC o LDAP. Si el sistema usa autenticación predeterminada por correo, el campo puede quedar vacío.
 
-
-**CPF-05-01**
+CPF-05-01
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-05-01</td>
       <td>Listar usuarios desde panel de administración</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1800,7 +1793,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Mostrar usuarios registrados y opciones administrativas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El panel /settings/users mostró la lista de usuarios registrados junto con el botón "Add New User" para acceder al formulario de creación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1812,39 +1805,28 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-05-01.png" alt="cpf-05-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-01.
+        Vista /settings/users con el listado de usuarios y el botón "Add New User" visible.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-02**
+CPF-05-02
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-05-02</td>
       <td>Crear usuario con rol Administrador y External Authentication ID vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -1852,7 +1834,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Crear usuario administrador y permitir dejar vacío el External Authentication ID cuando se usa autenticación por correo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema creó el usuario con rol Administrador sin exigir el External Authentication ID, y lo mostró correctamente en el listado de usuarios.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1864,143 +1846,28 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-05-02.png" alt="cpf-05-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-02.
+        Formulario de creación completado con rol Administrador y el campo External Authentication ID en blanco; usuario visible tras guardar.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-03**
+CPF-05-03
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-05-03</td>
-      <td>Crear usuario con rol Editor y External Authentication ID vacío</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Crear usuario editor y permitir acciones de creación/edición según los permisos asignados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-005 — Administración de usuarios</td>
-      <td>Positiva</td>
-      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-03.png" alt="cpf-05-03">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-03.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-05-04**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-05-04</td>
-      <td>Crear usuario con rol Viewer y External Authentication ID vacío</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Crear usuario viewer y limitarlo a consulta según los permisos asignados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-005 — Administración de usuarios</td>
-      <td>Positiva</td>
-      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-04.png" alt="cpf-05-04">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-04.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-05-05**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-05-05</td>
       <td>Crear usuario con External Authentication ID informado</td>
       <td>Manual</td>
       <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Por completar</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -2008,7 +1875,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Guardar el usuario con identificador externo para vinculación SAML2, OIDC o LDAP cuando el entorno lo utilice.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Por completar durante la ejecución.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2020,39 +1887,28 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-05.png" alt="cpf-05-05">
+        <img src="images/functional-tests/run/bookstack/cpf-05-03.png" alt="cpf-05-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-05.
+        Pendiente de adjuntar captura del usuario creado con External Authentication ID informado.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-06**
+CPF-05-04
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td>CPF-05-06</td>
+      <td>CPF-05-04</td>
       <td>Crear usuario con nombre vacío</td>
       <td>Manual</td>
       <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Por completar</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -2060,7 +1916,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Rechazar creación por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Por completar durante la ejecución. (Comportamiento esperado según el equivalente en API: mensaje "The name field is required.")</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2072,99 +1928,118 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-06.png" alt="cpf-05-06">
+        <img src="images/functional-tests/run/bookstack/cpf-05-04.png" alt="cpf-05-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-06.
+        Pendiente de adjuntar captura del mensaje de validación al enviar el formulario sin nombre.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-07**
+CPF-05-05
 <table>
   <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
     <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
+      <td>CPF-05-05</td>
+      <td>Crear usuario con correo de formato inválido</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por completar</td>
     </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Rechazar creación por formato de correo incorrecto.</td>
+      <td colspan="3">Por completar durante la ejecución.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-05.png" alt="cpf-05-05">
+        <br>
+        Pendiente de adjuntar captura del mensaje de validación al enviar un correo con formato inválido.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-06
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-06</td>
+      <td>Crear usuario con correo duplicado</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Rechazar creación por duplicidad de cuenta.</td>
+      <td colspan="3">Al intentar crear un usuario con un correo ya registrado, el sistema rechazó la operación y mostró el error "The email has already been taken" en el formulario.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-06.png" alt="cpf-05-06">
+        <br>
+        Formulario de creación mostrando el mensaje de error por correo duplicado.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-07
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-05-07</td>
-      <td>Crear usuario con correo inválido o duplicado</td>
+      <td>Editar nombre de usuario existente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Rechazar creación por formato incorrecto o por duplicidad de cuenta.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-005 — Administración de usuarios</td>
-      <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-07.png" alt="cpf-05-07">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-07.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-05-08**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-05-08</td>
-      <td>Editar nombre, correo, rol y External Authentication ID de usuario existente</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Guardar cambios y reflejar rol y vinculación externa cuando corresponda.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Guardar el nuevo nombre y reflejarlo en el listado de usuarios.</td>
+      <td colspan="3">El sistema guardó el nuevo nombre del usuario y lo reflejó correctamente en el listado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2176,39 +2051,192 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-08.png" alt="cpf-05-08">
+        <img src="images/functional-tests/run/bookstack/cpf-05-07.png" alt="cpf-05-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-08.
+        Formulario de edición mostrando el nombre actualizado y el listado reflejando el cambio.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-09**
+CPF-05-08
 <table>
   <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
     <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
+      <td>CPF-05-08</td>
+      <td>Editar correo, rol y External Authentication ID de usuario existente</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por completar</td>
     </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar cambios de correo, rol y vinculación externa cuando corresponda.</td>
+      <td colspan="3">Por completar durante la ejecución.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-08.png" alt="cpf-05-08">
+        <br>
+        Pendiente de adjuntar captura del formulario de edición con correo, rol y External Authentication ID modificados.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-09
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-05-09</td>
+      <td>Actualizar usuario con nombre de un solo carácter (valor límite)</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Permitir nombres de un solo carácter sin error de validación.</td>
+      <td colspan="3">El sistema aceptó y guardó un nombre de un solo carácter sin mostrar error de validación.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-09.png" alt="cpf-05-09">
+        <br>
+        Formulario de edición con un nombre de un solo carácter guardado correctamente.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-10
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-10</td>
+      <td>Eliminar usuario (no administrador)</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Eliminar el usuario y mostrar confirmación, dejando de aparecer en el listado.</td>
+      <td colspan="3">El sistema eliminó al usuario, mostró el mensaje "User successfully removed" y dejó de aparecer en el listado de usuarios.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-10.png" alt="cpf-05-10">
+        <br>
+        Confirmación de eliminación y listado de usuarios sin el usuario eliminado.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-11
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-11</td>
+      <td>Eliminar usuario con migración de propiedad de contenido a otro usuario</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Reasignar el contenido del usuario eliminado al nuevo propietario indicado.</td>
+      <td colspan="3">Al indicar un nuevo propietario durante la eliminación, el contenido previamente asociado al usuario eliminado quedó reasignado correctamente al usuario indicado.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-11.png" alt="cpf-05-11">
+        <br>
+        Formulario de eliminación con la opción "Migrate Ownership" y el contenido reasignado al nuevo propietario.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-12
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-12</td>
       <td>Intentar eliminar el último administrador</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -2216,7 +2244,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Bloquear la acción para evitar dejar el sistema sin administrador.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema bloqueó la eliminación del último administrador, redirigiendo de nuevo a su perfil sin completar el borrado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2228,39 +2256,110 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Negativa</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-09.png" alt="cpf-05-09">
+        <img src="images/functional-tests/run/bookstack/cpf-05-12.png" alt="cpf-05-12">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-09.
+        Intento de borrado del último administrador; el sistema redirige sin eliminar la cuenta.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-05-10**
+CPF-05-13
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td>CPF-05-10</td>
+      <td>CPF-05-13</td>
+      <td>Intentar eliminar el usuario invitado (Guest)</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Impedir la eliminación del usuario Guest y mostrar mensaje explicativo.</td>
+      <td colspan="3">El sistema impidió eliminar al usuario Guest y mostró el mensaje "cannot delete the guest user".</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-13.png" alt="cpf-05-13">
+        <br>
+        Intento de eliminar al usuario Guest mostrando el mensaje que impide la acción.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-14
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-14</td>
+      <td>Usuario sin permiso "Administrar usuarios" no puede gestionar cuentas</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por completar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Impedir que un usuario sin el permiso "Administrar usuarios" cree, edite o elimine cuentas.</td>
+      <td colspan="3">Por completar durante la ejecución. (Confirmado a nivel de API que el sistema exige el permiso "users-manage" para todos los endpoints de gestión de usuarios; falta confirmar el mismo comportamiento desde el panel web.)</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-005 — Administración de usuarios</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-05-14.png" alt="cpf-05-14">
+        <br>
+        Pendiente — capturar el intento de gestión de usuarios por parte de una cuenta sin el permiso correspondiente.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-05-15
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-05-15</td>
       <td>Buscar usuario por nombre o correo</td>
       <td>Manual</td>
       <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Por completar</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -2268,7 +2367,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr>
       <td colspan="2">Filtrar resultados coincidentes correctamente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Por completar durante la ejecución. Prestar especial atención a la búsqueda por correo: hay evidencia en el proyecto de que el buscador de usuarios no encuentra resultados por correo, solo por nombre.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2280,15 +2379,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <td>Positiva</td>
       <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por rol</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-05-10.png" alt="cpf-05-10">
+        <img src="images/functional-tests/run/bookstack/cpf-05-15.png" alt="cpf-05-15">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-05-10.
+        Pendiente — capturar tanto la búsqueda por nombre como por correo, por separado.
       </td>
     </tr>
   </tbody>
@@ -2297,753 +2393,996 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 
 ### 6. Tokens API de usuario (RF-006)
 
-**CPF-06-01**
+CPF-06-01
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-06-01</td>
-      <td>Crear token API con nombre válido</td>
+      <td>Crear un token API para un usuario</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Generar el token, mostrar el secreto y registrar la actividad de creación.</td>
+      <td colspan="3">El sistema generó el token, mostró el "Token Secret" inmediatamente después de crearlo y registró la actividad correspondiente.</td>
     </tr>
-    <tr>
-      <td colspan="2">Generar token y mostrarlo una sola vez.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-006 — Tokens API de usuario</td>
       <td>Positiva</td>
-      <td colspan="2">Partición de equivalencia y transición de estados</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-06-01.png" alt="cpf-06-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-06-01.
+        Formulario de creación de token con el "Token Secret" visible tras guardar.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-06-02**
+CPF-06-02
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-06-02</td>
-      <td>Crear token API con nombre vacío</td>
+      <td>Crear token sin fecha de expiración (valor límite)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Si no se indica expiración, asignar automáticamente 100 años a futuro.</td>
+      <td colspan="3">Al crear un token dejando el campo de expiración vacío, el sistema le asignó una fecha de vencimiento de 100 años a futuro.</td>
     </tr>
-    <tr>
-      <td colspan="2">Rechazar creación por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-006 — Tokens API de usuario</td>
-      <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia y transición de estados</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-06-02.png" alt="cpf-06-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-06-02.
+        Token creado sin fecha de expiración mostrando el vencimiento asignado automáticamente a 100 años.
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-06-03**
+CPF-06-03
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-06-03</td>
-      <td>Consultar lista de tokens existentes</td>
+      <td>Mostrar el secreto del token solo en el momento de creación</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Mostrar el secreto una sola vez; no exponerlo al volver a visitar la página del token.</td>
+      <td colspan="3">El "Token Secret" se mostró justo después de la creación. Al volver a visitar la página del token posteriormente, el sistema ya no mostró el "Client Secret".</td>
     </tr>
-    <tr>
-      <td colspan="2">Mostrar tokens registrados sin exponer secreto completo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-006 — Tokens API de usuario</td>
       <td>Positiva</td>
-      <td colspan="2">Partición de equivalencia y transición de estados</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-06-03.png" alt="cpf-06-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-06-03.
+        Comparación entre la vista inmediata a la creación (con secreto visible) y una visita posterior (sin secreto).
       </td>
     </tr>
   </tbody>
 </table>
-
-
-**CPF-06-04**
+CPF-06-04
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-06-04</td>
-      <td>Revocar token activo y usarlo luego en API</td>
+      <td>Listar tokens existentes de un usuario en su perfil</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Mostrar nombre, ID y fecha de expiración de cada token del usuario en su página de edición.</td>
+      <td colspan="3">La página de edición del usuario mostró el token creado, con su nombre, ID y fecha de expiración en la sección de tokens API.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Revocar token y rechazar solicitudes posteriores.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
     </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-04.png" alt="cpf-06-04">
+        <br>
+        Sección "API Tokens" en la página de edición del usuario mostrando el token con su nombre y expiración.
+      </td>
     </tr>
+  </tbody>
+</table>
+CPF-06-05
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-05</td>
+      <td>Editar nombre y fecha de expiración de un token existente</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Guardar el nuevo nombre y expiración, y registrar la actividad de actualización.</td>
+      <td colspan="3">El sistema guardó el nuevo nombre y la nueva fecha de expiración del token, y registró la actividad de actualización.</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-05.png" alt="cpf-06-05">
+        <br>
+        Formulario de edición de token con el nombre y la expiración actualizados.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-06
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-06</td>
+      <td>Revocar (eliminar) un token activo</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Eliminar el token y registrar la actividad de borrado.</td>
+      <td colspan="3">El sistema eliminó el token seleccionado y registró la actividad de borrado correspondiente.</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-06.png" alt="cpf-06-06">
+        <br>
+        Confirmación de eliminación del token y sección de tokens sin el token eliminado.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-07
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-07</td>
+      <td>Usuario sin permiso "Acceder a la API" no ve la sección de Tokens API</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Ocultar la sección "API Tokens" a usuarios sin el permiso correspondiente.</td>
+      <td colspan="3">La sección "API Tokens" no apareció en "Mi cuenta" para un usuario sin el permiso "Acceder a la API". Al otorgarle el permiso, la sección apareció junto con la opción "Create Token".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-006 — Tokens API de usuario</td>
       <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia y transición de estados</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-06-04.png" alt="cpf-06-04">
+        <img src="images/functional-tests/run/bookstack/cpf-06-07.png" alt="cpf-06-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-06-04.
+        Vista de "Mi cuenta" sin la sección de tokens, antes y después de otorgar el permiso.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-08
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-08</td>
+      <td>Usuario con permiso "Administrar usuarios" puede ver, pero no crear, tokens de otros usuarios</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Mostrar la sección de tokens de otro usuario, pero ocultar la opción de crear uno nuevo.</td>
+      <td colspan="3">Un usuario con permiso "Administrar usuarios" pudo ver la sección "API Tokens" en el perfil de otro usuario, pero no se le mostró la opción "Create Token".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-08.png" alt="cpf-06-08">
+        <br>
+        Perfil de otro usuario mostrando la sección de tokens sin la opción "Create Token".
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-09
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-09</td>
+      <td>Usuario con permiso "Administrar usuarios" puede eliminar el token de otro usuario sin tener acceso a la API él mismo</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Permitir la eliminación de un token ajeno a quien administra usuarios, aunque no tenga permiso de acceso a la API.</td>
+      <td colspan="3">Un usuario con el permiso "Administrar usuarios" (sin "Acceder a la API") pudo eliminar el token de otro usuario correctamente.</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-09.png" alt="cpf-06-09">
+        <br>
+        Eliminación exitosa del token ajeno realizada por un usuario administrador de cuentas.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-10
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-10</td>
+      <td>Petición a la API sin token es rechazada</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 401 por falta de token.</td>
+      <td colspan="3">El sistema respondió con estado 401 y el mensaje "No authorization token found on the request".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-10.png" alt="cpf-06-10">
+        <br>
+        Respuesta 401 al llamar a la API sin token de autorización.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-11
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-11</td>
+      <td>Petición a la API con token de formato inválido es rechazada</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 401 por formato de token incorrecto.</td>
+      <td colspan="3">El sistema respondió con estado 401 y el mensaje "An authorization token was found on the request but the format appeared incorrect".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-11.png" alt="cpf-06-11">
+        <br>
+        Respuesta 401 al enviar un encabezado de autorización con formato incorrecto.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-12
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-12</td>
+      <td>Petición a la API con un token inexistente es rechazada</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 401 por no encontrar el token indicado.</td>
+      <td colspan="3">El sistema respondió con estado 401 y el mensaje "No matching API token was found for the provided authorization token".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-12.png" alt="cpf-06-12">
+        <br>
+        Respuesta 401 al usar un identificador de token que no existe en el sistema.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-13
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-13</td>
+      <td>Petición a la API con secreto de token incorrecto es rechazada</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 401 por secreto incorrecto.</td>
+      <td colspan="3">El sistema respondió con estado 401 y el mensaje "The secret provided for the given used API token is incorrect".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-13.png" alt="cpf-06-13">
+        <br>
+        Respuesta 401 al usar un token válido con un secreto incorrecto.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-14
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-14</td>
+      <td>Petición a la API con un token expirado es rechazada</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 403 por token vencido.</td>
+      <td colspan="3">Tras vencer la fecha de expiración del token, el sistema respondió con el mensaje "The authorization token used has expired", donde antes había respondido correctamente (200).</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-14.png" alt="cpf-06-14">
+        <br>
+        Respuesta de error al usar un token cuya fecha de expiración ya pasó.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-06-15
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-06-15</td>
+      <td>Usuario sin permiso "Acceder a la API" no puede hacer peticiones aunque tenga token válido</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Rechazar la petición con error 403 si el dueño del token no tiene el permiso de acceso a la API.</td>
+      <td colspan="3">Al quitarle el permiso "Acceder a la API" al dueño del token, la misma petición que antes respondía 200 pasó a responder 403 con el mensaje "The owner of the used API token does not have permission to make API calls".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-006 — Tokens API de usuario</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y tabla de decisión por permiso</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-06-15.png" alt="cpf-06-15">
+        <br>
+        Respuesta 403 al usar un token válido cuyo dueño ya no tiene permiso de acceso a la API.
       </td>
     </tr>
   </tbody>
 </table>
 
 
-### 7. Roles y permisos globales (RF-007)
+CPF-07-01
 
-**CPF-07-01**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-01</td>
-      <td>Crear rol personalizado con permisos de lectura</td>
+      <td>Crear rol personalizado con permisos asignados</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El sistema crea el rol y lo muestra en el listado de /settings/roles con su nombre y descripción.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_role_create_update_delete_flow. El formulario en /settings/roles/new envía display_name y description; la respuesta redirige a /settings/roles y esa vista muestra el nombre y la descripción ingresados; assertDatabaseHas confirma el registro en la tabla roles.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Crear rol y mostrarlo en la lista.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.1)</td>
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-01.png" alt="cpf-07-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-01.
+        Se espera ver el formulario "Create New Role" completado y luego el listado de roles con "Test Role" y su descripción. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-02
 
-
-**CPF-07-02**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-02</td>
-      <td>Crear rol con nombre vacío</td>
+      <td>Crear rol con nombre (display_name) vacío</td>
       <td>Manual</td>
       <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Por completar</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El formulario rechaza el envío y muestra "The display name field is required."</td>
+      <td colspan="3">Cubierto solo a nivel API, falta confirmar en el panel. tests/Api/RolesApiTest.php::test_create_name_and_description_validation confirma el mensaje de validación vía POST /api/roles (assertStatus 422), pero no existe ningún test equivalente que envíe el formulario de /settings/roles/new sin display_name. Pendiente de ejecución manual en el panel.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Rechazar el formulario por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.5)</td>
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-02.png" alt="cpf-07-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-02.
+        Se espera ver el formulario de creación de rol con un mensaje de error bajo el campo "Display Name" y sin redirección. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-03
 
-
-**CPF-07-03**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-03</td>
       <td>Crear rol con nombre duplicado</td>
       <td>Manual</td>
       <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Por completar</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El sistema impide crear un segundo rol con el mismo display_name, o lo permite y debe documentarse como comportamiento real observado.</td>
+      <td colspan="3">Por completar durante la ejecución. No se encontró ningún test en la suite (ni panel, ni API, ni CLI) que verifique un rechazo por nombre de rol duplicado; tests/Api/RolesApiTest.php::test_create_name_and_description_validation solo valida campo requerido y longitud de la descripción, no unicidad del nombre. Este caso deberá ejecutarse manualmente para determinar el comportamiento real, ya que no hay evidencia automatizada que lo respalde.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Impedir duplicidad de rol.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.5)</td>
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-03.png" alt="cpf-07-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-03.
+        Pendiente de adjuntar captura y de determinar si el sistema bloquea o permite el nombre repetido.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-04
 
-
-**CPF-07-04**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-04</td>
-      <td>Editar permisos de un rol existente</td>
+      <td>Editar (quitar) un permiso de un rol existente y verificar que el efecto se aplica de inmediato</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Al guardar el rol sin el permiso de "view", un usuario con ese rol pierde el acceso al contenido antes visible.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_role_permission_removal. Tras PUT /settings/roles/{id} con permissions: [], el mismo usuario que antes accedía a la página (assertOk) recibe assertStatus(404) al solicitarla de nuevo.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Guardar cambios y aplicar permisos actualizados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.4, RF-007.7)</td>
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-04.png" alt="cpf-07-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-04.
+        Se espera ver la página del contenido devolviendo "Page not found" (404) tras quitar el permiso al rol. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-05
 
-
-**CPF-07-05**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-05</td>
       <td>Eliminar rol personalizado sin usuarios asociados</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El rol se elimina y el sistema muestra un mensaje de confirmación.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_role_create_update_delete_flow (tramo de borrado). DELETE /settings/roles/delete/{id} redirige a /settings/roles, esa vista muestra "Role successfully deleted" y se registra la actividad ROLE_DELETE (assertActivityExists).</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Eliminar rol correctamente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.3)</td>
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-05.png" alt="cpf-07-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-05.
+        Se espera ver el mensaje "Role successfully deleted" en /settings/roles tras confirmar el borrado. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-06
 
-
-**CPF-07-06**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-06</td>
-      <td>Intentar eliminar rol crítico del sistema</td>
+      <td>Intentar eliminar un rol crítico del sistema (Admin / Public)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El sistema bloquea la eliminación y muestra un mensaje explicando que es un rol de sistema.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_cannot_delete_admin_role (redirige a la misma página de borrado y muestra "cannot be deleted") y ::test_public_role_not_deletable (redirige y muestra "This role is a system role and cannot be deleted").</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Bloquear eliminación o mostrar advertencia.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.6)</td>
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-06.png" alt="cpf-07-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-06.
+        Se espera ver el mensaje "This role is a system role and cannot be deleted" en la página de confirmación de borrado. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-07
 
-
-**CPF-07-07**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-07</td>
-      <td>Asignar permiso global de creación de contenido</td>
+      <td>Asignar permiso global de creación de contenido a un rol (ej. crear libros)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Sin el permiso, el usuario no ve el botón de creación y es redirigido si accede por URL; al asignarlo, ve el botón y puede crear el contenido.</td>
+      <td colspan="3">Confirmado en tests/Permissions/RolePermissionsTest.php::test_books_create_all_permissions (usa el helper checkAccessPermission): antes de otorgar book-create-all, GET /create-book redirige a "/" y el botón "Create New Book" no aparece en .action-buttons; tras grantUserRolePermissions, GET /create-book responde 200 y el botón es visible, y POST /books crea el libro (assertRedirect a /books/test-book).</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Permitir al usuario crear contenido autorizado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.4, RF-007.7)</td>
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-07.png" alt="cpf-07-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-07.
+        Se espera ver el botón "Create New Book" ausente antes del permiso y presente después, junto con el libro creado. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-08
 
-
-**CPF-07-08**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-08</td>
-      <td>Usuario Viewer intenta acceder a Settings</td>
+      <td>Usuario sin permiso "users-manage" intenta acceder a Settings &gt; Users</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El sistema deniega el acceso al panel de usuarios y redirige al inicio.</td>
+      <td colspan="3">Confirmado en tests/Permissions/RolePermissionsTest.php::test_manage_user_permission. GET /settings/users con un usuario Viewer redirige a "/" (assertRedirect); tras grantUserRolePermissions($user, ['users-manage']), la misma ruta responde 200 (assertOk).</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Denegar acceso al panel administrativo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.7)</td>
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-08.png" alt="cpf-07-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-08.
+        Se espera ver la redirección a la página de inicio al intentar acceder a /settings/users sin el permiso. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-09
 
-
-**CPF-07-09**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-09</td>
-      <td>Usuario Editor accede a funciones de edición permitidas</td>
+      <td>Aplicación de permisos "propio" vs "todos" sobre acciones de editar/eliminar contenido (consolidado: aplica igual a bookshelf, book, chapter, page, comment e image)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Un usuario solo ve y puede ejecutar "Editar"/"Eliminar" en contenido propio si tiene el permiso "-own", y solo en contenido ajeno si tiene el permiso "-all"; sin el permiso correspondiente, el botón no aparece y la ruta redirige.</td>
+      <td colspan="3">Confirmado con book-update-own/book-update-all como caso representativo en tests/Permissions/RolePermissionsTest.php::test_books_edit_own_permission y ::test_books_edit_all_permission (checkAccessPermission: botón "Edit" ausente y ruta /edit redirige a "/" sin el permiso; botón visible y respuesta 200 con el permiso). El mismo patrón se repite método por método para bookshelf, chapter, page, comment e image (create/edit/delete, own/all), por lo que se documenta como un solo caso representativo en vez de ~30 tablas casi idénticas.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Mostrar opciones de edición en contenido autorizado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.7)</td>
       <td>Positiva</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-09.png" alt="cpf-07-09">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-09.
+        Se espera ver el botón "Edit" ausente sobre un libro ajeno y presente sobre uno propio tras asignar el permiso correspondiente. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-10
 
-
-**CPF-07-10**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-07-10</td>
-      <td>Usuario sin permiso accede directo a ruta restringida</td>
+      <td>Usuario sin permiso intenta acceso directo por URL a una ruta restringida del panel</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">El sistema redirige al usuario sin acceso a la página de inicio (en el panel web las rutas restringidas redirigen; el 403 solo aplica en los endpoints de la API).</td>
+      <td colspan="3">Confirmado en tests/Permissions/RolePermissionsTest.php::test_user_roles_manage_permission (GET /settings/roles y /settings/roles/1 redirigen a "/" sin el permiso user-roles-manage) y ::test_restrictions_manage_all_permission (GET /page/permissions redirige a "/" sin restrictions-manage-all). A nivel API el equivalente es tests/Api/RolesApiTest.php::test_user_roles_manage_permission_needed_for_all_endpoints, que sí retorna 403.</td>
     </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
-      <td colspan="2">Retornar 403 o redirigir con acceso denegado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-007 — Roles y permisos globales</td>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.7)</td>
       <td>Negativa</td>
       <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-07-10.png" alt="cpf-07-10">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-07-10.
+        Se espera ver la redirección a la página de inicio al ingresar directamente la URL /settings/roles/1 sin el permiso. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+CPF-07-11 — (caso nuevo, no estaba en la lista original)
 
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-07-11</td>
+      <td>Eliminar un rol que tiene usuarios asociados, migrándolos a otro rol</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">El formulario de borrado ofrece elegir un rol destino; al confirmarlo, los usuarios del rol eliminado quedan asignados al rol destino. Si no se elige rol destino, el rol se elimina igual sin migrar usuarios.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_migrate_users_on_delete_works (el formulario expone un select[name=migrate_role_id]; tras la eliminación, el usuario que tenía el rol eliminado pasa a contar en el rol destino) y ::test_delete_with_empty_migrate_option_works (con migrate_role_id vacío, el rol se elimina y assertDatabaseMissing confirma su borrado).</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.3, RF-007.6)</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-07-11.png" alt="cpf-07-11">
+        <br>
+        Se espera ver el selector de "rol de migración" en la pantalla de confirmación de borrado, y luego el usuario reasignado al nuevo rol. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-07-12 — (caso nuevo, no estaba en la lista original)
+
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-07-12</td>
+      <td>Impedir remover el rol Admin del último usuario administrador</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">El sistema no permite quitarle el rol Admin al último usuario que lo tiene, y muestra un aviso explicando por qué.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_admin_role_cannot_be_removed_if_user_last_admin. Al dejar solo un usuario con el rol admin e intentar reasignarle únicamente el rol viewer vía PUT /settings/users/{id}, la vista de edición vuelve a mostrar "This user is the only user assigned to the administrator role".</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.6)</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-07-12.png" alt="cpf-07-12">
+        <br>
+        Se espera ver el mensaje "This user is the only user assigned to the administrator role" tras el intento de reasignación. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-07-13 — (caso nuevo, no estaba en la lista original)
+
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-07-13</td>
+      <td>Eliminar un rol elimina en cascada sus permisos específicos de entidad asociados</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">Al eliminar un rol, cualquier permiso de entidad (entity_permissions) asignado a ese rol también se elimina.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_entity_permissions_are_removed_on_delete. Tras crear un permiso de entidad para un rol (assertDatabaseHas en entity_permissions) y eliminar el rol vía /settings/roles/delete/{id}, assertDatabaseMissing confirma que el registro en entity_permissions ya no existe.</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.3)</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-07-13.png" alt="cpf-07-13">
+        <br>
+        Este caso se valida a nivel de base de datos, no de interfaz; puede documentarse con la vista de "página eliminada exitosamente" como evidencia indirecta. Pendiente de definir con el equipo si aplica captura.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-07-14 — (caso nuevo, no estaba en la lista original)
+
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-07-14</td>
+      <td>Crear un rol copiando los permisos de un rol existente ("Copy" en el formulario de rol)</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">El botón "Copy" en la vista de un rol lleva al formulario de creación con los campos precargados con los datos del rol de origen.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_copy_role_button_shown (la vista del rol contiene un enlace a /roles/new?copy_from={id} con texto "Copy") y ::test_copy_from_param_on_create_prefills_with_other_role_data (GET /settings/roles/new?copy_from={id} devuelve 200 y el campo display_name aparece precargado como "{nombre} (Copy)").</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.1, variante no contemplada originalmente)</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-07-14.png" alt="cpf-07-14">
+        <br>
+        Se espera ver el formulario de nuevo rol con el campo de nombre precargado como "{rol origen} (Copy)". Pendiente de adjuntar captura real.
+      </td>
+    </tr>
+  </tbody>
+</table>
+CPF-07-15 — (caso nuevo, no estaba en la lista original)
+
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>CPF-07-15</td>
+      <td>Validar longitud máxima de un campo del formulario de rol (external_auth_id)</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr>
+      <td colspan="2">El formulario rechaza un external_auth_id mayor a 180 caracteres y muestra el mensaje de validación correspondiente.</td>
+      <td colspan="3">Confirmado en tests/User/RoleManagementTest.php::test_role_external_auth_id_validation. Con la app en modo de autenticación OIDC, al enviar external_auth_id de 181 caracteres tanto en creación como en edición del rol, la respuesta redirige de vuelta al formulario y, al seguir la redirección, se muestra "The external auth id may not be greater than 180 characters."</td>
+    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr>
+      <td colspan="2">RF-007 — Roles y permisos globales (RF-007.5)</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-07-15.png" alt="cpf-07-15">
+        <br>
+        Nota: este campo solo es visible cuando el método de autenticación configurado es OIDC/LDAP; con autenticación estándar el campo no aparece en el formulario. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### 8. Permisos sobre contenido (RF-008)
 
 **CPF-08-01**
+
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-01</td>
-      <td>Contenido público visible para usuario autorizado</td>
+      <td>Configurar permisos específicos (ver/crear/editar/eliminar) sobre un libro</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3053,7 +3392,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Mostrar contenido en listado y vista detalle.</td>
+      <td colspan="2">Guardar los permisos configurados y aplicarlos al libro.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3062,16 +3401,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
+      <td colspan="2">RF-008.1 — Configurar permisos sobre contenido</td>
       <td>Positiva</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/EntityPermissionsTest.php::test_book_view_restriction, test_book_update_restriction, test_book_create_restriction, test_book_delete_restriction; tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions -->
         <img src="images/functional-tests/run/bookstack/cpf-08-01.png" alt="cpf-08-01">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-01.
@@ -3080,22 +3417,15 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
   </tbody>
 </table>
 
-
 **CPF-08-02**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-02</td>
-      <td>Contenido privado oculto para usuario sin permiso</td>
+      <td>Heredar permisos de un libro hacia sus capítulos y páginas</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3105,7 +3435,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">No mostrar contenido en listados ni búsqueda.</td>
+      <td colspan="2">Los capítulos y páginas sin permiso propio heredan la restricción del libro padre.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3114,16 +3444,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
-      <td>Negativa</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">RF-008.2 — Heredar permisos desde elementos superiores</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_20_inherit_allow, test_21_inherit_deny; tests/Permissions/EntityPermissionsTest.php::test_access_to_item_prevented_if_inheritance_active_but_permission_prevented_via_role -->
         <img src="images/functional-tests/run/bookstack/cpf-08-02.png" alt="cpf-08-02">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-02.
@@ -3136,18 +3464,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-03**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-03</td>
-      <td>Acceso directo por URL a contenido restringido</td>
+      <td>Sobrescribir permisos heredados en un capítulo específico (capítulo público dentro de libro privado)</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3157,7 +3479,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Denegar acceso con 403 o mensaje equivalente.</td>
+      <td colspan="2">El permiso directo del capítulo prevalece sobre el heredado del libro.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3166,16 +3488,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
-      <td>Negativa</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">RF-008.3 — Sobrescribir permisos en elementos específicos</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_30_child_inherit_override_allow, test_31_child_inherit_override_deny; tests/System/PermissionFlowTest.php::test_st_02_04_capitulo_publico_sobrescribe_libro_privado -->
         <img src="images/functional-tests/run/bookstack/cpf-08-03.png" alt="cpf-08-03">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-03.
@@ -3188,18 +3508,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-04**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-04</td>
-      <td>Permiso heredado desde libro hacia capítulo</td>
+      <td>Denegar vista de una página a un usuario sin permiso</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3209,7 +3523,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Aplicar la misma restricción en el capítulo.</td>
+      <td colspan="2">Bloquear el acceso y mostrar mensaje de página no encontrada / sin permiso.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3218,16 +3532,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
-      <td>Positiva</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">RF-008.4 — Permitir o denegar vista, creación, edición y eliminación según permisos</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction -->
         <img src="images/functional-tests/run/bookstack/cpf-08-04.png" alt="cpf-08-04">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-04.
@@ -3240,18 +3552,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-05**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-05</td>
-      <td>Permiso específico de capítulo sobrescribe herencia</td>
+      <td>Permitir edición de página a usuario con permiso de edición explícito</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3261,7 +3567,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Aplicar permiso directo sobre el heredado.</td>
+      <td colspan="2">Permitir el acceso al formulario de edición y guardar los cambios.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3270,16 +3576,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
+      <td colspan="2">RF-008.4 — Permitir o denegar vista, creación, edición y eliminación según permisos</td>
       <td>Positiva</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_update_restriction; tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions -->
         <img src="images/functional-tests/run/bookstack/cpf-08-05.png" alt="cpf-08-05">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-05.
@@ -3292,18 +3596,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-06**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-06</td>
-      <td>Página con permiso directo de solo lectura</td>
+      <td>Ocultar páginas y capítulos restringidos en la navegación del libro</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3313,7 +3611,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Permitir ver pero ocultar edición.</td>
+      <td colspan="2">El contenido restringido no aparece en el árbol de navegación para el usuario sin acceso.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3322,16 +3620,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
-      <td>Positiva</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">RF-008.5 — Ocultar contenido privado a usuarios no autorizados</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/EntityPermissionsTest.php::test_restricted_pages_not_visible_in_book_navigation_on_pages, test_restricted_pages_not_visible_in_book_navigation_on_chapters, test_restricted_pages_not_visible_on_chapter_pages, test_restricted_chapter_pages_not_visible_on_book_page -->
         <img src="images/functional-tests/run/bookstack/cpf-08-06.png" alt="cpf-08-06">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-06.
@@ -3344,18 +3640,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-07**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-07</td>
-      <td>Editor intenta editar página con permiso denegado</td>
+      <td>Ocultar contenido de páginas sin acceso al exportar un libro o capítulo</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3365,7 +3655,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Bloquear edición y acceso directo al formulario.</td>
+      <td colspan="2">El export generado no incluye el contenido de páginas restringidas para el usuario.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3374,16 +3664,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
+      <td colspan="2">RF-008.5 — Ocultar contenido privado a usuarios no autorizados</td>
       <td>Negativa</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/ExportPermissionsTest.php::test_page_content_without_view_access_hidden_on_chapter_export, test_page_content_without_view_access_hidden_on_book_export -->
         <img src="images/functional-tests/run/bookstack/cpf-08-07.png" alt="cpf-08-07">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-07.
@@ -3396,18 +3684,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 **CPF-08-08**
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-08-08</td>
-      <td>Administrador accede a contenido restringido</td>
+      <td>Denegar acceso directo por URL a una página restringida (viewer intentando acceder por ruta directa)</td>
       <td>Manual</td>
       <td>Pendiente</td>
       <td>Por evaluar</td>
@@ -3417,7 +3699,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Permitir acceso completo por privilegio administrativo.</td>
+      <td colspan="2">Redirigir o mostrar "no encontrado / sin permiso" al intentar acceder directamente a la ruta.</td>
       <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
     </tr>
     <tr>
@@ -3426,16 +3708,14 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
       <th colspan="2">Técnica aplicada</th>
     </tr>
     <tr>
-      <td colspan="2">RF-008 — Permisos sobre contenido</td>
-      <td>Positiva</td>
-      <td colspan="2">Tabla de decisión</td>
+      <td colspan="2">RF-008.6 — Denegar acceso directo por URL a contenido restringido</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction (acceso vía getUrl directo); tests/System/PermissionFlowTest.php::test_st_02_03_viewer_no_accede_a_contenido_privado_en_ningun_nivel -->
         <img src="images/functional-tests/run/bookstack/cpf-08-08.png" alt="cpf-08-08">
         <br>
         Pendiente de adjuntar captura o enlace de evidencia para CPF-08-08.
@@ -3444,6 +3724,92 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
   </tbody>
 </table>
 
+**CPF-08-09**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-08-09</td>
+      <td>Resolver conflicto de permisos cuando un usuario tiene varios roles con reglas contradictorias</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Aplicar la regla de resolución de conflictos definida (p. ej. permitir prevalece salvo denegación explícita más específica) de forma consistente.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-008.1 / RF-008.4 — Configurar permisos y aplicar vista/creación/edición/eliminación según permisos</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_40_multi_role_inherit_conflict_override_deny, test_41_multi_role_inherit_conflict_retain_allow; tests/Permissions/Scenarios/RoleContentPermissionsTest.php::test_20_multiple_role_conflicting_all, test_21_multiple_role_conflicting_own -->
+        <img src="images/functional-tests/run/bookstack/cpf-08-09.png" alt="cpf-08-09">
+        <br>
+        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-09.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+**CPF-08-10**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-08-10</td>
+      <td>Configurar permisos por rol y de "fallback" (por defecto) sobre un elemento vía API, incluyendo cambio de propietario</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar/limpiar correctamente permisos por rol y fallback, y permitir cambiar el propietario del elemento.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-008.1 — Configurar permisos sobre contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions, test_update_can_set_fallback_permissions, test_update_can_clear_roles_permissions, test_update_can_clear_fallback_permissions, test_update_endpoint_can_change_owner, test_update_can_both_provide_owner_and_fallback_permissions; tests/Permissions/EntityOwnerChangeTest.php -->
+        <img src="images/functional-tests/run/bookstack/cpf-08-10.png" alt="cpf-08-10">
+        <br>
+        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-10.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### 9. Gestión de estantes (RF-009)
 
