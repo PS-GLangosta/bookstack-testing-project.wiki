@@ -627,7 +627,43 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Tabla de decisión | Se validan combinaciones de rol, permiso, estado del recurso y acción solicitada. |
+| Tabla de decisión | Se validan combinaciones de usuario, rol, permisos asignados, tipo de contenido (estante, libro, capítulo o página), configuración heredada y acción solicitada (ver, crear, editar o eliminar). Permite verificar que el sistema aplique correctamente las reglas de autorización cuando existen múltiples condiciones simultáneas. |
+| Partición de equivalencia | Se evalúan diferentes clases de configuración de permisos, considerando contenido público, privado, restringido, permisos heredados y permisos explícitos. También se consideran usuarios con permisos suficientes e insuficientes para validar accesos permitidos y denegados. |
+| Casos de uso | Se validan flujos completos de interacción con contenido, incluyendo navegación entre estantes, libros, capítulos y páginas, acceso mediante interfaz, edición, eliminación y acceso directo mediante URL. |
+| Matriz de acceso de permisos | Se comprueba la relación entre usuario, rol, recurso y acción permitida, verificando que cada combinación aplique correctamente las reglas de autorización definidas por el sistema. |
+| Pruebas negativas | Se fuerzan escenarios no autorizados, como usuarios sin permisos intentando visualizar, modificar, eliminar o acceder mediante rutas directas a contenido restringido, verificando que el sistema mantenga la protección del recurso. |
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee el permiso requerido para la acción solicitada (`View`, `Create`, `Edit` o `Delete`) | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ |
+| El contenido solicitado corresponde a un recurso público | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| El contenido solicitado corresponde a un recurso privado o restringido | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El usuario obtiene el permiso mediante herencia del recurso padre (estante, libro o capítulo) | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ |
+| El usuario posee un permiso asignado directamente sobre el recurso solicitado | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ |
+| El usuario pertenece a un rol con permisos suficientes para realizar la acción | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ |
+| Existen permisos contradictorios entre roles o asignaciones directas | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| El usuario intenta acceder al recurso mediante URL directa sin permiso `View` | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ |
+| **Acciones** | | | | | | | | |
+| Permitir la acción solicitada sobre el contenido | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ |
+| Aplicar permisos heredados del recurso padre | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+| Aplicar permisos explícitos configurados sobre el recurso | ✗ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ |
+| Resolver conflicto de permisos aplicando la regla de prioridad definida por el sistema | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| Denegar acceso y mostrar mensaje de contenido no disponible o sin permisos | ✗ | ✗ | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ |
+
+### Criterios de validación utilizados
+
+| Elemento | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Permisos sobre contenido | El recurso permite configurar permisos específicos de visualización (`View`), creación (`Create`), edición (`Edit`) y eliminación (`Delete`) sobre estantes, libros, capítulos y páginas. El usuario solo puede ejecutar acciones que tenga asignadas mediante su rol o permiso explícito. | El recurso tiene permisos inexistentes, incompletos o el usuario intenta ejecutar una acción (`View`, `Create`, `Edit` o `Delete`) que no tiene asignada. |
+| Visibilidad del contenido | Un usuario puede visualizar un estante, libro, capítulo o página cuando posee el permiso `View` mediante un rol, permiso explícito o herencia desde el recurso padre. | Un usuario sin permiso `View` visualiza contenido privado o restringido, ya sea desde la interfaz o mediante una URL directa. |
+| Herencia de permisos | Los capítulos y páginas que no poseen una configuración propia utilizan los permisos definidos en su recurso padre (por ejemplo, un capítulo hereda los permisos del libro al que pertenece). | Un capítulo o página ignora los permisos heredados del recurso padre o permite acceso a usuarios que no tienen autorización. |
+| Permisos explícitos sobre recursos | Cuando un recurso tiene permisos configurados directamente, estos se aplican según la regla de prioridad definida por el sistema sobre los permisos heredados. | El sistema continúa aplicando permisos heredados cuando existe una configuración explícita diferente para el recurso. |
+| Permisos asignados por rol | Un usuario con un rol autorizado puede realizar únicamente las acciones incluidas en los permisos de dicho rol. Por ejemplo, un usuario con permiso `View` puede consultar contenido, pero no modificarlo. | Un usuario con un rol sin permisos suficientes puede crear, editar o eliminar contenido restringido. |
+| Acceso directo mediante URL | El usuario accede al contenido mediante una ruta directa únicamente si posee permisos efectivos sobre el recurso solicitado. | Un usuario sin permisos accede al contenido ingresando manualmente la URL del estante, libro, capítulo o página restringida. |
+| Conflicto entre permisos | Cuando un usuario posee múltiples roles o permisos con configuraciones diferentes, el sistema aplica siempre la misma regla de resolución definida (por ejemplo, prioridad del permiso explícito más específico). | El resultado cambia dependiendo del orden de asignación de roles o permite una acción no autorizada por una interpretación incorrecta de permisos. |
+| Exportación de contenido | Al exportar un libro o capítulo, el sistema incluye únicamente estantes, libros, capítulos y páginas que el usuario tiene autorizados mediante el permiso correspondiente. | El archivo exportado contiene páginas o capítulos restringidos a los cuales el usuario no tiene permiso de acceso. |
 
 **Catálogo de pruebas**
 
@@ -664,9 +700,45 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Partición de equivalencia | Se separan escenarios válidos e inválidos para formularios, permisos, recursos y acciones principales. |
-| Análisis de valores límite | Se consideran campos vacíos, longitudes máximas, tamaños permitidos o datos fuera de rango. |
-| Casos de uso | Se recorren flujos completos desde la acción inicial hasta la verificación del resultado esperado. |
+| Partición de equivalencia | Se evalúan diferentes grupos de entradas para la gestión de estantes, considerando nombres válidos e inválidos, descripciones, imágenes, libros existentes, libros no seleccionados, permisos suficientes e insuficientes y acciones autorizadas o restringidas. |
+| Análisis de valores límite | Se verifican valores extremos de los campos del estante, como nombre vacío, nombre con longitud mínima, nombre que alcanza la longitud máxima permitida, descripción vacía, descripción con exceso de caracteres e imágenes con formatos o tamaños no permitidos. |
+| Casos de uso | Se validan los flujos completos de creación, edición, consulta, asociación de libros, eliminación, ordenamiento y copia de permisos desde la acción inicial hasta la confirmación del resultado esperado. |
+| Tabla de decisión | Se validan combinaciones entre permisos del usuario, existencia del estante, disponibilidad de libros, acción solicitada y restricciones de eliminación para verificar que el sistema permita o rechace correctamente cada operación. |
+| Pruebas negativas | Se ejecutan escenarios donde usuarios sin permisos intentan crear, editar o eliminar estantes, además de probar datos inválidos, libros inexistentes y acciones no autorizadas. |
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee permiso para administrar estantes | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El nombre del estante cumple las validaciones requeridas | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| La descripción cumple las restricciones definidas | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| La imagen del estante tiene un formato y tamaño permitido | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ |
+| Los libros seleccionados existen en el sistema | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| El usuario tiene permiso para modificar el estante existente | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El usuario tiene permiso para eliminar el estante | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| La operación corresponde a una acción permitida sobre el estante | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| **Acciones** | | | | | | | | |
+| Crear o actualizar correctamente el estante | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Mostrar error de validación del formulario | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
+| Denegar acceso por falta de permisos | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ |
+| Asociar únicamente libros existentes seleccionados | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+| Permitir eliminación del estante mediante soft delete | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+
+### Criterios de validación utilizados
+
+| Elemento | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Nombre del estante | Cadena de texto obligatoria con longitud mínima de 1 carácter y máxima de 255 caracteres. Puede contener letras, números, espacios y caracteres especiales aceptados por la validación del sistema. | Campo vacío, valor con 0 caracteres, nombre que exceda los 255 caracteres o caracteres rechazados por la validación del sistema. |
+| Descripción del estante | Cadena de texto opcional con una longitud máxima de 255 caracteres. Puede contener letras, números, espacios y caracteres especiales permitidos. | Descripción con más de 255 caracteres o contenido que no cumpla las reglas de validación del sistema. |
+| Imagen del estante | Archivo de imagen con formato permitido por el sistema y tamaño menor o igual al límite configurado en PHP mediante `upload_max_filesize` y `post_max_size`. | Archivo que no corresponde a una imagen válida, extensión no soportada o tamaño superior al permitido por la configuración de carga de archivos. |
+| Creación de estantes | Usuario autenticado con permiso para crear estantes y datos obligatorios completos (nombre válido y demás campos dentro de sus restricciones). | Usuario sin permisos intenta crear un estante, se envía el formulario sin nombre o se registran datos que incumplen las validaciones. |
+| Edición de estantes | Usuario autorizado puede modificar los datos existentes del estante, incluyendo nombre, descripción, imagen y libros asociados. Los cambios deben guardarse correctamente. | Usuario sin permisos intenta editar un estante, se modifica un estante inexistente o se ingresan datos inválidos durante la actualización. |
+| Asociación de libros | Se pueden asociar únicamente libros existentes dentro del sistema. Cada libro seleccionado debe quedar vinculado al estante una sola vez. | Se intenta asociar un libro eliminado, inexistente o registrar múltiples asociaciones del mismo libro dentro del mismo estante. |
+| Ordenamiento de libros | El usuario puede establecer una posición válida para los libros asociados al estante. El orden guardado debe mantenerse al volver a consultar el estante. | Se asignan posiciones inválidas, se ordenan libros que no pertenecen al estante o los cambios no persisten después de guardar. |
+| Eliminación del estante | Usuario con permiso de eliminación puede ejecutar la eliminación lógica (`soft delete`) del estante. El estante deja de aparecer en los listados activos. | Usuario sin permisos intenta eliminar el estante, se intenta eliminar un estante inexistente o el sistema elimina físicamente registros que deben conservarse. |
+| Visualización de estantes | El usuario puede visualizar únicamente estantes donde posee permiso de visualización (`View`) y puede acceder a los libros asociados que también tenga autorizados. | El usuario visualiza estantes privados o libros restringidos sin contar con permisos efectivos. |
+| Copia de permisos del estante | Al ejecutar explícitamente la acción **"Copy Permissions"**, los libros contenidos reciben una copia de los permisos configurados en el estante. | Los libros reciben permisos automáticamente sin ejecutar la acción de copia o se copian permisos diferentes a los configurados en el estante. |
 
 **Catálogo de pruebas**
 
@@ -705,9 +777,46 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Análisis de valores límite | Se consideran campos vacíos, longitudes máximas, tamaños permitidos o datos fuera de rango. |
-| Casos de uso | Se recorren flujos completos desde la acción inicial hasta la verificación del resultado esperado. |
-| Pruebas negativas | Se fuerzan entradas inválidas, permisos insuficientes o rutas no autorizadas para verificar control de errores. |
+| Partición de equivalencia | Se evalúan diferentes grupos de entradas para la gestión de libros, considerando títulos válidos e inválidos, descripciones, imágenes de portada, ubicación del libro, permisos del usuario y existencia de recursos relacionados como capítulos y páginas. |
+| Análisis de valores límite | Se verifican valores extremos de los campos del libro, como título vacío, título con longitud mínima, título con longitud máxima permitida de 255 caracteres, título que supera el límite permitido, descripción vacía, descripción con exceso de caracteres y archivos de imagen con restricciones de formato o tamaño. |
+| Casos de uso | Se validan los flujos completos de creación, edición, copia, movimiento, ordenamiento, actualización de imagen de portada, eliminación y consulta de libros desde la acción inicial hasta la confirmación del resultado esperado. |
+| Tabla de decisión | Se evalúan combinaciones entre permisos del usuario, existencia del libro, ubicación del recurso, elementos asociados (capítulos y páginas) y acción solicitada para determinar si la operación debe permitirse o rechazarse. |
+| Pruebas negativas | Se prueban escenarios donde usuarios sin permisos intentan crear, editar, mover o eliminar libros, además de ingresar datos inválidos o acceder mediante rutas directas sin autorización. |
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee permisos para gestionar libros | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El título del libro cumple las validaciones requeridas | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| La descripción cumple la longitud máxima permitida | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| La imagen de portada tiene formato y tamaño permitido | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ |
+| El estante destino existe al mover el libro | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| El usuario posee permisos sobre capítulos y páginas asociados | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ |
+| El usuario tiene permiso de eliminación sobre el libro | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ |
+| El usuario intenta acceder a un libro restringido mediante URL directa | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| **Acciones** | | | | | | | | |
+| Crear o actualizar correctamente el libro | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Mostrar error de validación del formulario | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ | ✗ | ✗ |
+| Denegar acceso por falta de permisos | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| Mover el libro al estante seleccionado | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+| Bloquear eliminación no autorizada | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ |
+
+### Criterios de validación utilizados
+
+| Elemento | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Título del libro | Cadena de texto obligatoria con longitud mínima de 1 carácter y máxima de 255 caracteres. Puede contener letras, números, espacios y caracteres especiales aceptados por el sistema. | Campo vacío, título con 0 caracteres, título superior a 255 caracteres o caracteres rechazados por la validación del sistema. |
+| Descripción del libro | Texto opcional con una longitud máxima de 255 caracteres. Puede contener letras, números, espacios y caracteres especiales permitidos. | Descripción superior a 255 caracteres o contenido rechazado por la validación del sistema. |
+| Imagen de portada | Archivo de imagen válido con extensión permitida por el sistema y tamaño dentro de los límites configurados para carga de archivos en PHP (`upload_max_filesize` y `post_max_size`). | Archivo con formato no permitido, archivo corrupto o tamaño superior al límite configurado para carga de archivos. |
+| Creación de libros | Usuario autenticado con permiso de creación de libros y datos obligatorios completos. El libro debe registrarse y aparecer en el listado de libros disponibles. | Usuario sin permiso intenta crear un libro, se envía el formulario sin título o se registran datos inválidos. |
+| Edición de libros | Usuario autorizado puede modificar título, descripción, imagen de portada, ubicación y configuración permitida del libro existente. | Usuario sin permiso intenta modificar un libro o se actualiza un libro inexistente. |
+| Copia de libros | El sistema genera un nuevo libro con identificador diferente conservando la estructura definida de capítulos y páginas sin sobrescribir el libro original. | La copia reemplaza el libro original, genera un identificador duplicado o no conserva la estructura esperada. |
+| Movimiento de libros | El libro puede trasladarse únicamente hacia un estante existente donde el usuario tenga permisos de modificación. | Se intenta mover el libro hacia un estante inexistente o donde el usuario no posee permisos suficientes. |
+| Ordenamiento de capítulos y páginas | El usuario autorizado puede modificar el orden de los elementos pertenecientes al libro y los cambios se mantienen después de guardar. | Usuario sin permisos modifica el orden o el sistema permite mover elementos restringidos sin autorización. |
+| Eliminación de libros | Usuario con permiso de eliminación puede ejecutar la eliminación lógica (`soft delete`). El libro deja de aparecer en listados activos y búsquedas visibles. | Usuario sin permisos elimina un libro o el sistema elimina físicamente información que debe conservarse. |
+| Visualización del libro | El usuario puede visualizar el libro y sus capítulos/páginas únicamente si posee permisos efectivos sobre el recurso. | Usuario sin permiso visualiza el libro, sus capítulos o páginas mediante listado o URL directa. |
+| Permisos sobre contenido asociado | Los capítulos y páginas mantienen las reglas de permisos definidas para cada elemento al visualizar, ordenar o modificar el libro. | El sistema muestra o permite modificar capítulos y páginas restringidas sin permisos correspondientes. |
 
 **Catálogo de pruebas**
 
