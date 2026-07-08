@@ -3815,1250 +3815,475 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 **CPF-09-01**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-01</td>
-      <td>Crear estante con nombre y descripción válidos</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Crear estante y mostrarlo en el listado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-01.png" alt="cpf-09-01">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-01.
-      </td>
-    </tr>
+    <tr><td>CPF-09-01</td><td>Crear un estante con nombre, descripción e imagen</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Crear el estante y mostrarlo en la lista con los datos guardados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.1 — Crear estantes</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_store_creates_shelf_and_redirects; tests/Entity/BookshelfRepoTest.php::test_create_returns_bookshelf_instance, test_create_persists_name_to_database, test_create_generates_non_empty_slug, test_create_with_description_persists_description, test_create_logs_bookshelf_create_activity; tests/Entity/BookShelfTest.php::test_shelves_create, test_shelves_create_sets_cover_image -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-01.png" alt="cpf-09-01"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-01.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-02**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-02</td>
-      <td>Crear estante con nombre vacío</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Rechazar por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Negativa</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-02.png" alt="cpf-09-02">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-02.
-      </td>
-    </tr>
+    <tr><td>CPF-09-02</td><td>Intentar crear un estante sin nombre</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Rechazar el formulario por campo obligatorio faltante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_store_requires_name; tests/Api/BookshelfApiControllerTest.php::test_create_requires_name; tests/Api/ShelvesApiTest.php::test_shelf_name_needed_to_create -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-02.png" alt="cpf-09-02"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-02.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-03**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-03</td>
-      <td>Crear estante con nombre largo dentro del límite</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Aceptar y guardar el estante.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-03.png" alt="cpf-09-03">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-03.
-      </td>
-    </tr>
+    <tr><td>CPF-09-03</td><td>Usuario Viewer intenta acceder al formulario de creación de estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Denegar el acceso al formulario de creación.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_create_form_denied_to_viewer, test_create_form_accessible_with_permission -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-03.png" alt="cpf-09-03"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-03.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-04**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-04</td>
-      <td>Editar descripción e imagen del estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Guardar cambios y mostrarlos en detalle.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-04.png" alt="cpf-09-04">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-04.
-      </td>
-    </tr>
+    <tr><td>CPF-09-04</td><td>Editar nombre, descripción e imagen de un estante existente</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Guardar los cambios y reflejarlos en la vista del estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.2 — Editar nombre, descripción e imagen del estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_edit_form_accessible_to_admin, test_update_saves_new_name_and_redirects, test_update_requires_name; tests/Entity/BookshelfRepoTest.php::test_update_changes_shelf_name, test_update_logs_bookshelf_update_activity; tests/Entity/BookShelfTest.php::test_shelf_edit; tests/Api/ShelvesApiTest.php::test_update_endpoint, test_update_cover_image_control; tests/Api/BookshelfApiControllerTest.php::test_update_changes_shelf_name -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-04.png" alt="cpf-09-04"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-04.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-05**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-05</td>
-      <td>Asociar libro existente al estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mostrar libro dentro del estante.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-05.png" alt="cpf-09-05">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-05.
-      </td>
-    </tr>
+    <tr><td>CPF-09-05</td><td>Asociar libros a un estante al crearlo o editarlo</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Los libros seleccionados quedan asociados y visibles en el estante, sin duplicados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.3 — Asociar libros a un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfModelTest.php::test_append_book_adds_book_to_shelf, test_append_book_does_not_add_duplicate; tests/Entity/BookshelfRepoTest.php::test_create_assigns_given_books, test_create_with_empty_books_creates_shelf_without_books; tests/Entity/BookshelfControllerTest.php::test_store_can_assign_books; tests/Api/BookshelfApiControllerTest.php::test_create_accepts_books_array -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-05.png" alt="cpf-09-05"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-05.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-06**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-06</td>
-      <td>Quitar libro asociado del estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Retirar relación sin eliminar el libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-06.png" alt="cpf-09-06">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-06.
-      </td>
-    </tr>
+    <tr><td>CPF-09-06</td><td>Quitar libros de un estante existente</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Los libros removidos ya no aparecen asociados al estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.4 — Quitar libros de un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfRepoTest.php::test_update_syncs_books_when_book_ids_provided, test_update_does_not_change_books_when_null_passed; tests/Api/ShelvesApiTest.php::test_update_only_assigns_books_if_param_provided -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-06.png" alt="cpf-09-06"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-06.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-07**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-07</td>
-      <td>Reordenar libros dentro del estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Persistir el nuevo orden.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-07.png" alt="cpf-09-07">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-07.
-      </td>
-    </tr>
+    <tr><td>CPF-09-07</td><td>Consultar el listado de estantes disponibles y su detalle</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Mostrar únicamente los estantes visibles para el usuario, con sus libros asociados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.5 — Consultar estantes disponibles</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_index_shows_shelf_listing, test_show_displays_shelf_page, test_show_returns_404_for_nonexistent_slug; tests/Entity/BookshelfQueriesTest.php::test_find_visible_by_id_returns_matching_shelf, test_visible_for_list_returns_builder_with_shelves, test_visible_for_list_with_cover_returns_results, test_popular_for_list_returns_builder, test_recently_viewed_for_current_user_returns_builder; tests/Entity/BookShelfTest.php::test_shelf_view, test_book_not_visible_in_shelf_list_view_if_user_cant_view_shelf; tests/Api/BookshelfApiControllerTest.php::test_list_contains_visible_shelves, test_read_returns_shelf_detail, test_read_includes_books_field; tests/Api/ShelvesApiTest.php::test_index_endpoint_returns_expected_shelf, test_read_endpoint -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-07.png" alt="cpf-09-07"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-07.
+    </td></tr>
   </tbody>
 </table>
 
 
-**CPF-09-08**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-08</td>
-      <td>Eliminar estante con confirmación</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Eliminar estante sin borrar indebidamente libros asociados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Positiva</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-08.png" alt="cpf-09-08">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-08.
-      </td>
-    </tr>
+    <tr><td>CPF-09-08</td><td>Ordenar libros dentro de un estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">El nuevo orden se guarda y se refleja al consultar el estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.6 — Ordenar libros dentro de un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfModelTest.php::test_append_book_sets_order_after_existing_books, test_books_relation_returns_ordered_by_order_field; tests/Entity/BookShelfTest.php::test_shelf_view_has_sort_control_that_defaults_to_default, test_shelf_view_sort_takes_action, test_shelf_view_sorts_by_name_case_insensitively -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-08.png" alt="cpf-09-08"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-08.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-09**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-09</td>
-      <td>Usuario Viewer intenta editar estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Ocultar o denegar acciones de edición.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Negativa</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-09.png" alt="cpf-09-09">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-09.
-      </td>
-    </tr>
+    <tr><td>CPF-09-09</td><td>Eliminar un estante con los permisos adecuados</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">El estante se elimina (soft delete) y deja de aparecer en el listado.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.7 — Eliminar estantes según permisos</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_show_delete_displays_confirmation, test_destroy_soft_deletes_shelf; tests/Entity/BookshelfRepoTest.php::test_destroy_soft_deletes_the_shelf, test_destroy_logs_bookshelf_delete_activity; tests/Entity/BookShelfTest.php::test_shelf_delete; tests/Api/BookshelfApiControllerTest.php::test_delete_soft_deletes_shelf_and_returns_204; tests/Api/ShelvesApiTest.php::test_delete_endpoint -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-09.png" alt="cpf-09-09"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-09.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-09-10**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-09-10</td>
-      <td>Acceso directo a edición de estante sin permiso</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Retornar 403 o acceso denegado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-009 — Gestión de estantes</td>
-      <td>Negativa</td>
-      <td colspan="2">Casos de uso, partición de equivalencia y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-09-10.png" alt="cpf-09-10">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-09-10.
-      </td>
-    </tr>
+    <tr><td>CPF-09-10</td><td>Usuario sin permiso intenta eliminar un estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Denegar la eliminación y/o el acceso al endpoint sin autenticación o permiso suficiente.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookshelfControllerTest.php::test_destroy_denied_to_viewer, test_edit_denied_to_viewer; tests/Api/BookshelfApiControllerTest.php::test_delete_requires_authentication, test_delete_returns_404_for_nonexistent_shelf, test_list_requires_authentication -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-10.png" alt="cpf-09-10"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-10.
+    </td></tr>
+  </tbody>
+</table>
+
+
+**CPF-09-11**
+<table>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
+  <tbody>
+    <tr><td>CPF-09-11</td><td>Copiar los permisos de un estante a los libros que contiene</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Los libros del estante reciben copia de los permisos del estante (no heredan automáticamente; requiere acción explícita "Copy Permissions").</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-009.9 (propuesto) — Copiar permisos de un estante a sus libros / advertir que no cascadean automáticamente</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookShelfTest.php::test_shelf_copy_permissions, test_permission_page_has_a_warning_about_no_cascading; tests/Commands/CopyShelfPermissionsCommandTest.php::test_copy_shelf_permissions_command_shows_error_when_no_required_option_given, test_copy_shelf_permissions_command_using_slug, test_copy_shelf_permissions_command_using_all, test_copy_shelf_permissions_command_using_slug_without_interaction -->
+      <img src="images/functional-tests/run/bookstack/cpf-09-11.png" alt="cpf-09-11"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-11.
+    </td></tr>
   </tbody>
 </table>
 
 
 ### 10. Gestión de libros (RF-010)
 
-**CPF-10-01**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-01</td>
-      <td>Crear libro con título y descripción válidos</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Crear libro y mostrarlo en Books.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-01.png" alt="cpf-10-01">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-01.
-      </td>
-    </tr>
+    <tr><td>CPF-10-01</td><td>Crear libro con título y descripción válidos</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Crear libro y mostrarlo en Books.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.1 — Crear libros</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_store_creates_book_and_redirects; tests/Entity/BookRepoTest.php::test_create_returns_book_instance, test_create_persists_name_to_database, test_create_assigns_description, test_create_logs_book_create_activity, test_create_assigns_current_user_as_owner; tests/Entity/BookTest.php::test_create, test_create_sets_tags; tests/Api/BookApiControllerTest.php::test_create_returns_new_book_json, test_create_accepts_description; tests/Api/BooksApiTest.php::test_create_endpoint, test_create_endpoint_with_html -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-01.png" alt="cpf-10-01"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-01.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-02**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-02</td>
-      <td>Crear libro con título vacío</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Rechazar por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-02.png" alt="cpf-10-02">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-02.
-      </td>
-    </tr>
+    <tr><td>CPF-10-02</td><td>Crear libro con título vacío</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Rechazar por campo obligatorio.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.2 — Validar el título obligatorio del libro</td><td>Negativa</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_store_requires_name, test_update_requires_name; tests/Api/BookApiControllerTest.php::test_create_requires_name; tests/Api/BooksApiTest.php::test_book_name_needed_to_create -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-02.png" alt="cpf-10-02"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-02.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-03**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-03</td>
-      <td>Crear libro con título en límite máximo permitido</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Aceptar el valor si cumple el límite.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-03.png" alt="cpf-10-03">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-03.
-      </td>
-    </tr>
+    <tr><td>CPF-10-03</td><td>Crear libro con título que excede la longitud máxima permitida (256 caracteres)</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Rechazar el formulario por longitud de nombre inválida.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.2 — Validar el título obligatorio del libro</td><td>Negativa</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_store_name_max_length_validation. NOTA: no existe test que confirme aceptación justo en el límite (p. ej. 255 caracteres); solo se prueba el rechazo por encima del límite (256). Considerar añadir caso de aceptación en el límite exacto si se quiere cobertura completa de valores límite. -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-03.png" alt="cpf-10-03"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-03.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-04**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-04</td>
-      <td>Editar descripción de libro existente</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Guardar y mostrar descripción actualizada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-04.png" alt="cpf-10-04">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-04.
-      </td>
-    </tr>
+    <tr><td>CPF-10-04</td><td>Editar descripción de libro existente</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Guardar y mostrar descripción actualizada.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.4 — Editar título, descripción e imagen del libro</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookRepoTest.php::test_update_persists_description_html, test_update_changes_book_name, test_update_logs_book_update_activity; tests/Entity/BookTest.php::test_update; tests/Entity/BookControllerTest.php::test_update_saves_new_name, test_update_redirects_to_book_after_save; tests/Api/BooksApiTest.php::test_update_endpoint_with_html; tests/Api/BookApiControllerTest.php::test_update_changes_book_name -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-04.png" alt="cpf-10-04"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-04.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-05**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-05</td>
-      <td>Crear libro con título repetido</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Generar identificador único sin colisionar.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-05.png" alt="cpf-10-05">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-05.
-      </td>
-    </tr>
+    <tr><td>CPF-10-05</td><td>Crear libro con título repetido</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Generar identificador único sin colisionar.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.3 — Generar un identificador amigable (slug) para el libro</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookTest.php::test_create_uses_different_slugs_when_name_reused; tests/Entity/BookRepoTest.php::test_create_generates_non_empty_slug, test_update_regenerates_slug_when_name_changes -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-05.png" alt="cpf-10-05"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-05.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-06**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-06</td>
-      <td>Subir imagen de portada válida</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mostrar portada en vista del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-06.png" alt="cpf-10-06">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-06.
-      </td>
-    </tr>
+    <tr><td>CPF-10-06</td><td>Subir imagen de portada válida</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Mostrar portada en vista del libro.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.4 — Editar título, descripción e imagen del libro</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Api/BooksApiTest.php::test_update_cover_image_control (primer bloque: sube imagen vía API y confirma coverInfo() no nulo) -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-06.png" alt="cpf-10-06"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-06.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-07**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-07</td>
-      <td>Quitar imagen de portada</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Eliminar relación visual y usar vista por defecto.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-07.png" alt="cpf-10-07">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-07.
-      </td>
-    </tr>
+    <tr><td>CPF-10-07</td><td>Quitar imagen de portada</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Eliminar relación visual y usar vista por defecto.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.4 — Editar título, descripción e imagen del libro</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Api/BooksApiTest.php::test_update_cover_image_control (último bloque: envía image=null y confirma coverInfo() vuelve a ser nulo; también confirma en el bloque intermedio que un update sin imagen NO borra la portada existente) -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-07.png" alt="cpf-10-07"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-07.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-08**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-08</td>
-      <td>Copiar libro con capítulos y páginas</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Crear copia conservando estructura esperada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-08.png" alt="cpf-10-08">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-08.
-      </td>
-    </tr>
+    <tr><td>CPF-10-08</td><td>Copiar libro con capítulos y páginas</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Crear copia conservando estructura esperada.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.6 — Copiar libros</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_show_copy_displays_copy_form, test_copy_creates_new_book. GAP: test_copy_creates_new_book solo verifica que Book::count() aumenta y hay redirect; NO verifica que capítulos y páginas se copien ni que la estructura se conserve. La ejecución manual de este CPF debe comprobar la estructura explícitamente, ya que el automatizado no la cubre. -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-08.png" alt="cpf-10-08"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-08.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-09**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-09</td>
-      <td>Mover libro hacia un estante</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mostrar libro en el estante destino.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-09.png" alt="cpf-10-09">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-09.
-      </td>
-    </tr>
+    <tr><td>CPF-10-09</td><td>Mover libro hacia un estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Mostrar libro en el estante destino.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.7 — Mover libros entre ubicaciones permitidas</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- No existe test desde el lado de Book que mueva un libro entre estantes. Evidencia indirecta desde el lado de Bookshelf (ya usada en CPF-09-05/06): tests/Entity/BookshelfControllerTest.php::test_store_can_assign_books; tests/Entity/BookshelfRepoTest.php::test_update_syncs_books_when_book_ids_provided; tests/Api/ShelvesApiTest.php::test_update_only_assigns_books_if_param_provided. GAP: ninguno de estos confirma explícitamente que el libro SALGA del estante origen al asignarse a uno nuevo (solo que el shelf editado termina con la lista de libros dada). Recomendado: agregar un test dedicado tipo "mover libro de Estante A a Estante B y confirmar ausencia en A". -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-09.png" alt="cpf-10-09"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-09.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-10**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-10</td>
-      <td>Ordenar contenido interno del libro</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Guardar nuevo orden de capítulos y páginas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-10.png" alt="cpf-10-10">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-10.
-      </td>
-    </tr>
+    <tr><td>CPF-10-10</td><td>Visualizar libros autorizados y su contenido (capítulos/páginas) respetando permisos</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Mostrar el libro en el listado y su vista de detalle solo si el usuario tiene permiso; el contenido anidado (capítulos/páginas) refleja los permisos del usuario.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.5 — Visualizar libros autorizados</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_index_shows_book_listing, test_index_accessible_without_login, test_show_displays_book_page, test_show_returns_404_for_nonexistent_slug; tests/Entity/BookQueriesTest.php::test_find_visible_by_id_returns_correct_book, test_visible_for_list_returns_books; tests/Entity/BookContentsTest.php::test_get_tree_returns_non_empty_collection_for_book_with_contents, test_get_tree_excludes_draft_pages_by_default, test_get_tree_chapters_include_visible_pages_attribute, test_get_tree_returns_empty_collection_for_book_with_no_visible_content; tests/Api/BooksApiTest.php::test_read_endpoint_includes_chapter_and_page_contents, test_read_endpoint_contents_nested_pages_has_permissions_applied, test_read_endpoint_lists_visible_shelves_the_book_is_assigned_to; tests/Api/BookApiControllerTest.php::test_list_contains_visible_books, test_read_includes_contents_field -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-10.png" alt="cpf-10-10"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-10.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-11**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-11</td>
-      <td>Eliminar libro con confirmación</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Enviar a papelera o eliminar según regla configurada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-11.png" alt="cpf-10-11">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-11.
-      </td>
-    </tr>
+    <tr><td>CPF-10-11</td><td>Ordenar capítulos y páginas dentro de un libro, respetando permisos de cada elemento movido</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Guardar el nuevo orden y aplicarlo a la vista del libro; si el usuario no tiene permiso de update/create/delete sobre algún elemento movido, esa parte del reordenamiento no se aplica.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.8 — Ordenar capítulos y páginas dentro de un libro</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Sorting/BookSortTest.php::test_book_sort, test_pages_in_book_show_sorted_by_priority, test_auto_sort_option_submit_saves_to_book, test_book_sort_makes_no_changes_if_no_view_permissions_on_new_chapter, test_book_sort_makes_no_changes_if_no_view_permissions_on_new_book, test_book_sort_makes_no_changes_if_no_update_or_create_permissions_on_new_chapter, test_book_sort_makes_no_changes_if_no_update_permissions_on_moved_item, test_book_sort_makes_no_changes_if_no_delete_permissions_on_moved_item; tests/Sorting/BookSortControllerTest.php::test_show_displays_sort_page_for_book, test_show_denied_to_viewer, test_update_redirects_to_book_after_sort; tests/Sorting/BookSorterTest.php::test_run_book_auto_sort_applies_sort_rule_to_chapters, test_sort_using_map_updates_priorities, test_sort_using_map_can_move_chapter_to_different_book; tests/Unit/BookSortMapTest.php (parsing del mapa de orden enviado desde el front) -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-11.png" alt="cpf-10-11"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-11.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-12**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-12</td>
-      <td>Cancelar eliminación de libro</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mantener libro sin cambios.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-12.png" alt="cpf-10-12">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-12.
-      </td>
-    </tr>
+    <tr><td>CPF-10-12</td><td>Eliminar libro con permisos adecuados; denegar la eliminación a un usuario sin permiso</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">El libro se elimina (soft delete) y deja de aparecer en listados/búsquedas visibles; un usuario sin permiso no puede eliminarlo.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.9 — Eliminar libros según permisos</td><td>Positiva</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_show_delete_displays_confirmation_page, test_destroy_soft_deletes_book_and_redirects, test_destroy_denied_to_viewer; tests/Entity/BookRepoTest.php::test_destroy_soft_deletes_the_book, test_destroy_logs_book_delete_activity, test_destroy_removes_book_from_visible_queries; tests/Api/BookApiControllerTest.php::test_delete_soft_deletes_book_and_returns_204, test_delete_returns_404_for_nonexistent_book, test_delete_requires_authentication; tests/Api/BooksApiTest.php::test_delete_endpoint -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-12.png" alt="cpf-10-12"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-12.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-13**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-13</td>
-      <td>Usuario Viewer intenta crear libro</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Ocultar opción o denegar acceso.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-13.png" alt="cpf-10-13">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-13.
-      </td>
-    </tr>
+    <tr><td>CPF-10-13</td><td>Usuario Viewer intenta crear libro</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Ocultar opción o denegar acceso.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.1 — Crear libros</td><td>Negativa</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Entity/BookControllerTest.php::test_create_form_denied_to_viewer (asViewer()->get('/create-book') → assertRedirect); contraste positivo: test_create_form_accessible_to_user_with_permission -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-13.png" alt="cpf-10-13"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-13.
+    </td></tr>
   </tbody>
 </table>
 
 
 **CPF-10-14**
 <table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr>
-      <td>CPF-10-14</td>
-      <td>Libro restringido no visible para usuario sin permiso</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Ocultar del listado y denegar URL directa.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-010 — Gestión de libros</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, casos de uso y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-10-14.png" alt="cpf-10-14">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-10-14.
-      </td>
-    </tr>
+    <tr><td>CPF-10-14</td><td>Libro restringido no visible para usuario sin permiso</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
+    <tr><td colspan="2">Ocultar del listado y denegar URL directa.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
+    <tr><td colspan="2">RF-010.5 — Visualizar libros autorizados</td><td>Negativa</td><td colspan="2">Valores límite, casos de uso y pruebas negativas</td></tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr><td colspan="5">
+      <!-- tests/Permissions/EntityPermissionsTest.php::test_book_view_restriction — cubre SOLO la denegación por URL directa: al quitar el permiso 'view' del rol, el acceso directo al libro (y su página/capítulo) muestra "Book not found" / "Page not found" / "Chapter not found"; al restaurar 'view' vuelve a mostrarse. GAP: ningún test verifica que el libro restringido desaparezca del LISTADO /books (BookQueriesTest::test_visible_for_list_returns_books solo corre como admin, no filtra por permisos de otro usuario). Recomendado: añadir test que liste /books como usuario sin permiso y confirme ausencia del libro restringido. -->
+      <img src="images/functional-tests/run/bookstack/cpf-10-14.png" alt="cpf-10-14"><br>
+      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-14.
+    </td></tr>
   </tbody>
 </table>
 
