@@ -395,14 +395,43 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 **Análisis de técnicas**
 
+
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Partición de equivalencia | Se separan escenarios válidos e inválidos para formularios, permisos, recursos y acciones principales. |
-| Análisis de valores límite | Se consideran campos vacíos, longitudes máximas, tamaños permitidos o datos fuera de rango. |
-| Casos de uso | Se recorren flujos completos desde la acción inicial hasta la verificación del resultado esperado. |
-| Tabla de decisión | Se separan escenarios por rol asignado: Administrador, Editor y Viewer, porque cada rol produce permisos observables distintos. |
+| Partición de equivalencia | Se evalúan entradas válidas e inválidas para la creación, edición, búsqueda y eliminación de usuarios, considerando diferentes roles y condiciones de autenticación. |
+| Análisis de valores límite | Se verifican casos límite como nombres de un carácter, campos obligatorios vacíos y validaciones sobre el correo electrónico. |
+| Casos de uso | Se validan los flujos completos de administración de usuarios, incluyendo creación, modificación, búsqueda, eliminación y reasignación de contenido. |
+| Tabla de decisión | Se analizan las acciones permitidas o restringidas según el rol, los permisos del usuario y condiciones específicas, como impedir eliminar el último administrador o el usuario Guest. |
+### Tabla de decisión
 
-**Catálogo de pruebas**
+### Tabla de decisión
+
+### Tabla de decisión
+
+| Condición / Regla | R1 (Happy Path) | R2 | R3 | R4 | R5 | R6 | R7 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| El usuario posee el permiso **Administrar usuarios** | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| El nombre de usuario cumple las validaciones | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El correo electrónico cumple las validaciones | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ |
+| El **External Authentication ID** cumple las validaciones | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| El usuario a eliminar es el último administrador | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| El usuario a eliminar corresponde a **Guest** | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ |
+| **Acciones** | | | | | | | |
+| Crear o actualizar correctamente el usuario | ✓ | ✗ | ✗ | ✗ | ✗ | — | — |
+| Mostrar error de validación | ✗ | ✓ | ✓ | ✓ | ✗ | — | — |
+| Denegar acceso al módulo de administración de usuarios | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
+| Bloquear la eliminación del último administrador | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| Bloquear la eliminación del usuario **Guest** | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ |
+
+### Criterios de validación utilizados
+
+| Campo | Valor válido | Valor inválido |
+| :--- | :--- | :--- |
+| Nombre de usuario | Cadena no vacía. Se aceptan nombres de un carácter (caso límite). | Vacío. |
+| Correo electrónico | Formato válido y no registrado previamente en el sistema. | Formato incorrecto o correo ya registrado. |
+| External Authentication ID | Vacío (autenticación local) o un identificador válido para SAML2, OIDC o LDAP. | Valor que exceda la longitud máxima permitida o formato no aceptado por el sistema. |
+| Permiso **Administrar usuarios** | El usuario posee el permiso requerido para acceder al módulo y gestionar cuentas. | El usuario no posee el permiso, por lo que se deniega el acceso a las funciones administrativas. |
+| Eliminación de usuarios | El usuario a eliminar no es el último administrador ni corresponde al usuario **Guest**. | Se intenta eliminar al último administrador del sistema o al usuario **Guest**. |
 
 **Catálogo de pruebas**
 
@@ -537,14 +566,16 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | CPF-08-01 | Contenido público visible para usuario autorizado | Mostrar contenido en listado y vista detalle. | f+ |
-| 2 | CPF-08-02 | Contenido privado oculto para usuario sin permiso | No mostrar contenido en listados ni búsqueda. | f- |
-| 3 | CPF-08-03 | Acceso directo por URL a contenido restringido | Denegar acceso con 403 o mensaje equivalente. | f- |
-| 4 | CPF-08-04 | Permiso heredado desde libro hacia capítulo | Aplicar la misma restricción en el capítulo. | f+ |
-| 5 | CPF-08-05 | Permiso específico de capítulo sobrescribe herencia | Aplicar permiso directo sobre el heredado. | f+ |
-| 6 | CPF-08-06 | Página con permiso directo de solo lectura | Permitir ver pero ocultar edición. | f+ |
-| 7 | CPF-08-07 | Editor intenta editar página con permiso denegado | Bloquear edición y acceso directo al formulario. | f- |
-| 8 | CPF-08-08 | Administrador accede a contenido restringido | Permitir acceso completo por privilegio administrativo. | f+ |
+| 1 | CPF-08-01 | Configurar permisos específicos (ver/crear/editar/eliminar) sobre un libro | Guardar los permisos configurados y aplicarlos al libro. | f+ |
+| 2 | CPF-08-02 | Heredar permisos de un libro hacia sus capítulos y páginas | Los capítulos y páginas sin permiso propio heredan la restricción del libro padre. | f+ |
+| 3 | CPF-08-03 | Sobrescribir permisos heredados en un capítulo específico (capítulo público dentro de libro privado) | El permiso directo del capítulo prevalece sobre el heredado del libro. | f+ |
+| 4 | CPF-08-04 | Denegar vista de una página a un usuario sin permiso | Bloquear el acceso y mostrar mensaje de página no encontrada / sin permiso. | f- |
+| 5 | CPF-08-05 | Permitir edición de página a usuario con permiso de edición explícito | Permitir el acceso al formulario de edición y guardar los cambios. | f+ |
+| 6 | CPF-08-06 | Ocultar páginas y capítulos restringidos en la navegación del libro | El contenido restringido no aparece en el árbol de navegación para el usuario sin acceso. | f- |
+| 7 | CPF-08-07 | Ocultar contenido de páginas sin acceso al exportar un libro o capítulo | El export generado no incluye el contenido de páginas restringidas para el usuario. | f- |
+| 8 | CPF-08-08 | Denegar acceso directo por URL a una página restringida (viewer intentando acceder por ruta directa) | Redirigir o mostrar "no encontrado / sin permiso" al intentar acceder directamente a la ruta. | f- |
+| 9 | CPF-08-09 | Resolver conflicto de permisos cuando un usuario tiene varios roles con reglas contradictorias | Aplicar la regla de resolución de conflictos definida (p. ej. permitir prevalece salvo denegación explícita más específica) de forma consistente. | f- |
+| 10 | CPF-08-10 | Configurar permisos por rol y de "fallback" (por defecto) sobre un elemento vía API, incluyendo cambio de propietario | Guardar/limpiar correctamente permisos por rol y fallback, y permitir cambiar el propietario del elemento. | f+ |
 
 ---
 
@@ -574,16 +605,18 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | CPF-09-01 | Crear estante con nombre y descripción válidos | Crear estante y mostrarlo en el listado. | f+ |
-| 2 | CPF-09-02 | Crear estante con nombre vacío | Rechazar por campo obligatorio. | f- |
-| 3 | CPF-09-03 | Crear estante con nombre largo dentro del límite | Aceptar y guardar el estante. | f+ |
-| 4 | CPF-09-04 | Editar descripción e imagen del estante | Guardar cambios y mostrarlos en detalle. | f+ |
-| 5 | CPF-09-05 | Asociar libro existente al estante | Mostrar libro dentro del estante. | f+ |
-| 6 | CPF-09-06 | Quitar libro asociado del estante | Retirar relación sin eliminar el libro. | f+ |
-| 7 | CPF-09-07 | Reordenar libros dentro del estante | Persistir el nuevo orden. | f+ |
-| 8 | CPF-09-08 | Eliminar estante con confirmación | Eliminar estante sin borrar indebidamente libros asociados. | f+ |
-| 9 | CPF-09-09 | Usuario Viewer intenta editar estante | Ocultar o denegar acciones de edición. | f- |
-| 10 | CPF-09-10 | Acceso directo a edición de estante sin permiso | Retornar 403 o acceso denegado. | f- |
+| 1 | CPF-09-01 | Crear un estante con nombre, descripción e imagen | Crear el estante y mostrarlo en la lista con los datos guardados. | f+ |
+| 2 | CPF-09-02 | Intentar crear un estante sin nombre | Rechazar el formulario por campo obligatorio faltante. | f- |
+| 3 | CPF-09-03 | Usuario Viewer intenta acceder al formulario de creación de estante | Denegar el acceso al formulario de creación. | f- |
+| 4 | CPF-09-04 | Editar nombre, descripción e imagen de un estante existente | Guardar los cambios y reflejarlos en la vista del estante. | f+ |
+| 5 | CPF-09-05 | Asociar libros a un estante al crearlo o editarlo | Los libros seleccionados quedan asociados y visibles en el estante, sin duplicados. | f+ |
+| 6 | CPF-09-06 | Quitar libros de un estante existente | Los libros removidos ya no aparecen asociados al estante. | f+ |
+| 7 | CPF-09-07 | Consultar el listado de estantes disponibles y su detalle | Mostrar únicamente los estantes visibles para el usuario, con sus libros asociados. | f+ |
+| 8 | CPF-09-08 | Ordenar libros dentro de un estante | El nuevo orden se guarda y se refleja al consultar el estante. | f+ |
+| 9 | CPF-09-09 | Eliminar un estante con los permisos adecuados | El estante se elimina (soft delete) y deja de aparecer en el listado. | f+ |
+| 10 | CPF-09-10 | Usuario sin permiso intenta eliminar un estante | Denegar la eliminación y/o el acceso al endpoint sin autenticación o permiso suficiente. | f- |
+| 11 | CPF-09-11 | Copiar los permisos de un estante a los libros que contiene | Los libros del estante reciben copia de los permisos del estante (no heredan automáticamente; requiere acción explícita "Copy Permissions"). | f+ |
+
 
 ---
 
@@ -615,16 +648,16 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | CPF-10-01 | Crear libro con título y descripción válidos | Crear libro y mostrarlo en Books. | f+ |
 | 2 | CPF-10-02 | Crear libro con título vacío | Rechazar por campo obligatorio. | f- |
-| 3 | CPF-10-03 | Crear libro con título en límite máximo permitido | Aceptar el valor si cumple el límite. | f+ |
+| 3 | CPF-10-03 | Crear libro con título que excede la longitud máxima permitida (256 caracteres) | Rechazar el formulario por longitud de nombre inválida. | f- |
 | 4 | CPF-10-04 | Editar descripción de libro existente | Guardar y mostrar descripción actualizada. | f+ |
 | 5 | CPF-10-05 | Crear libro con título repetido | Generar identificador único sin colisionar. | f+ |
 | 6 | CPF-10-06 | Subir imagen de portada válida | Mostrar portada en vista del libro. | f+ |
 | 7 | CPF-10-07 | Quitar imagen de portada | Eliminar relación visual y usar vista por defecto. | f+ |
 | 8 | CPF-10-08 | Copiar libro con capítulos y páginas | Crear copia conservando estructura esperada. | f+ |
 | 9 | CPF-10-09 | Mover libro hacia un estante | Mostrar libro en el estante destino. | f+ |
-| 10 | CPF-10-10 | Ordenar contenido interno del libro | Guardar nuevo orden de capítulos y páginas. | f+ |
-| 11 | CPF-10-11 | Eliminar libro con confirmación | Enviar a papelera o eliminar según regla configurada. | f+ |
-| 12 | CPF-10-12 | Cancelar eliminación de libro | Mantener libro sin cambios. | f+ |
+| 10 | CPF-10-10 | Visualizar libros autorizados y su contenido (capítulos/páginas) respetando permisos | Mostrar el libro en el listado y su vista de detalle solo si el usuario tiene permiso; el contenido anidado (capítulos/páginas) refleja los permisos del usuario. | f+ |
+| 11 | CPF-10-11 | Ordenar capítulos y páginas dentro de un libro, respetando permisos de cada elemento movido | Guardar el nuevo orden y aplicarlo a la vista del libro; si el usuario no tiene permiso de update/create/delete sobre algún elemento movido, esa parte del reordenamiento no se aplica. | f+ |
+| 12 | CPF-10-12 | Eliminar libro con permisos adecuados; denegar la eliminación a un usuario sin permiso | El libro se elimina (soft delete) y deja de aparecer en listados/búsquedas visibles; un usuario sin permiso no puede eliminarlo. | f+ |
 | 13 | CPF-10-13 | Usuario Viewer intenta crear libro | Ocultar opción o denegar acceso. | f- |
 | 14 | CPF-10-14 | Libro restringido no visible para usuario sin permiso | Ocultar del listado y denegar URL directa. | f- |
 
