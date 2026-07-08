@@ -402,9 +402,6 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | Análisis de valores límite | Se verifican casos límite como nombres de un carácter, campos obligatorios vacíos y validaciones sobre el correo electrónico. |
 | Casos de uso | Se validan los flujos completos de administración de usuarios, incluyendo creación, modificación, búsqueda, eliminación y reasignación de contenido. |
 | Tabla de decisión | Se analizan las acciones permitidas o restringidas según el rol, los permisos del usuario y condiciones específicas, como impedir eliminar el último administrador o el usuario Guest. |
-### Tabla de decisión
-
-### Tabla de decisión
 
 ### Tabla de decisión
 
