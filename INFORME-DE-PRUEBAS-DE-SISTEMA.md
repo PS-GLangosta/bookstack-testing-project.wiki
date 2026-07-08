@@ -144,17 +144,29 @@ El único flujo que supera los 10 s en total es **ST-05** (17.37 s / 20 casos) p
 
 El pipeline implementado en GitHub Actions consta de **5 jobs** ejecutados con paralelismo:
 
-```
-┌─────────────────────────────────────────────────────┐
-│  [1] unit-tests        │  [2] integration-tests      │
-│  [3] system-tests      │  [4] feature-tests           │
-└─────────────────────────────────────────────────────┘
-                         │
-                         ▼
-               [5] coverage-merge
-               (phpunit/phpcov)
-               CodeCoverageSummary
-```
+flowchart LR
+    A["unit-tests"] --> E["coverage-merge"]
+    B["integration-tests"] --> E
+    C["system-tests"] --> E
+    D["feature-tests"] --> E
+
+    E --> F["phpunit / phpcov"]
+    F --> G["CodeCoverageSummary"]
+    G --> H["Cobertura final"]
+
+    subgraph TESTS["Test Suites"]
+        A
+        B
+        C
+        D
+    end
+
+    subgraph COVERAGE["Coverage Pipeline"]
+        E
+        F
+        G
+        H
+    end
 
 **Infraestructura de base de datos en pipeline:**
 - Servicio: `mariadb:11.4` inyectado en todos los jobs
