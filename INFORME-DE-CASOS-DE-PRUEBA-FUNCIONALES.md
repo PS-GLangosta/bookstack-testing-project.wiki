@@ -10569,6 +10569,439 @@ CPF-07-15
   </tbody>
 </table>
 
+### 21. Gestión de etiquetas de contenido (RF-021)
+
+> Nota: estos casos se agregan al final del informe para cubrir la gestión de etiquetas como módulo funcional independiente. Se consideran estantes, libros, capítulos y páginas como contenido etiquetable.
+
+**CPF-21-01**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-01</td>
+      <td>Agregar etiqueta con nombre y valor a una página</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar la etiqueta y mostrarla en la vista de la página.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-01.png" alt="cpf-21-01">
+        <br>
+        Pendiente de adjuntar captura de la página editada con la etiqueta guardada y visible en el contenido.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-02**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-02</td>
+      <td>Agregar etiqueta solo con nombre y sin valor</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar la etiqueta simple si BookStack permite etiquetas sin valor.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-02.png" alt="cpf-21-02">
+        <br>
+        Pendiente de adjuntar captura de la etiqueta simple guardada sin valor asociado.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-03**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-03</td>
+      <td>Editar etiqueta existente en una página</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Actualizar el nombre o valor de la etiqueta y reflejar el cambio luego de guardar.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-03.png" alt="cpf-21-03">
+        <br>
+        Pendiente de adjuntar captura del formulario de edición y de la etiqueta actualizada en la página.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-04**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-04</td>
+      <td>Eliminar etiqueta de una página</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Retirar la etiqueta seleccionada sin eliminar ni modificar el contenido de la página.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-04.png" alt="cpf-21-04">
+        <br>
+        Pendiente de adjuntar captura de la página luego de eliminar la etiqueta.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-05**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-05</td>
+      <td>Agregar etiqueta a un libro</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar la etiqueta y mostrarla en la vista del libro.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-05.png" alt="cpf-21-05">
+        <br>
+        Pendiente de adjuntar captura del libro con la etiqueta guardada correctamente.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-06**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-06</td>
+      <td>Agregar etiqueta a un capítulo</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar la etiqueta y mostrarla en la vista del capítulo.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-06.png" alt="cpf-21-06">
+        <br>
+        Pendiente de adjuntar captura del capítulo con la etiqueta guardada correctamente.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-07**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-07</td>
+      <td>Agregar etiqueta a un estante</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Guardar la etiqueta y mostrarla en la vista del estante.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-07.png" alt="cpf-21-07">
+        <br>
+        Pendiente de adjuntar captura del estante con la etiqueta guardada correctamente.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-08**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-08</td>
+      <td>Buscar contenido mediante etiqueta existente</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Mostrar los contenidos asociados a la etiqueta buscada, respetando los permisos de visualización del usuario.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-08.png" alt="cpf-21-08">
+        <br>
+        Pendiente de adjuntar captura de los resultados de búsqueda filtrados por etiqueta.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-09**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-09</td>
+      <td>Usuario Viewer intenta modificar etiquetas</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Denegar la edición o no mostrar controles de modificación de etiquetas para el usuario sin permiso.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-09.png" alt="cpf-21-09">
+        <br>
+        Pendiente de adjuntar captura de la vista del usuario Viewer sin controles de edición de etiquetas o con acceso denegado.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**CPF-21-10**
+<table>
+  <thead>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-21-10</td>
+      <td>Guardar etiqueta con nombre vacío</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por evaluar</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Rechazar la etiqueta o impedir guardar el formulario por campo obligatorio.</td>
+      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
+    <tr>
+      <td colspan="5">
+        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
+        <img src="images/functional-tests/run/bookstack/cpf-21-10.png" alt="cpf-21-10">
+        <br>
+        Pendiente de adjuntar captura del mensaje de validación al intentar guardar una etiqueta sin nombre.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 7. Limitaciones
 
