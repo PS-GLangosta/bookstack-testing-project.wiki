@@ -2130,13 +2130,14 @@ CPF-06-01
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-01.png" alt="cpf-06-01">
+        <img width="1472" height="867" alt="CPF-06-01" src="https://github.com/user-attachments/assets/5a928c14-27b5-4247-8f7e-956b36855817" />
         <br>
         Formulario de creación de token con el "Token Secret" visible tras guardar.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-02
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2162,13 +2163,14 @@ CPF-06-02
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-02.png" alt="cpf-06-02">
+        <img width="1481" height="882" alt="CPF-06-02" src="https://github.com/user-attachments/assets/3540423b-ba2d-4428-ab32-c06289bf9322" />
         <br>
         Token creado sin fecha de expiración mostrando el vencimiento asignado automáticamente a 100 años.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-03
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2194,13 +2196,15 @@ CPF-06-03
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-03.png" alt="cpf-06-03">
+        <img width="1532" height="877" alt="CPF-06-03a" src="https://github.com/user-attachments/assets/c76002e7-e322-4f00-8a7f-3e85a2feb1d1" />
+        <img width="1512" height="892" alt="CPF-06-03b" src="https://github.com/user-attachments/assets/10909398-8174-40b7-9d55-1f012fc760d6" />
         <br>
         Comparación entre la vista inmediata a la creación (con secreto visible) y una visita posterior (sin secreto).
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-04
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2226,13 +2230,14 @@ CPF-06-04
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-04.png" alt="cpf-06-04">
+        <img width="1127" height="327" alt="CPF-06-04" src="https://github.com/user-attachments/assets/7c3c4b71-63b6-4648-bd37-b6bc763fd3fc" />
         <br>
         Sección "API Tokens" en la página de edición del usuario mostrando el token con su nombre y expiración.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-05
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2258,13 +2263,14 @@ CPF-06-05
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-05.png" alt="cpf-06-05">
+        <img width="1517" height="822" alt="CPF-06-05" src="https://github.com/user-attachments/assets/6dcb7413-37cc-4239-8d40-0b143a1d941f" />
         <br>
         Formulario de edición de token con el nombre y la expiración actualizados.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-06
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2290,13 +2296,15 @@ CPF-06-06
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-06.png" alt="cpf-06-06">
+        <img width="1132" height="330" alt="CPF-06-06a" src="https://github.com/user-attachments/assets/f681fcb5-39b5-4884-b6cf-10b98f190127" />
+        <img width="1462" height="862" alt="CPF-06-06b" src="https://github.com/user-attachments/assets/cde489c1-239e-4cee-9826-62a1c70d5f09" />
         <br>
         Confirmación de eliminación del token y sección de tokens sin el token eliminado.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-07
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2322,13 +2330,15 @@ CPF-06-07
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-07.png" alt="cpf-06-07">
+        <img width="1917" height="897" alt="CPF-06-07a" src="https://github.com/user-attachments/assets/10b8d8c2-1a8b-452c-ad65-72f440540fc5" />
+        <img width="1132" height="837" alt="CPF-06-07b" src="https://github.com/user-attachments/assets/d0952a69-f07b-4aed-abca-16c0bb070521" />
         <br>
         Vista de "Mi cuenta" sin la sección de tokens, antes y después de otorgar el permiso.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-08
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2354,13 +2364,14 @@ CPF-06-08
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-08.png" alt="cpf-06-08">
+        <img width="1917" height="857" alt="CPF-06-08" src="https://github.com/user-attachments/assets/026e1b3a-9e17-4ec0-ae1e-918c7eb4f165" />
         <br>
         Perfil de otro usuario mostrando la sección de tokens sin la opción "Create Token".
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-09
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2386,13 +2397,14 @@ CPF-06-09
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-09.png" alt="cpf-06-09">
+        <img width="1497" height="852" alt="CPF-06-09" src="https://github.com/user-attachments/assets/c25400d4-4628-4585-a90f-ad1474f00a7e" />
         <br>
         Eliminación exitosa del token ajeno realizada por un usuario administrador de cuentas.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-10
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2418,13 +2430,14 @@ CPF-06-10
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-10.png" alt="cpf-06-10">
+        <img width="1140" height="925" alt="CPF-06-10" src="https://github.com/user-attachments/assets/cd527897-7ed6-41e1-b670-9ae060f0c74d" />
         <br>
         Respuesta 401 al llamar a la API sin token de autorización.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-11
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2450,13 +2463,14 @@ CPF-06-11
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-11.png" alt="cpf-06-11">
+        <img width="1110" height="907" alt="CPF-06-11" src="https://github.com/user-attachments/assets/2e9dc13c-e858-442a-93d8-57217b53013a" />
         <br>
         Respuesta 401 al enviar un encabezado de autorización con formato incorrecto.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-12
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2482,13 +2496,14 @@ CPF-06-12
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-12.png" alt="cpf-06-12">
+        <img width="1110" height="907" alt="CPF-06-12" src="https://github.com/user-attachments/assets/7492568b-47c9-4fd4-8cf1-cb7b8f2d5d39" />
         <br>
         Respuesta 401 al usar un identificador de token que no existe en el sistema.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-13
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2514,13 +2529,15 @@ CPF-06-13
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-13.png" alt="cpf-06-13">
+        <img width="1121" height="892" alt="CPF-06-13a" src="https://github.com/user-attachments/assets/8dad2a9a-9112-4938-a057-4a1c132d05ba" />
+        <img width="1092" height="912" alt="CPF-06-13b" src="https://github.com/user-attachments/assets/c45d470a-91cb-4308-ab21-fdead06d2ab2" />
         <br>
         Respuesta 401 al usar un token válido con un secreto incorrecto.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-14
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2546,13 +2563,15 @@ CPF-06-14
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-14.png" alt="cpf-06-14">
+        <img width="1017" height="320" alt="CPF-06-14a" src="https://github.com/user-attachments/assets/160053eb-63ab-4bab-8407-3b319dbd6190" />
+        <img width="1120" height="977" alt="CPF-06-14b" src="https://github.com/user-attachments/assets/74a338c0-294a-4063-9749-50ae6da8a2af" />
         <br>
         Respuesta de error al usar un token cuya fecha de expiración ya pasó.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-06-15
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2578,7 +2597,10 @@ CPF-06-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-06-15.png" alt="cpf-06-15">
+        <img width="1127" height="756" alt="CPF-06-15a" src="https://github.com/user-attachments/assets/49b68023-ce94-4b42-a59d-088df9100f09" />
+        <img width="1017" height="382" alt="CPF-06-15b" src="https://github.com/user-attachments/assets/c9109bb0-bc05-4de2-ab20-09836fc855e5" />
+        <img width="1116" height="972" alt="CPF-06-15c" src="https://github.com/user-attachments/assets/701d3332-bdf4-4591-9805-35b01aeefdd2" />
+        <img width="1130" height="981" alt="CPF-06-15d" src="https://github.com/user-attachments/assets/aefe7a58-aedc-47c4-92f9-ac183a79d0ff" />
         <br>
         Respuesta 403 al usar un token válido cuyo dueño ya no tiene permiso de acceso a la API.
       </td>
