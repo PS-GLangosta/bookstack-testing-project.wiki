@@ -301,7 +301,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-05.png" alt="cpf-01-05">
+        <img width="100%" alt="imagen_2026-07-09_062206125" src="https://github.com/user-attachments/assets/d6ff402f-4513-4fd2-9341-f388bf27bd07" />
         <br>
         Formulario de login con el correo de un usuario registrado y el mensaje de error "These credentials do not match our records." La URL permanece en <code>/login</code> y no hay redirección al panel principal.
       </td>
@@ -343,7 +343,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-06.png" alt="cpf-01-06">
+        <img width="100%" alt="imagen_2026-07-09_062308951" src="https://github.com/user-attachments/assets/8d64889c-2946-474a-85aa-2a7c78f1c649" />
         <br>
         Campo de correo con un valor sin formato válido (sin @) y el tooltip de validación nativa del navegador indicando que se debe incluir un símbolo "@" en la dirección de correo electrónico.
       </td>
@@ -385,7 +385,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-07.png" alt="cpf-01-07">
+        <img width="100%" alt="imagen_2026-07-09_062530974" src="https://github.com/user-attachments/assets/22e35c84-702e-4c8d-8bd1-3225f4c3d8db" />
         <br>
         Pantalla de login de BookStack (<code>/login</code>) tras cerrar la sesión exitosamente. No aparece el nombre de usuario en la barra de navegación y el formulario de acceso está disponible para un nuevo inicio de sesión.
       </td>
@@ -427,7 +427,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-08.png" alt="cpf-01-08">
+        <img width="100%" alt="imagen_2026-07-09_062930137" src="https://github.com/user-attachments/assets/9c6d7b36-13d0-47bf-91f7-d6df198e008e" />
+      <img width="100%" alt="imagen_2026-07-09_063106266" src="https://github.com/user-attachments/assets/e771c738-0f21-4db7-8aec-e0125dbb0351" />
         <br>
         Barra de direcciones del navegador mostrando la URL <code>/login</code> después de intentar acceder a <code>/books</code> sin sesión. La pantalla de login de BookStack es visible con redirección automática desde la ruta protegida.
       </td>
@@ -469,7 +470,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-09.png" alt="cpf-01-09">
+        <img width="100%" alt="imagen_2026-07-09_063228406" src="https://github.com/user-attachments/assets/6f362e80-dc38-4168-b25c-59b2abfe4e4e" />
+<img width="100%" alt="imagen_2026-07-09_063315851" src="https://github.com/user-attachments/assets/7d9137bf-0c8f-4242-91b7-51441e071c94" />
         <br>
         Formulario de login con el checkbox "Remember Me" marcado. Las herramientas de desarrollo del navegador (pestaña Application → Cookies) muestran la cookie <code>remember_web_*</code> con fecha de expiración lejana establecida correctamente.
       </td>
@@ -511,7 +513,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-10.png" alt="cpf-01-10">
+        <img width="100%" alt="imagen_2026-07-09_063713864" src="https://github.com/user-attachments/assets/e819fad6-35e7-48ad-948b-6b44a991e83c" />
         <br>
         Pantalla de recuperación de contraseña (<code>/password/email</code>) mostrando el mensaje de confirmación verde con la instrucción de revisar la bandeja de entrada. El campo de correo contiene la dirección del usuario registrado.
       </td>
@@ -553,9 +555,9 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-11.png" alt="cpf-01-11">
+        <img width="100%" alt="imagen_2026-07-09_063904887" src="https://github.com/user-attachments/assets/ba8b201c-cf95-4ece-a257-32649d08ca7c" />
         <br>
-        Formulario de recuperación de contraseña con el campo vacío o con valor de formato inválido, mostrando el mensaje de error de validación en rojo debajo del campo. La URL permanece en <code>/password/email</code>.
+        Formulario de recuperación de contraseña con el campo vacío o con valor de formato inválido, mostrando el mensaje de verificación en BD pero al no ser correcta de manera interna no se enviará al correo ingresado. La URL permanece en <code>/password/email</code>.
       </td>
     </tr>
   </tbody>
@@ -595,7 +597,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-12.png" alt="cpf-01-12">
+        <img width="100%" alt="imagen_2026-07-09_064510352" src="https://github.com/user-attachments/assets/79a99be7-4306-4b5e-bfaf-7d3d1af215f2" />
         <br>
         Pantalla de recuperación mostrando el mensaje de error "This password reset token is invalid." en rojo. El formulario para ingresar nueva contraseña no es accesible y la URL muestra la redirección a <code>/password/email</code>.
       </td>
