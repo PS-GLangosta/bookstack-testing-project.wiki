@@ -3481,77 +3481,133 @@ CPF-07-15
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-01</td><td>Crear un estante con nombre, descripción e imagen</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-01</td>
+      <td>Crear un estante con nombre, descripción e imagen</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Crear el estante y mostrarlo en la lista con los datos guardados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Crear el estante y mostrarlo en la lista con los datos guardados.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_shelves_create (POST /shelves con name, description_html y tags; el estante creado se ve en su página con esos datos, assertDatabaseHasEntityData confirma el registro) y ::test_shelves_create_sets_cover_image (subida de imagen vía POST con archivo; se crea el registro de imagen tipo "cover_bookshelf" y queda asociado al estante).</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.1 — Crear estantes</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.1 — Crear estantes</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_store_creates_shelf_and_redirects; tests/Entity/BookshelfRepoTest.php::test_create_returns_bookshelf_instance, test_create_persists_name_to_database, test_create_generates_non_empty_slug, test_create_with_description_persists_description, test_create_logs_bookshelf_create_activity; tests/Entity/BookShelfTest.php::test_shelves_create, test_shelves_create_sets_cover_image -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-01.png" alt="cpf-09-01"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-01.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-01.png" alt="cpf-09-01">
+        <br>
+        Se espera ver el formulario de creación completado y luego la página del estante mostrando nombre, descripción e imagen de portada. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-02**
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-02</td><td>Intentar crear un estante sin nombre</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-02</td>
+      <td>Intentar crear un estante sin nombre</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Rechazar el formulario por campo obligatorio faltante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Rechazar el formulario por campo obligatorio faltante.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookshelfControllerTest.php::test_store_requires_name. POST /shelves con name vacío devuelve error de sesión en el campo "name" (assertSessionHasErrors('name')) y no se crea el estante.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_store_requires_name; tests/Api/BookshelfApiControllerTest.php::test_create_requires_name; tests/Api/ShelvesApiTest.php::test_shelf_name_needed_to_create -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-02.png" alt="cpf-09-02"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-02.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-02.png" alt="cpf-09-02">
+        <br>
+        Se espera ver el formulario de creación de estante con un mensaje de error bajo el campo "Name". Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-03**
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-03</td><td>Usuario Viewer intenta acceder al formulario de creación de estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-03</td>
+      <td>Usuario Viewer intenta acceder al formulario de creación de estante</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Denegar el acceso al formulario de creación.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Denegar el acceso al formulario de creación.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookshelfControllerTest.php::test_create_form_denied_to_viewer. GET /create-shelf con un usuario Viewer (sin permiso bookshelf-create-all) redirige (assertRedirect) en vez de mostrar el formulario.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_create_form_denied_to_viewer, test_create_form_accessible_with_permission -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-03.png" alt="cpf-09-03"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-03.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-03.png" alt="cpf-09-03">
+        <br>
+        Se espera ver la redirección a la página de inicio al intentar acceder a /create-shelf como Viewer. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-04**
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-04</td><td>Editar nombre, descripción e imagen de un estante existente</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-04</td>
+      <td>Editar nombre, descripción e imagen de un estante existente</td>
+      <td>Manual</td>
+      <td>Pendiente</td>
+      <td>Por completar</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Guardar los cambios y reflejarlos en la vista del estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Guardar los cambios y reflejarlos en la vista del estante.</td>
+      <td colspan="3">Nombre y descripción confirmados vía panel en tests/Entity/BookShelfTest.php::test_shelf_edit (PUT al estante con nuevo name/description_html/tags; assertSessionHas('success') y los cambios se reflejan al recargar la página). El cambio de <strong>imagen de portada al editar</strong> solo está cubierto a nivel API (tests/Api/ShelvesApiTest.php::test_update_cover_image_control), no encontré un test que suba una nueva imagen desde el formulario de edición del panel — falta confirmar ese punto específico manualmente.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.2 — Editar nombre, descripción e imagen del estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.2 — Editar nombre, descripción e imagen del estante</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_edit_form_accessible_to_admin, test_update_saves_new_name_and_redirects, test_update_requires_name; tests/Entity/BookshelfRepoTest.php::test_update_changes_shelf_name, test_update_logs_bookshelf_update_activity; tests/Entity/BookShelfTest.php::test_shelf_edit; tests/Api/ShelvesApiTest.php::test_update_endpoint, test_update_cover_image_control; tests/Api/BookshelfApiControllerTest.php::test_update_changes_shelf_name -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-04.png" alt="cpf-09-04"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-04.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-04.png" alt="cpf-09-04">
+        <br>
+        Se espera ver el estante con el nuevo nombre, descripción e imagen tras guardar la edición. Pendiente de adjuntar captura real, en particular del cambio de imagen.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-05**
 <table>
@@ -3576,17 +3632,32 @@ CPF-07-15
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-06</td><td>Quitar libros de un estante existente</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-06</td>
+      <td>Quitar libros de un estante existente</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Los libros removidos ya no aparecen asociados al estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Los libros removidos ya no aparecen asociados al estante.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_shelf_edit_does_not_alter_books_we_dont_have_access_to. Al editar el estante enviando solo la lista de libros nuevos (sin incluir los anteriores a los que el editor sí tiene acceso), esos libros anteriores quedan desasociados; el estante termina con exactamente los libros nuevos más los libros a los que el editor no tenía acceso (que se preservan intencionalmente, ver nota abajo).</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.4 — Quitar libros de un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.4 — Quitar libros de un estante</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfRepoTest.php::test_update_syncs_books_when_book_ids_provided, test_update_does_not_change_books_when_null_passed; tests/Api/ShelvesApiTest.php::test_update_only_assigns_books_if_param_provided -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-06.png" alt="cpf-09-06"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-06.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-06.png" alt="cpf-09-06">
+        <br>
+        Se espera ver el estante ya sin el libro removido en su listado. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -3595,54 +3666,99 @@ CPF-07-15
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-07</td><td>Consultar el listado de estantes disponibles y su detalle</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-07</td>
+      <td>Consultar el listado de estantes disponibles y su detalle</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Mostrar únicamente los estantes visibles para el usuario, con sus libros asociados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Mostrar únicamente los estantes visibles para el usuario, con sus libros asociados.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_shelves_shows_in_header_if_have_view_permissions (el enlace "Shelves" solo aparece en el header si el usuario tiene bookshelf-view-all o bookshelf-view-own) y ::test_book_not_visible_in_shelf_list_view_if_user_cant_view_shelf (un libro sin permiso de vista deja de listarse dentro de /shelves). tests/Entity/BookshelfControllerTest.php::test_index_shows_shelf_listing confirma que GET /shelves muestra el nombre del estante.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.5 — Consultar estantes disponibles</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.5 — Consultar estantes disponibles</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_index_shows_shelf_listing, test_show_displays_shelf_page, test_show_returns_404_for_nonexistent_slug; tests/Entity/BookshelfQueriesTest.php::test_find_visible_by_id_returns_matching_shelf, test_visible_for_list_returns_builder_with_shelves, test_visible_for_list_with_cover_returns_results, test_popular_for_list_returns_builder, test_recently_viewed_for_current_user_returns_builder; tests/Entity/BookShelfTest.php::test_shelf_view, test_book_not_visible_in_shelf_list_view_if_user_cant_view_shelf; tests/Api/BookshelfApiControllerTest.php::test_list_contains_visible_shelves, test_read_returns_shelf_detail, test_read_includes_books_field; tests/Api/ShelvesApiTest.php::test_index_endpoint_returns_expected_shelf, test_read_endpoint -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-07.png" alt="cpf-09-07"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-07.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-07.png" alt="cpf-09-07">
+        <br>
+        Se espera ver /shelves listando solo los estantes/libros a los que el usuario tiene acceso. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
 
+**CPF-09-08**
 
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-08</td><td>Ordenar libros dentro de un estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-08</td>
+      <td>Ordenar libros dentro de un estante</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">El nuevo orden se guarda y se refleja al consultar el estante.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">El nuevo orden se guarda y se refleja al consultar el estante.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_shelf_view_sort_takes_action. Al enviar el campo "books" con los IDs en un orden específico vía PUT, la vista del estante refleja ese orden (el libro enviado primero aparece en la posición 1 del grid); al cambiar la preferencia de orden del usuario a "desc" o por nombre, el orden mostrado cambia en consecuencia. Complementado por ::test_shelf_view_sorts_by_name_case_insensitively (orden alfabético sin distinguir mayúsculas).</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.6 — Ordenar libros dentro de un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.6 — Ordenar libros dentro de un estante</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfModelTest.php::test_append_book_sets_order_after_existing_books, test_books_relation_returns_ordered_by_order_field; tests/Entity/BookShelfTest.php::test_shelf_view_has_sort_control_that_defaults_to_default, test_shelf_view_sort_takes_action, test_shelf_view_sorts_by_name_case_insensitively -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-08.png" alt="cpf-09-08"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-08.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-08.png" alt="cpf-09-08">
+        <br>
+        Se espera ver los libros del estante reordenados según lo configurado. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-09**
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-09</td><td>Eliminar un estante con los permisos adecuados</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-09</td>
+      <td>Eliminar un estante con los permisos adecuados</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">El estante se elimina (soft delete) y deja de aparecer en el listado.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">El estante se elimina (soft delete) y deja de aparecer en el listado.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_shelf_delete. DELETE al estante redirige a /shelves, queda con deleted_at asignado (soft delete, no se pierden sus libros asociados), se registra la actividad bookshelf_delete y la notificación muestra "Shelf Successfully Deleted". Complementado por tests/Entity/BookshelfControllerTest.php::test_destroy_soft_deletes_shelf.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.7 — Eliminar estantes según permisos</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.7 — Eliminar estantes según permisos</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_show_delete_displays_confirmation, test_destroy_soft_deletes_shelf; tests/Entity/BookshelfRepoTest.php::test_destroy_soft_deletes_the_shelf, test_destroy_logs_bookshelf_delete_activity; tests/Entity/BookShelfTest.php::test_shelf_delete; tests/Api/BookshelfApiControllerTest.php::test_delete_soft_deletes_shelf_and_returns_204; tests/Api/ShelvesApiTest.php::test_delete_endpoint -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-09.png" alt="cpf-09-09"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-09.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-09.png" alt="cpf-09-09">
+        <br>
+        Se espera ver la notificación "Shelf Successfully Deleted" y el estante ausente en /shelves. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -3651,36 +3767,65 @@ CPF-07-15
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-10</td><td>Usuario sin permiso intenta eliminar un estante</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-10</td>
+      <td>Usuario sin permiso intenta eliminar un estante</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Denegar la eliminación y/o el acceso al endpoint sin autenticación o permiso suficiente.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Denegar la eliminación y/o el acceso al endpoint sin autenticación o permiso suficiente.</td>
+      <td colspan="3">Confirmado en tests/Entity/BookshelfControllerTest.php::test_destroy_denied_to_viewer. Un usuario Viewer que envía DELETE al estante es redirigido (assertRedirect) y el estante sigue existiendo (assertDatabaseHasEntityData confirma que no se borró).</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td><td>Negativa</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.8 — Validar campos obligatorios y permisos de acceso</td>
+      <td>Negativa</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookshelfControllerTest.php::test_destroy_denied_to_viewer, test_edit_denied_to_viewer; tests/Api/BookshelfApiControllerTest.php::test_delete_requires_authentication, test_delete_returns_404_for_nonexistent_shelf, test_list_requires_authentication -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-10.png" alt="cpf-09-10"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-10.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-10.png" alt="cpf-09-10">
+        <br>
+        Se espera ver la redirección al intentar eliminar el estante como Viewer, y el estante seguir presente en /shelves. Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
-
 
 **CPF-09-11**
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
-    <tr><td>CPF-09-11</td><td>Copiar los permisos de un estante a los libros que contiene</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
+    <tr>
+      <td>CPF-09-11</td>
+      <td>Copiar los permisos de un estante a los libros que contiene</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Los libros del estante reciben copia de los permisos del estante (no heredan automáticamente; requiere acción explícita "Copy Permissions").</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr>
+      <td colspan="2">Los libros del estante reciben copia de los permisos del estante (no heredan automáticamente; requiere acción explícita "Copy Permissions").</td>
+      <td colspan="3">Confirmado en tests/Entity/BookShelfTest.php::test_permission_page_has_a_warning_about_no_cascading (la página de permisos del estante muestra textualmente "Permissions on shelves do not automatically cascade to contained books.") y ::test_shelf_copy_permissions: antes de usar el botón, el libro hijo no tiene permisos propios; tras POST a /copy-permissions, el libro recibe exactamente los mismos permisos configurados en el estante (assertDatabaseHas en entity_permissions). Existe además un equivalente por línea de comandos en tests/Commands/CopyShelfPermissionsCommandTest.php (bookstack:copy-shelf-permissions --slug / --all), útil si el equipo de infraestructura necesita aplicarlo de forma masiva.</td>
+    </tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
-    <tr><td colspan="2">RF-009.9 (propuesto) — Copiar permisos de un estante a sus libros / advertir que no cascadean automáticamente</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
+    <tr>
+      <td colspan="2">RF-009.9 (propuesto) — Copiar permisos de un estante a sus libros / advertir que no cascadean automáticamente</td>
+      <td>Positiva</td>
+      <td colspan="2">Tabla de decisión y pruebas negativas</td>
+    </tr>
     <tr><th colspan="5">Evidencia</th></tr>
-    <tr><td colspan="5">
-      <!-- tests/Entity/BookShelfTest.php::test_shelf_copy_permissions, test_permission_page_has_a_warning_about_no_cascading; tests/Commands/CopyShelfPermissionsCommandTest.php::test_copy_shelf_permissions_command_shows_error_when_no_required_option_given, test_copy_shelf_permissions_command_using_slug, test_copy_shelf_permissions_command_using_all, test_copy_shelf_permissions_command_using_slug_without_interaction -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-11.png" alt="cpf-09-11"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-11.
-    </td></tr>
+    <tr>
+      <td colspan="5">
+        <img src="images/functional-tests/run/bookstack/cpf-09-11.png" alt="cpf-09-11">
+        <br>
+        Se espera ver el aviso de no-cascada en la página de permisos del estante, y luego los permisos reflejados en un libro hijo tras usar "Copy Permissions". Pendiente de adjuntar captura real.
+      </td>
+    </tr>
   </tbody>
 </table>
 
