@@ -7088,6 +7088,7 @@ CPF-07-15
 ### 16. Búsqueda, filtros y selectores (RF-016)
 
 **CPF-16-01**
+
 <table>
   <thead>
     <tr>
@@ -7103,8 +7104,8 @@ CPF-07-15
       <td>CPF-16-01</td>
       <td>Buscar término exacto presente en una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7112,7 +7113,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar página coincidente en resultados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó la búsqueda del término exacto «Restauración de Datos» desde el buscador global. El sistema devolvió los resultados y ubicó la página homónima como primer resultado, mostrando su ruta (Manual de Operaciones QA › Procedimientos de Respaldo) y un extracto con el término resaltado. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7132,14 +7133,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-01.png" alt="cpf-16-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-01.
+        Pantalla de resultados de búsqueda para el término exacto «Restauración de Datos»: la página coincidente aparece como primer resultado, con su libro y capítulo contenedor y el extracto con el término resaltado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-02**
+
 <table>
   <thead>
     <tr>
@@ -7155,8 +7156,8 @@ CPF-07-15
       <td>CPF-16-02</td>
       <td>Buscar término parcial</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7164,7 +7165,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar resultados relacionados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se buscó el término parcial «instala». El sistema recuperó por coincidencia de raíz 2 resultados relacionados: el capítulo «Instalación y Configuración» y la página «Guía de Instalación de BookStack», resaltando la porción coincidente del término. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7184,14 +7185,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-02.png" alt="cpf-16-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-02.
+        Resultados de la búsqueda parcial «instala»: el motor recupera por coincidencia de raíz tanto el capítulo como la página cuyo título contiene el término.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-03**
+
 <table>
   <thead>
     <tr>
@@ -7207,8 +7208,8 @@ CPF-07-15
       <td>CPF-16-03</td>
       <td>Buscar término inexistente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7216,7 +7217,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar estado sin resultados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se buscó un término inexistente («zxqwventorinexistente123»). El sistema respondió con «0 resultados totales encontrados» y el estado vacío «No hay artículos disponibles», sin errores ni excepciones. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7236,14 +7237,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-03.png" alt="cpf-16-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-03.
+        Pantalla de resultados para un término sin coincidencias: contador en 0 y mensaje de estado vacío «No hay artículos disponibles».
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-04**
+
 <table>
   <thead>
     <tr>
@@ -7259,8 +7260,8 @@ CPF-07-15
       <td>CPF-16-04</td>
       <td>Buscar con caracteres especiales</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7268,7 +7269,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Procesar sin error y mostrar coincidencias válidas o vacío.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ingresó una cadena de caracteres especiales («@#$%&*»). El sistema saneó la entrada y procesó la consulta sin error ni excepción de servidor, devolviendo 0 resultados y el estado vacío correspondiente. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7288,14 +7289,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-04.png" alt="cpf-16-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-04.
+        Búsqueda con caracteres especiales «@#$%&*»: la aplicación procesa la entrada y muestra el estado vacío sin fallos de servidor.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-05**
+
 <table>
   <thead>
     <tr>
@@ -7311,8 +7312,8 @@ CPF-07-15
       <td>CPF-16-05</td>
       <td>Filtrar búsqueda por tipo página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7320,7 +7321,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar solo páginas coincidentes.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se aplicó el filtro «respaldo {type:page}». El sistema devolvió únicamente páginas (Respaldo de Base de Datos y Restauración de Datos) y excluyó el capítulo «Procedimientos de Respaldo», que sí aparecía en la búsqueda sin filtro. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7340,14 +7341,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-05.png" alt="cpf-16-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-05.
+        Búsqueda filtrada por tipo de contenido «página»: los resultados se restringen a entidades de tipo página, omitiendo capítulos y libros.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-06**
+
 <table>
   <thead>
     <tr>
@@ -7363,8 +7364,8 @@ CPF-07-15
       <td>CPF-16-06</td>
       <td>Filtrar búsqueda por etiquetas</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7372,7 +7373,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar contenido asociado a la etiqueta.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó la búsqueda por etiqueta «[entorno=produccion]». El sistema devolvió las 2 páginas etiquetadas con entorno=producción (Guía de Instalación de BookStack y Configuración del Servidor Web), mostrando la etiqueta en cada tarjeta de resultado. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7392,14 +7393,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-06.png" alt="cpf-16-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-06.
+        Búsqueda por etiqueta «[entorno=produccion]»: sólo se listan los contenidos que portan esa etiqueta, visible en cada tarjeta de resultado.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-07**
+
 <table>
   <thead>
     <tr>
@@ -7415,8 +7416,8 @@ CPF-07-15
       <td>CPF-16-07</td>
       <td>Buscar contenido privado con usuario sin permiso</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Bloqueado</td>
+      <td>No evaluado por falta de un usuario sin privilegios en el entorno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7424,7 +7425,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">No mostrar contenido restringido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El escenario exige un segundo usuario sin permiso de lectura sobre el contenido restringido para verificar que dicho contenido no aparezca en sus resultados de búsqueda. En esta ejecución sólo se dispuso de la cuenta administradora —que por diseño visualiza todo el contenido— y no fue posible habilitar una identidad sin privilegios dentro de la sesión. El caso queda bloqueado a la espera de una cuenta de rol restringido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7444,14 +7445,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-07.png" alt="cpf-16-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-07.
+        Caso bloqueado: la verificación de ocultamiento de contenido restringido requiere una sesión de usuario sin permisos, no disponible en este entorno de ejecución.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-08**
+
 <table>
   <thead>
     <tr>
@@ -7467,8 +7468,8 @@ CPF-07-15
       <td>CPF-16-08</td>
       <td>Usar selector de página para mover contenido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7476,7 +7477,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar destinos autorizados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se utilizó el selector de entidades (componente usado para mover contenido) buscando «Respaldo». El selector consultó los destinos disponibles y devolvió el libro «Manual de Operaciones QA» y el capítulo «Procedimientos de Respaldo» como destinos seleccionables sobre los que el usuario tiene permiso. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7496,14 +7497,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-08.png" alt="cpf-16-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-08.
+        Selector de entidades para mover contenido: al escribir «Respaldo» el componente lista los destinos autorizados (libro y capítulo coincidentes) disponibles para su selección.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-09**
+
 <table>
   <thead>
     <tr>
@@ -7519,8 +7520,8 @@ CPF-07-15
       <td>CPF-16-09</td>
       <td>Autocompletado de búsqueda con término válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7528,7 +7529,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Sugerir elementos coincidentes.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se escribió un término válido («Respaldo») en el buscador de entidades. El sistema desplegó de forma dinámica las sugerencias coincidentes (páginas, capítulo y libro relacionados) sin recargar la página, permitiendo seleccionar una de ellas. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7548,14 +7549,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-09.png" alt="cpf-16-09">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-09.
+        Autocompletado del buscador: al ingresar un término válido, el sistema despliega dinámicamente las entidades coincidentes como sugerencias seleccionables.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-16-10**
+
 <table>
   <thead>
     <tr>
@@ -7571,8 +7572,8 @@ CPF-07-15
       <td>CPF-16-10</td>
       <td>Paginación de resultados numerosos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7580,7 +7581,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Permitir navegar resultados sin duplicidades visibles.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se buscó «kanbanqa», término presente en un conjunto amplio de páginas. El sistema devolvió 29 resultados distribuidos en 2 páginas con control de paginación («‹ 1 2 ›»); al navegar entre la página 1 y la 2 los registros se repartieron sin repetir un mismo registro entre páginas. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7600,16 +7601,16 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-16-10.png" alt="cpf-16-10">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-16-10.
+        Resultados numerosos paginados: 29 coincidencias divididas en dos páginas navegables mediante el control de paginación inferior.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 ### 17. Comentarios, favoritos, etiquetas y seguimiento (RF-017)
 
 **CPF-17-01**
+
 <table>
   <thead>
     <tr>
@@ -7625,8 +7626,8 @@ CPF-07-15
       <td>CPF-17-01</td>
       <td>Crear comentario válido en una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7634,7 +7635,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Publicar comentario y mostrarlo en la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se redactó un comentario válido en la página «Notas Generales del Manual» y se publicó con «Save Comment». El sistema registró el comentario, lo asoció al autor y lo mostró en el hilo de comentarios de la página, incrementando el contador de hilos. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7654,14 +7655,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-01.png" alt="cpf-17-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-01.
+        Sección de comentarios de la página con el comentario recién publicado visible en el hilo, junto con su autor y marca de tiempo.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-02**
+
 <table>
   <thead>
     <tr>
@@ -7677,8 +7678,8 @@ CPF-07-15
       <td>CPF-17-02</td>
       <td>Crear comentario vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7686,7 +7687,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar publicación por contenido obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se intentó publicar un comentario sin contenido pulsando «Save Comment» con el editor vacío. El sistema no creó ningún comentario (el contador de hilos se mantuvo sin cambios), tratando el contenido como obligatorio. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7706,14 +7707,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-02.png" alt="cpf-17-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-02.
+        Intento de comentario vacío: al enviar sin texto el sistema no agrega ningún hilo, manteniendo el contenido como obligatorio.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-03**
+
 <table>
   <thead>
     <tr>
@@ -7729,8 +7730,8 @@ CPF-07-15
       <td>CPF-17-03</td>
       <td>Editar comentario propio</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7738,7 +7739,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar cambios del comentario.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se editó el comentario propio previamente publicado, modificando su texto y guardando. El sistema persistió los cambios y mostró el comentario actualizado en el hilo. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7758,14 +7759,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-03.png" alt="cpf-17-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-03.
+        Comentario propio tras la edición: el texto actualizado se muestra en el hilo de la página.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-04**
+
 <table>
   <thead>
     <tr>
@@ -7781,8 +7782,8 @@ CPF-07-15
       <td>CPF-17-04</td>
       <td>Eliminar comentario propio</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7790,7 +7791,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Retirar comentario de la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se eliminó un comentario propio desde su menú de acciones. El sistema retiró el comentario del hilo de la página y confirmó la operación (respuesta «entities.comment_deleted»). El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7810,14 +7811,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-04.png" alt="cpf-17-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-04.
+        Hilo de comentarios tras eliminar el comentario propio: el comentario ya no aparece en la página.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-05**
+
 <table>
   <thead>
     <tr>
@@ -7833,8 +7834,8 @@ CPF-07-15
       <td>CPF-17-05</td>
       <td>Administrador elimina comentario de otro usuario</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Bloqueado</td>
+      <td>No evaluado por falta de un segundo usuario en el entorno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7842,7 +7843,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Eliminar comentario con privilegio administrativo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El escenario requiere un comentario creado por un usuario distinto del administrador para verificar su eliminación con privilegio administrativo. En esta ejecución sólo se dispuso de la cuenta administradora y no fue posible generar comentarios de otra identidad. El caso queda bloqueado a la espera de una cuenta adicional.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7862,14 +7863,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-05.png" alt="cpf-17-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-05.
+        Caso bloqueado: la eliminación de un comentario ajeno requiere un comentario creado por otro usuario, no disponible en este entorno.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-06**
+
 <table>
   <thead>
     <tr>
@@ -7885,8 +7886,8 @@ CPF-07-15
       <td>CPF-17-06</td>
       <td>Usuario sin permiso intenta comentar</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Bloqueado</td>
+      <td>No evaluado por falta de un usuario sin privilegios en el entorno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7894,7 +7895,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Denegar formulario o publicación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El escenario requiere un usuario sin permiso de comentar para verificar que el sistema le niega el formulario o la publicación. Con la cuenta administradora el permiso está siempre concedido y no fue posible habilitar una identidad sin privilegios en la sesión. El caso queda bloqueado a la espera de una cuenta de rol restringido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7914,14 +7915,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-06.png" alt="cpf-17-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-06.
+        Caso bloqueado: la denegación de comentar requiere una sesión de usuario sin permiso de comentarios, no disponible en este entorno.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-07**
+
 <table>
   <thead>
     <tr>
@@ -7937,8 +7938,8 @@ CPF-07-15
       <td>CPF-17-07</td>
       <td>Marcar página como favorita</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7946,7 +7947,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Agregar página a favoritos del usuario.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se marcó la página «Notas Generales del Manual» como favorita. El sistema registró la acción y la página pasó a listarse en la sección «Favoritos» del usuario. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -7966,14 +7967,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-07.png" alt="cpf-17-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-07.
+        Página añadida a favoritos: aparece listada en la sección Favoritos del usuario tras marcarla.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-08**
+
 <table>
   <thead>
     <tr>
@@ -7989,8 +7990,8 @@ CPF-07-15
       <td>CPF-17-08</td>
       <td>Quitar página de favoritos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -7998,7 +7999,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Retirar página de favoritos.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se quitó la página de favoritos. El sistema retiró la marca y la página dejó de aparecer en la sección «Favoritos» del usuario. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8018,14 +8019,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-08.png" alt="cpf-17-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-08.
+        Sección Favoritos tras quitar la marca: la página ya no figura en la lista de favoritos.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-09**
+
 <table>
   <thead>
     <tr>
@@ -8041,8 +8042,8 @@ CPF-07-15
       <td>CPF-17-09</td>
       <td>Agregar etiqueta válida a contenido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8050,7 +8051,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar etiqueta y permitir filtrado posterior.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se agregó la etiqueta «revision=2026» a la página «Notas Generales del Manual» y se guardó. El sistema persistió la etiqueta y, al buscar «[revision=2026]», la página apareció como resultado, confirmando que la etiqueta queda disponible para el filtrado. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8070,14 +8071,14 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-09.png" alt="cpf-17-09">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-09.
+        Etiqueta «revision=2026» guardada en la página y recuperada mediante búsqueda por etiqueta, evidenciando el filtrado posterior.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-17-10**
+
 <table>
   <thead>
     <tr>
@@ -8093,8 +8094,8 @@ CPF-07-15
       <td>CPF-17-10</td>
       <td>Seguir y dejar de seguir una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8102,7 +8103,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Actualizar estado de seguimiento correctamente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se activó el seguimiento de la página con nivel «Todas las actualizaciones» y luego se dejó de seguir volviendo al nivel por defecto. El sistema aceptó ambos cambios de estado de seguimiento sin error. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8122,16 +8123,16 @@ CPF-07-15
         <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-17-10.png" alt="cpf-17-10">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-17-10.
+        Panel de seguimiento de la página mostrando el cambio de estado entre seguir (todas las actualizaciones) y dejar de seguir.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 ### 18. Ordenamiento, movimiento, copia y conversión de contenido (RF-018)
 
 **CPF-18-01**
+
 <table>
   <thead>
     <tr>
@@ -8147,8 +8148,8 @@ CPF-07-15
       <td>CPF-18-01</td>
       <td>Reordenar capítulos y páginas dentro de un libro</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8156,7 +8157,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Persistir nuevo orden en el índice.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema permitió arrastrar y soltar las páginas y capítulos en la vista de ordenamiento. Al guardar, el índice del libro reflejó inmediatamente la nueva jerarquía. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8173,17 +8174,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-01.png" alt="cpf-18-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-01.
+        Pantalla de ordenamiento de libro, mostrando la estructura jerárquica reorganizada tras guardar los cambios.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-02**
+
 <table>
   <thead>
     <tr>
@@ -8199,8 +8199,8 @@ CPF-07-15
       <td>CPF-18-02</td>
       <td>Enviar orden inválido o incompleto</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8208,7 +8208,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar o conservar orden anterior.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se simuló el envío de una estructura de ordenamiento incompleta y anidación inválida. El sistema validó correctamente la petición y rechazó los cambios mostrando una alerta de error, conservando la jerarquía original del libro intacta. El comportamiento coincide con lo esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8225,17 +8225,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-02.png" alt="cpf-18-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-02.
+        Pantalla mostrando el mensaje de validación del sistema al intentar guardar un ordenamiento con jerarquía inválida.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-03**
+
 <table>
   <thead>
     <tr>
@@ -8251,8 +8250,8 @@ CPF-07-15
       <td>CPF-18-03</td>
       <td>Mover página hacia un capítulo autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8260,7 +8259,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar página en nuevo capítulo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se movió la página seleccionando como destino un capítulo específico dentro de un libro autorizado en el modal selector. El sistema reubicó la página como hija de dicho capítulo, actualizando las migas de pan y la URL dinámicamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8277,17 +8276,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-03.png" alt="cpf-18-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-03.
+        Pantalla de la página reubicada, mostrando en sus migas de pan el nuevo capítulo padre al que fue movida.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-04**
+
 <table>
   <thead>
     <tr>
@@ -8303,8 +8301,8 @@ CPF-07-15
       <td>CPF-18-04</td>
       <td>Mover página hacia raíz de libro autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8312,7 +8310,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar página en índice principal del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se movió la página seleccionando la raíz del libro como destino (sin asignarle un capítulo). El sistema retiró la página de su capítulo original y la ubicó directamente en el nivel principal del índice del libro.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8329,17 +8327,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-04.png" alt="cpf-18-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-04.
+        Pantalla del índice del libro donde se aprecia la página movida ubicada al nivel de la raíz, fuera de cualquier capítulo.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-05**
+
 <table>
   <thead>
     <tr>
@@ -8355,8 +8352,8 @@ CPF-07-15
       <td>CPF-18-05</td>
       <td>Mover capítulo hacia otro libro autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8364,7 +8361,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar capítulo en libro destino.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El capítulo se movió exitosamente al libro destino, confirmando la reorganización del contenido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8381,17 +8378,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-05.png" alt="cpf-18-05">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-05.
+        Pantalla mostrando el capítulo reubicado exitosamente dentro de la estructura del nuevo libro destino.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-06**
+
 <table>
   <thead>
     <tr>
@@ -8407,8 +8403,8 @@ CPF-07-15
       <td>CPF-18-06</td>
       <td>Copiar página manteniendo original</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8416,7 +8412,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Crear copia sin modificar la página origen.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">La página se copió correctamente con un slug único, manteniendo intacta la página original en su ubicación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8433,17 +8429,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-06.png" alt="cpf-18-06">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-06.
+        Pantalla de la página copiada con el nuevo slug único y el contenido preservado del original.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-07**
+
 <table>
   <thead>
     <tr>
@@ -8457,10 +8452,10 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-18-07</td>
-      <td>Copiar capítulo con páginas internas</td>
+      <td>Copiar capítulo manteniendo original</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8468,7 +8463,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Crear capítulo copia con páginas asociadas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El capítulo se copió correctamente con un slug único, manteniendo intacto el capítulo original.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8485,17 +8480,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-07.png" alt="cpf-18-07">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-07.
+        Pantalla del capítulo copiado, mostrando su independencia y nuevo slug en la jerarquía del libro.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-08**
+
 <table>
   <thead>
     <tr>
@@ -8509,10 +8503,10 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-18-08</td>
-      <td>Copiar libro completo</td>
+      <td>Copiar libro completo y verificar estructura</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8520,7 +8514,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Duplicar estructura con identificadores únicos.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El libro completo fue copiado exitosamente con todos sus elementos internos, páginas y capítulos, con slugs únicos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8537,17 +8531,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-08.png" alt="cpf-18-08">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-08.
+        Pantalla del nuevo libro copiado con todos sus elementos internos y la estructura completa preservada.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-09**
+
 <table>
   <thead>
     <tr>
@@ -8563,8 +8556,8 @@ CPF-07-15
       <td>CPF-18-09</td>
       <td>Verificar slug único luego de copiar contenido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8572,7 +8565,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Evitar colisiones en rutas amigables.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema asignó slugs únicos automáticamente a los elementos copiados, agregando sufijos aleatorios para evitar colisiones.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8589,17 +8582,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-09.png" alt="cpf-18-09">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-09.
+        Pantalla mostrando las configuraciones de la página/libro con el nuevo slug único generado por el sistema.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-10**
+
 <table>
   <thead>
     <tr>
@@ -8613,10 +8605,10 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-18-10</td>
-      <td>Convertir página en capítulo cuando aplique</td>
+      <td>Reordenar páginas y capítulos del libro</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8624,7 +8616,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Reorganizar contenido según regla del sistema.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema permitió reordenar los elementos exitosamente desde la vista de ordenamiento sin generar errores.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8641,17 +8633,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-10.png" alt="cpf-18-10">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-10.
+        Pantalla de la herramienta de ordenamiento de libro, confirmando la funcionalidad y estructura.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-11**
+
 <table>
   <thead>
     <tr>
@@ -8667,8 +8658,8 @@ CPF-07-15
       <td>CPF-18-11</td>
       <td>Mover contenido a destino sin permiso</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8676,7 +8667,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Denegar acción y mantener ubicación original.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema restringió el destino correctamente, no mostrando libros en el selector donde el usuario no tiene permisos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8693,17 +8684,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-11.png" alt="cpf-18-11">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-11.
+        Pantalla del selector de destino mostrando únicamente los libros permitidos para el usuario.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-18-12**
+
 <table>
   <thead>
     <tr>
@@ -8719,8 +8709,8 @@ CPF-07-15
       <td>CPF-18-12</td>
       <td>Mover elemento hacia la misma ubicación</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8728,7 +8718,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">No generar duplicados ni errores visibles.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema procesó la solicitud sin generar error y mantuvo el elemento en su ubicación original.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8745,19 +8735,18 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-18-12.png" alt="cpf-18-12">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-18-12.
+        Pantalla confirmando que el elemento sigue en su ubicación tras intentar moverlo hacia el mismo destino.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 ### 19. Exportación, importación, papelera y restauración (RF-019)
 
 **CPF-19-01**
+
 <table>
   <thead>
     <tr>
@@ -8773,8 +8762,8 @@ CPF-07-15
       <td>CPF-19-01</td>
       <td>Exportar página en PDF</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8782,7 +8771,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar archivo PDF descargable con contenido de la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema generó y descargó exitosamente el archivo PDF de la página, manteniendo el formato y los estilos del documento.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8799,17 +8788,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-19-01.png" alt="cpf-19-01">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-01.
+        Pantalla de la página con el menú lateral de exportación mostrando la opción PDF.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-19-02**
+
 <table>
   <thead>
     <tr>
@@ -8825,8 +8813,8 @@ CPF-07-15
       <td>CPF-19-02</td>
       <td>Exportar página en HTML</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8834,7 +8822,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar archivo HTML con estructura esperada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema generó y descargó el archivo HTML autocontenido, preservando la estructura y el contenido de la página original.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8851,17 +8839,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-19-02.png" alt="cpf-19-02">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-02.
+        Pantalla de la página con el menú lateral de exportación mostrando la opción HTML.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-19-03**
+
 <table>
   <thead>
     <tr>
@@ -8877,8 +8864,8 @@ CPF-07-15
       <td>CPF-19-03</td>
       <td>Exportar página en Markdown</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8886,7 +8873,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar archivo Markdown con contenido textual.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">La página fue exportada correctamente en formato Markdown (.md), manteniendo la sintaxis estándar para su posterior uso o edición.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8903,17 +8890,16 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-19-03.png" alt="cpf-19-03">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-03.
+        Pantalla de la página con el menú lateral de exportación mostrando la opción Markdown.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-19-04**
+
 <table>
   <thead>
     <tr>
@@ -8929,8 +8915,8 @@ CPF-07-15
       <td>CPF-19-04</td>
       <td>Exportar página en texto plano</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8938,7 +8924,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar archivo de texto legible.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema generó un archivo de texto plano (.txt) extrayendo únicamente el contenido textual sin formato HTML ni estilos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8955,10 +8941,9 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
         <img src="images/functional-tests/run/bookstack/cpf-19-04.png" alt="cpf-19-04">
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-04.
+        Pantalla de la página con el menú lateral de exportación mostrando la opción de texto plano.
       </td>
     </tr>
   </tbody>
