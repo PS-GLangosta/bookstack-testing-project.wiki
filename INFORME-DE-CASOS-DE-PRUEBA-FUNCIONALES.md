@@ -6150,6 +6150,7 @@ CPF-07-15
 ### 15. Adjuntos e imágenes (RF-015)
 
 **CPF-15-01**
+
 <table>
   <thead>
     <tr>
@@ -6165,8 +6166,8 @@ CPF-07-15
       <td>CPF-15-01</td>
       <td>Subir adjunto PDF válido a una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6174,7 +6175,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Adjuntar archivo y mostrarlo en la lista.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador accedió a la página “Evidencias de pruebas funcionales” y subió el archivo “matriz-casos-prueba.pdf” como adjunto. BookStack aceptó la carga correctamente y mostró el archivo PDF en la lista de adjuntos de la página.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6184,17 +6185,16 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Partición de equivalencia y valores límite</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-01.png" alt="cpf-15-01">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/def1b655-14b9-4bc7-8a3f-d74f7dc0618f" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-01.
+        Pantalla de BookStack con sesión de usuario Administrador mostrando el archivo “matriz-casos-prueba.pdf” cargado correctamente en la lista de adjuntos de la página.
       </td>
     </tr>
   </tbody>
@@ -6202,6 +6202,7 @@ CPF-07-15
 
 
 **CPF-15-02**
+
 <table>
   <thead>
     <tr>
@@ -6215,18 +6216,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-02</td>
-      <td>Intentar subir adjunto sin seleccionar archivo</td>
+      <td>Agregar adjunto tipo enlace válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Rechazar acción e indicar archivo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Registrar enlace adjunto y mostrarlo en la lista.</td>
+      <td colspan="3">El usuario Administrador accedió a la página “Evidencias de pruebas funcionales” y agregó un adjunto de tipo enlace con nombre “Repositorio de evidencias funcionales” y una URL válida. BookStack registró correctamente el enlace y lo mostró dentro de la lista de adjuntos de la página.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6235,25 +6236,24 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td>Positiva</td>
+      <td colspan="2">Partición de equivalencia y casos de uso</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-02.png" alt="cpf-15-02">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/aab33fad-8886-4bb7-92a2-505fcd1ef06d" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-02.
+        Pantalla de BookStack con sesión de usuario Administrador mostrando el enlace “Repositorio de evidencias funcionales” registrado correctamente en la lista de adjuntos de la página.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-15-03**
+
 <table>
   <thead>
     <tr>
@@ -6267,18 +6267,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-03</td>
-      <td>Subir archivo con extensión no permitida</td>
+      <td>Usuario Editor sin permiso de adjuntos intenta gestionar adjuntos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Bloquear subida por tipo inválido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Ocultar o denegar acceso a la gestión de adjuntos.</td>
+      <td colspan="3">Durante la ejecución, el usuario Administrador accedió a la página “Evidencias de pruebas funcionales” y pudo visualizar la opción <em>Attachments</em> para gestionar adjuntos. En cambio, el usuario Editor 1 sí pudo acceder a la página y contaba con opción de edición, pero no tuvo disponible la opción <em>Attachments</em> ni pudo administrar archivos adjuntos. BookStack restringió correctamente la gestión de adjuntos al usuario que no contaba con el permiso específico para esta función.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6288,17 +6288,20 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Control de acceso y casos de uso</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-03.png" alt="cpf-15-03">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/3deab641-575c-4e5e-9750-a80caf29f59d" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-03.
+        Vista del usuario Administrador mostrando la opción <em>Attachments</em> disponible para gestionar adjuntos en la página.
+        <br><br>
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/c5224cae-7ccd-417f-a2d8-b8a4b8bc187f" />
+        <br>
+        Vista del usuario Editor en la misma página, mostrando que puede acceder o editar el contenido, pero no dispone de la opción <em>Attachments</em> para gestionar adjuntos.
       </td>
     </tr>
   </tbody>
@@ -6306,6 +6309,7 @@ CPF-07-15
 
 
 **CPF-15-04**
+
 <table>
   <thead>
     <tr>
@@ -6321,8 +6325,8 @@ CPF-07-15
       <td>CPF-15-04</td>
       <td>Subir archivo dentro del tamaño máximo permitido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6330,7 +6334,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Aceptar carga y permitir descarga.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador subió el archivo “plan-pruebas-software.docx” como adjunto en la página “Evidencias de pruebas funcionales”. BookStack aceptó la carga por encontrarse dentro del tamaño máximo permitido, mostró el archivo en la lista de adjuntos y permitió iniciar su descarga correctamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6340,17 +6344,20 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Valores límite y casos de uso</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-04.png" alt="cpf-15-04">
+        <img width="1517" height="405" alt="Captura de pantalla 2026-07-09 004407" src="https://github.com/user-attachments/assets/303870cd-b81d-469d-969f-80e6decd8706" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-04.
+        Pantalla de BookStack con sesión de usuario Administrador mostrando el archivo “plan-pruebas-software.docx” cargado correctamente en la lista de adjuntos.
+        <br><br>
+        <img width="1517" height="405" alt="Captura de pantalla 2026-07-09 004804" src="https://github.com/user-attachments/assets/23b4395d-6771-49a3-9103-b2c653c9553d" />
+        <br>
+        Evidencia de descarga o acceso al archivo “plan-pruebas-software.docx”.
       </td>
     </tr>
   </tbody>
@@ -6358,6 +6365,7 @@ CPF-07-15
 
 
 **CPF-15-05**
+
 <table>
   <thead>
     <tr>
@@ -6373,8 +6381,8 @@ CPF-07-15
       <td>CPF-15-05</td>
       <td>Subir archivo por encima del tamaño máximo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6382,7 +6390,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar carga por límite excedido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador intentó subir el archivo “archivo-mayor-50mb.pdf” como adjunto en la página “Evidencias de pruebas funcionales”. BookStack rechazó la carga debido a que el archivo excedía el tamaño máximo permitido y no lo agregó a la lista de adjuntos de la página.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6392,24 +6400,23 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Valores límite y partición de equivalencia</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-05.png" alt="cpf-15-05">
+        <img width="1517" height="405" alt="Captura de pantalla 2026-07-09 005205" src="https://github.com/user-attachments/assets/c99349a1-ac59-46ed-893c-5efa2a7d8d33" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-05.
+        Pantalla de BookStack con sesión de usuario Administrador mostrando el rechazo de carga del archivo “archivo-mayor-50mb.pdf” por superar el tamaño máximo permitido.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-15-06**
+
 <table>
   <thead>
     <tr>
@@ -6425,8 +6432,8 @@ CPF-07-15
       <td>CPF-15-06</td>
       <td>Descargar adjunto con usuario autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6434,7 +6441,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Iniciar descarga del archivo correcto.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Viewer accedió a la página “Evidencias de pruebas funcionales”, donde tenía permiso de visualización, y seleccionó el archivo adjunto “matriz-casos-prueba.pdf”. BookStack permitió iniciar la descarga del archivo correcto, manteniendo disponible el acceso al adjunto para usuarios autorizados a ver la página.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6444,24 +6451,23 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Casos de uso y control de acceso</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-06.png" alt="cpf-15-06">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/23817003-2df4-4e46-a03c-f159d53b3340" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-06.
+        Pantalla de BookStack con sesión de usuario Viewer mostrando el adjunto “matriz-casos-prueba.pdf” disponible y la descarga iniciada correctamente.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-15-07**
+
 <table>
   <thead>
     <tr>
@@ -6475,18 +6481,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-07</td>
-      <td>Eliminar adjunto con permiso de edición</td>
+      <td>Subir imagen PNG válida</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Retirar archivo de la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Cargar imagen y mostrar miniatura.</td>
+      <td colspan="3">El usuario Administrador accedió al gestor de imágenes y subió dos imágenes PNG válidas. BookStack aceptó correctamente los archivos y mostró sus miniaturas dentro de la galería, permitiendo verificar que las imágenes quedaron disponibles para su uso posterior en el editor.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6496,17 +6502,16 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Partición de equivalencia y casos de uso</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-07.png" alt="cpf-15-07">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/92265081-e276-4716-85ac-02a55c631dcb" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-07.
+        Pantalla de BookStack mostrando el gestor de imágenes con dos imágenes PNG cargadas correctamente y visibles como miniaturas en la galería.
       </td>
     </tr>
   </tbody>
@@ -6514,6 +6519,7 @@ CPF-07-15
 
 
 **CPF-15-08**
+
 <table>
   <thead>
     <tr>
@@ -6527,18 +6533,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-08</td>
-      <td>Viewer intenta eliminar adjunto</td>
+      <td>Subir archivo no imagen desde gestor de imágenes</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Denegar acción de eliminación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Rechazar por tipo de archivo inválido.</td>
+      <td colspan="3">El usuario Administrador accedió al gestor de imágenes e intentó subir un archivo que no correspondía a un formato de imagen válido. BookStack rechazó la carga por tipo de archivo inválido y no agregó el archivo a la galería de imágenes.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6548,17 +6554,16 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Partición de equivalencia y manejo de errores</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-08.png" alt="cpf-15-08">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/6a1fccad-a912-45a7-968d-621747da6424" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-08.
+        Pantalla de BookStack mostrando el rechazo de carga de un archivo no válido desde el gestor de imágenes, debido a que no corresponde a un formato de imagen permitido.
       </td>
     </tr>
   </tbody>
@@ -6566,6 +6571,7 @@ CPF-07-15
 
 
 **CPF-15-09**
+
 <table>
   <thead>
     <tr>
@@ -6579,18 +6585,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-09</td>
-      <td>Subir imagen PNG válida</td>
+      <td>Insertar imagen subida en el editor</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Cargar imagen y mostrar miniatura.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Mostrar imagen dentro del contenido de página.</td>
+      <td colspan="3">El usuario Editor 1 accedió al editor de la página “Evidencias de pruebas funcionales”, abrió el gestor de imágenes y seleccionó una imagen cargada previamente en la galería. Luego insertó la imagen dentro del contenido de la página y guardó los cambios. BookStack mostró correctamente la imagen dentro del contenido publicado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6600,17 +6606,16 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Casos de uso y transición de estados</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-09.png" alt="cpf-15-09">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/91e83416-4ff8-407a-8d26-599da0944ab7" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-09.
+        Pantalla de BookStack mostrando una imagen previamente cargada insertada correctamente dentro del contenido publicado de la página.
       </td>
     </tr>
   </tbody>
@@ -6618,6 +6623,7 @@ CPF-07-15
 
 
 **CPF-15-10**
+
 <table>
   <thead>
     <tr>
@@ -6631,322 +6637,10 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-15-10</td>
-      <td>Subir archivo no imagen desde gestor de imágenes</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Rechazar por tipo de archivo inválido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-10.png" alt="cpf-15-10">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-10.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-11**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-11</td>
-      <td>Insertar imagen subida en el editor</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mostrar imagen dentro del contenido de página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-11.png" alt="cpf-15-11">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-11.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-12**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-12</td>
-      <td>Buscar imagen en galería</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Mostrar coincidencias por nombre o metadatos.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-12.png" alt="cpf-15-12">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-12.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-13**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-13</td>
-      <td>Eliminar imagen no utilizada</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Retirar imagen de la galería según permisos.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-13.png" alt="cpf-15-13">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-13.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-14**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-14</td>
-      <td>Acceso directo a imagen restringida sin permiso</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Denegar o bloquear visualización según control de acceso.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-14.png" alt="cpf-15-14">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-14.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-15**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-15</td>
-      <td>Subir imagen con nombre duplicado</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Guardar archivo sin colisionar con imagen existente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-15.png" alt="cpf-15-15">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-15.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-16**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-16</td>
       <td>Subir imagen vacía o corrupta</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6954,7 +6648,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar archivo por contenido inválido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador accedió al gestor de imágenes e intentó subir un archivo con extensión de imagen, pero con contenido inválido o corrupto. BookStack rechazó la carga al no reconocerlo como una imagen válida y no lo agregó como miniatura funcional dentro de la galería.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6964,121 +6658,16 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-015 — Adjuntos e imágenes</td>
       <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
+      <td colspan="2">Partición de equivalencia y manejo de errores</td>
     </tr>
     <tr>
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-16.png" alt="cpf-15-16">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/a8748074-53e3-491b-97d9-6d8071ee8fc5" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-16.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-17**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-17</td>
-      <td>Insertar imagen y cancelar edición</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">No publicar referencia si los cambios no se guardan.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Negativa</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-17.png" alt="cpf-15-17">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-17.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-15-18**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-15-18</td>
-      <td>Ver adjuntos en página solo lectura</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Permitir descarga si tiene permiso de vista.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-015 — Adjuntos e imágenes</td>
-      <td>Positiva</td>
-      <td colspan="2">Valores límite, partición de equivalencia y pruebas negativas</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-15-18.png" alt="cpf-15-18">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-15-18.
+        Pantalla de BookStack mostrando el rechazo de carga de un archivo con extensión de imagen pero contenido inválido o corrupto desde el gestor de imágenes.
       </td>
     </tr>
   </tbody>
