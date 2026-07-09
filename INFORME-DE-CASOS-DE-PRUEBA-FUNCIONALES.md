@@ -1496,7 +1496,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-01.png" alt="cpf-05-01">
+<img width="1917" height="956" alt="CPF-05-01" src="https://github.com/user-attachments/assets/7821e3c6-7f60-41f8-8a5c-d0c6b688c95d" />
         <br>
         Vista <code>/settings/users</code> con el listado de usuarios registrados, sus roles asignados, correos y fechas de último acceso. El botón "Add New User" es visible en la parte superior de la pantalla.
       </td>
@@ -1538,7 +1538,9 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-02.png" alt="cpf-05-02">
+          <img width="1917" height="902" alt="CPF-05-02a" src="https://github.com/user-attachments/assets/e9b6e588-80f0-47b1-a345-e241c54a8d01" />
+          <img width="1160" height="875" alt="CPF-05-02b" src="https://github.com/user-attachments/assets/1f947494-0043-4670-9b00-8858876e67c3" />
+          <img width="1512" height="852" alt="CPF-05-02c" src="https://github.com/user-attachments/assets/c5172d41-0c02-441e-b6dd-525e3fce7d32" />
         <br>
         Formulario de creación completado con rol Administrador y el campo External Authentication ID en blanco. El usuario aparece en el listado de administración con el rol Admin asignado correctamente.
       </td>
@@ -1580,7 +1582,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-03.png" alt="cpf-05-03">
+        <img width="1242" height="901" alt="CPF-05-03a" src="https://github.com/user-attachments/assets/2bd0476c-7c39-4319-8590-073fc68ee923" />
+        <img width="1402" height="827" alt="CPF-05-03b" src="https://github.com/user-attachments/assets/804a7f7b-a823-4104-b653-9ef14c356165" />
         <br>
         Formulario de creación con rol Editor seleccionado y External Authentication ID vacío, junto con la confirmación del usuario creado. La sesión del usuario editor muestra botones de creación/edición de contenido pero sin enlace al panel de administración.
       </td>
@@ -1622,7 +1625,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-04.png" alt="cpf-05-04">
+        <img width="1732" height="871" alt="CPF-05-04a" src="https://github.com/user-attachments/assets/4fa570ad-deab-4ebf-97d8-4cf0b8912be5" />
+        <img width="1447" height="872" alt="CPF-05-04b" src="https://github.com/user-attachments/assets/26a7a44a-7641-404d-8bfb-37b6e2cb1c34" />
         <br>
         Sesión del usuario Viewer en BookStack mostrando el contenido disponible pero sin botones de creación ni edición de libros, capítulos o páginas. La restricción de permisos de solo lectura está aplicada correctamente.
       </td>
@@ -1664,13 +1668,15 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-05.png" alt="cpf-05-05">
+        <img width="1032" height="881" alt="CPF-05-05a" src="https://github.com/user-attachments/assets/16d5e95c-19b1-4fee-a321-b1551d54bd77" />
+        <img width="1352" height="890" alt="CPF-05-05b" src="https://github.com/user-attachments/assets/907adda4-eb90-4efa-b9ae-4e5fd1632b67" />
         <br>
         Formulario de creación de usuario con el campo External Authentication ID completado con un identificador de ejemplo. La pantalla de detalle del usuario confirma que el campo External Auth ID fue guardado y es visible en la vista de edición del administrador.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-05-06
 <table>
   <thead>
@@ -1705,13 +1711,15 @@ CPF-05-06
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-06.png" alt="cpf-05-06">
+        <img width="1302" height="885" alt="CPF-05-06a" src="https://github.com/user-attachments/assets/09f6fad0-b863-40a0-be99-97ceca78e305" />
+        <img width="1076" height="487" alt="CPF-05-06b" src="https://github.com/user-attachments/assets/2a036e69-0e05-493b-9709-3d1036572e42" />
         <br>
         Formulario de creación mostrando el mensaje de error por correo duplicado.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-05-07
 <table>
   <thead>
@@ -1746,13 +1754,15 @@ CPF-05-07
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-07.png" alt="cpf-05-07">
+        <img width="1252" height="867" alt="CPF-05-07a" src="https://github.com/user-attachments/assets/80013020-5b26-4b05-8263-e3d148331b24" />
+        <img width="1462" height="842" alt="CPF-05-07b" src="https://github.com/user-attachments/assets/3fc91353-fc06-44ba-99ad-4ea4392ee19a" />
         <br>
         Formulario de edición mostrando el nombre actualizado y el listado reflejando el cambio.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-05-08
 <table>
   <thead>
@@ -1787,7 +1797,8 @@ CPF-05-08
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-08.png" alt="cpf-05-08">
+        <img width="1692" height="891" alt="CPF-05-08a" src="https://github.com/user-attachments/assets/3d6c2a7c-435d-4567-affe-45968a2de200" />
+        <img width="1045" height="111" alt="CPF-05-08b" src="https://github.com/user-attachments/assets/cba12719-305f-477b-b06c-96ec3f82dbe8" />
         <br>
         Pendiente de adjuntar captura del formulario de edición con correo, rol y External Authentication ID modificados.
       </td>
@@ -1828,7 +1839,8 @@ CPF-05-09
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-09.png" alt="cpf-05-09">
+        <img width="1022" height="882" alt="CPF-05-09a" src="https://github.com/user-attachments/assets/69131c3f-d72f-45f9-bb01-70888318ad36" />
+        <img width="1517" height="821" alt="CPF-05-09b" src="https://github.com/user-attachments/assets/953b4ba3-fa72-4347-aa41-d4d7ea8cd87f" />
         <br>
         Formulario de edición con un nombre de un solo carácter guardado correctamente.
       </td>
@@ -1869,13 +1881,16 @@ CPF-05-10
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-10.png" alt="cpf-05-10">
+        <img width="1091" height="847" alt="CPF-05-10a" src="https://github.com/user-attachments/assets/d010989e-7d01-4150-a50a-afdd7d7f314a" />
+        <img width="1161" height="611" alt="CPF-05-10b" src="https://github.com/user-attachments/assets/43e00b7e-32bd-43ba-ad7c-f73ea40dd93a" />
+        <img width="447" height="180" alt="CPF-05-10c" src="https://github.com/user-attachments/assets/75779d24-4c77-4b82-8a8c-cc6881ce8512" />
         <br>
         Confirmación de eliminación y listado de usuarios sin el usuario eliminado.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-05-11
 <table>
   <thead>
@@ -1910,13 +1925,15 @@ CPF-05-11
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-11.png" alt="cpf-05-11">
+        <img width="1237" height="666" alt="CPF-05-11a" src="https://github.com/user-attachments/assets/eed183fe-671b-48b5-a44f-107c24ed23b6" />
+        <img width="1447" height="847" alt="CPF-05-11b" src="https://github.com/user-attachments/assets/8d0f249a-b2d5-40b6-a5e9-e66b559aef94" />
         <br>
         Formulario de eliminación con la opción "Migrate Ownership" y el contenido reasignado al nuevo propietario.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-05-12
 <table>
   <thead>
@@ -1927,7 +1944,7 @@ CPF-05-12
       <td>CPF-05-12</td>
       <td>Intentar eliminar el último administrador</td>
       <td>Manual</td>
-      <td>Exitoso</td>
+      <td>Fallido</td>
       <td>No se encontraron defectos</td>
     </tr>
     <tr>
@@ -1936,7 +1953,7 @@ CPF-05-12
     </tr>
     <tr>
       <td colspan="2">Bloquear la acción para evitar dejar el sistema sin administrador.</td>
-      <td colspan="3">El sistema bloqueó la eliminación del último administrador, redirigiendo de nuevo a su perfil sin completar el borrado.</td>
+      <td colspan="3">El sistema elimina al administrador y se queda sin administrado</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -1951,9 +1968,9 @@ CPF-05-12
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-12.png" alt="cpf-05-12">
+        <img width="1907" height="892" alt="CPF-05-12 FallaXD" src="https://github.com/user-attachments/assets/84bbead0-0e0a-4d39-9c29-1d91ed9dbd8f" />
         <br>
-        Intento de borrado del último administrador; el sistema redirige sin eliminar la cuenta.
+        El sistema borra al admin
       </td>
     </tr>
   </tbody>
@@ -1992,13 +2009,15 @@ CPF-05-13
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-13.png" alt="cpf-05-13">
+        <img width="1205" height="866" alt="CPF-05-13" src="https://github.com/user-attachments/assets/00391085-8c9e-4c3e-b341-46558375f371" />
         <br>
         Intento de eliminar al usuario Guest mostrando el mensaje que impide la acción.
       </td>
     </tr>
   </tbody>
 </table>
+
+
 CPF-05-14
 <table>
   <thead>
@@ -2033,7 +2052,7 @@ CPF-05-14
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-14.png" alt="cpf-05-14">
+        <img width="1917" height="890" alt="CPF-05-14" src="https://github.com/user-attachments/assets/40f60710-13a3-4661-bf3d-8a1b74f277d7" />
         <br>
         Pendiente — capturar el intento de gestión de usuarios por parte de una cuenta sin el permiso correspondiente.
       </td>
@@ -2059,7 +2078,7 @@ CPF-05-15
     </tr>
     <tr>
       <td colspan="2">Filtrar resultados coincidentes correctamente.</td>
-      <td colspan="3">Por completar durante la ejecución. Prestar especial atención a la búsqueda por correo: hay evidencia en el proyecto de que el buscador de usuarios no encuentra resultados por correo, solo por nombre.</td>
+      <td colspan="3">Búsqueda coincide.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -2074,9 +2093,12 @@ CPF-05-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-05-15.png" alt="cpf-05-15">
+        
+        <img width="1211" height="767" alt="CPF-05-15" src="https://github.com/user-attachments/assets/ce08cd04-39fa-45c6-a32a-0169a6074430" />
+        <img width="1106" height="707" alt="CPF-05-15b" src="https://github.com/user-attachments/assets/e16e97c9-1773-4b8a-a61b-d72f468126fd" />
+
         <br>
-        Pendiente — capturar tanto la búsqueda por nombre como por correo, por separado.
+        Obtenemos el resultado por búsqueda mediante correo y nombre.
       </td>
     </tr>
   </tbody>
