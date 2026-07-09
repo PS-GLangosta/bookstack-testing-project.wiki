@@ -1,4 +1,4 @@
-# Informe de Casos de Prueba Funcionales del Sistema BookStack
+![alt](url)# Informe de Casos de Prueba Funcionales del Sistema BookStack
 
 ## Índice
 - [1. Introducción](#1-introduccion)
@@ -132,7 +132,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-01.png" alt="cpf-01-01">
+        <img src="images/functional-tests/run/bookstack/<img width="1876" height="972" alt="imagen_2026-07-08_213356030" src="https://github.com/user-attachments/assets/54d26b9e-1a72-4ce5-bcd0-14cf899915ac" />" alt="cpf-01-01">
         <br>
         Pantalla principal de BookStack tras el login exitoso del administrador, con el nombre de usuario visible en la barra de navegación superior derecha y acceso al menú de administración habilitado.
       </td>
