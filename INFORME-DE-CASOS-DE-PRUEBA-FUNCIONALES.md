@@ -1800,7 +1800,7 @@ CPF-05-08
         <img width="1692" height="891" alt="CPF-05-08a" src="https://github.com/user-attachments/assets/3d6c2a7c-435d-4567-affe-45968a2de200" />
         <img width="1045" height="111" alt="CPF-05-08b" src="https://github.com/user-attachments/assets/cba12719-305f-477b-b06c-96ec3f82dbe8" />
         <br>
-        Pendiente de adjuntar captura del formulario de edición con correo, rol y External Authentication ID modificados.
+        Captura del formulario de edición con correo, rol y External Authentication ID modificados.
       </td>
     </tr>
   </tbody>
@@ -2638,7 +2638,7 @@ CPF-07-01
         <img width="1051" height="897" alt="CPF-07-01" src="https://github.com/user-attachments/assets/0767d0e8-bd34-4889-b4ec-4f89ee25772b" />
         <img width="1480" height="862" alt="CPF-07-01b" src="https://github.com/user-attachments/assets/4e0986b0-3e39-43b4-83e4-18d8807661c4" />
         <br>
-        Se espera ver el formulario "Create New Role" completado y luego el listado de roles con "Test Role" y su descripción. Pendiente de adjuntar captura real.
+        Se espera ver el formulario "Create New Role" completado y luego el listado de roles con "Test Role" y su descripción. 
       </td>
     </tr>
   </tbody>
@@ -2672,7 +2672,7 @@ CPF-07-02
         <img width="1142" height="872" alt="CPF-07-02a" src="https://github.com/user-attachments/assets/00825638-c9a0-4bc0-b9ac-ea4419613ce0" />
         <img width="1176" height="780" alt="CPF-07-02b" src="https://github.com/user-attachments/assets/e74fd921-51a3-402e-b253-67b547fd4836" />
         <br>
-        Se espera ver el formulario de creación de rol con un mensaje de error bajo el campo "Display Name" y sin redirección. Pendiente de adjuntar captura real.
+        Se espera ver el formulario de creación de rol con un mensaje de error bajo el campo "Display Name" y sin redirección. 
       </td>
     </tr>
   </tbody>
@@ -2706,7 +2706,7 @@ CPF-07-03
       <td colspan="5">
         <img width="1152" height="822" alt="CPF-07-03" src="https://github.com/user-attachments/assets/72cd9e10-8fb3-44b9-bd5b-8b263a0a3c45" />
         <br>
-        Pendiente de adjuntar captura y de determinar si el sistema bloquea o permite el nombre repetido.
+        Permite rol repetido.
       </td>
     </tr>
   </tbody>
@@ -2742,7 +2742,7 @@ CPF-07-04
         <img width="1295" height="857" alt="CPF-07-04b" src="https://github.com/user-attachments/assets/020e12e1-24bd-4136-831a-2269aea10554" />
         <img width="1440" height="827" alt="CPF-07-04c" src="https://github.com/user-attachments/assets/8ebe8f61-e0ed-4c7a-bf08-0fdcd7852f2f" />
         <br>
-        Se espera ver la página del contenido devolviendo "Page not found" (404) tras quitar el permiso al rol. Pendiente de adjuntar captura real.
+        Se espera ver la página del contenido devolviendo "Page not found" (404) tras quitar el permiso al rol.
       </td>
     </tr>
   </tbody>
@@ -2777,7 +2777,7 @@ CPF-07-05
         <img width="1240" height="872" alt="CPF-07-05a" src="https://github.com/user-attachments/assets/99b01372-7310-4073-8555-2916bb577cbe" />
         <img width="1505" height="852" alt="CP-07-05b" src="https://github.com/user-attachments/assets/208605c2-3a97-4c3c-8254-49d3558ffccc" />
         <br>
-        Se espera ver el mensaje "Role successfully deleted" en /settings/roles tras confirmar el borrado. Pendiente de adjuntar captura real.
+        Se espera ver el mensaje "Role successfully deleted" en /settings/roles tras confirmar el borrado.
       </td>
     </tr>
   </tbody>
@@ -2811,7 +2811,7 @@ CPF-07-06
       <td colspan="5">
         <img width="1457" height="676" alt="CPF-07-06" src="https://github.com/user-attachments/assets/39a6073a-7989-4c01-969a-d5c525804dfd" />
         <br>
-        Se espera ver el mensaje "This role is a system role and cannot be deleted" en la página de confirmación de borrado. Pendiente de adjuntar captura real.
+        Se espera ver el mensaje "This role is a system role and cannot be deleted" en la página de confirmación de borrado.
       </td>
     </tr>
   </tbody>
@@ -2880,7 +2880,7 @@ CPF-07-08
       <td colspan="5">
         <img width="1907" height="882" alt="CPF-07-08" src="https://github.com/user-attachments/assets/63f59c6a-b3fb-49b1-a0c5-0f3c59aa49e3" />
         <br>
-        Se espera ver la redirección a la página de inicio al intentar acceder a /settings/users sin el permiso. Pendiente de adjuntar captura real.
+        Se espera ver la redirección a la página de inicio al intentar acceder a /settings/users sin el permiso.
       </td>
     </tr>
   </tbody>
@@ -2915,7 +2915,7 @@ CPF-07-09
         <img width="1917" height="936" alt="CPF-07-09a" src="https://github.com/user-attachments/assets/c79c748a-c574-4c2f-953a-b11110349482" />
         <img width="1917" height="912" alt="CPF-07-09b" src="https://github.com/user-attachments/assets/c518bd94-cb0d-44df-bcd6-e1e8095400f5" />
         <br>
-        Se espera ver el botón "Edit" ausente sobre un libro ajeno y presente sobre uno propio tras asignar el permiso correspondiente. Pendiente de adjuntar captura real.
+        Se espera ver el botón "Edit" ausente sobre un libro ajeno y presente sobre uno propio tras asignar el permiso correspondiente.
       </td>
     </tr>
   </tbody>
@@ -2949,7 +2949,7 @@ CPF-07-10
       <td colspan="5">
         <img width="1917" height="930" alt="CPF-07-10" src="https://github.com/user-attachments/assets/5169a9c8-e43f-4ae0-8c8c-71e99a6185f9" />
         <br>
-        Se espera ver la redirección a la página de inicio al ingresar directamente la URL /settings/roles/1 sin el permiso. Pendiente de adjuntar captura real.
+        Se espera ver la redirección a la página de inicio al ingresar directamente la URL /settings/roles/1 sin el permiso.
       </td>
     </tr>
   </tbody>
@@ -2986,7 +2986,7 @@ CPF-07-11 — (caso nuevo, no estaba en la lista original)
         <img width="1427" height="852" alt="CPF-07-11c" src="https://github.com/user-attachments/assets/de93bd10-6f14-4c7d-8afd-5804c036bfd9" />
         <img width="1167" height="852" alt="CPF-07-11d" src="https://github.com/user-attachments/assets/e9396afa-8b81-4d40-aa44-fb9cdf729059" />
         <br>
-        Se espera ver el selector de "rol de migración" en la pantalla de confirmación de borrado, y luego el usuario reasignado al nuevo rol. Pendiente de adjuntar captura real.
+        Se espera ver el selector de "rol de migración" en la pantalla de confirmación de borrado, y luego el usuario reasignado al nuevo rol.
       </td>
     </tr>
   </tbody>
@@ -3019,7 +3019,7 @@ CPF-07-12
       <td colspan="5">
         <img width="1572" height="855" alt="CPF-07-12" src="https://github.com/user-attachments/assets/eeb3ab8b-e495-4814-931e-cbc3656d37ca" />
         <br>
-        Se espera ver el mensaje "This user is the only user assigned to the administrator role" tras el intento de reasignación. Pendiente de adjuntar captura real.
+        Se espera ver el mensaje "This user is the only user assigned to the administrator role" tras el intento de reasignación.
       </td>
     </tr>
   </tbody>
@@ -3089,7 +3089,7 @@ CPF-07-14
         <img width="1146" height="767" alt="CPF-07-14b" src="https://github.com/user-attachments/assets/b823b8b3-ad8c-40f5-b090-7aaa670d18d6" />
         <img width="1492" height="862" alt="CPF-07-14c" src="https://github.com/user-attachments/assets/b0116ed0-f74e-49ff-b0ff-cdf50ecf4d76" />
         <br>
-        Se espera ver el formulario de nuevo rol con el campo de nombre precargado como "{rol origen} (Copy)". Pendiente de adjuntar captura real.
+        Se espera ver el formulario de nuevo rol con el campo de nombre precargado como "{rol origen} (Copy)".
       </td>
     </tr>
   </tbody>
@@ -3124,7 +3124,7 @@ CPF-07-15
         <img width="1257" height="847" alt="CPF-07-15a" src="https://github.com/user-attachments/assets/016d2ee9-ea2b-4e7d-a5fc-b76dd3397a77" />
         <img width="1137" height="727" alt="CPF-07-15b" src="https://github.com/user-attachments/assets/6b6be534-3c46-4cb8-973d-95f234c08509" />
         <br>
-        Nota: este campo solo es visible cuando el método de autenticación configurado es OIDC/LDAP; con autenticación estándar el campo no aparece en el formulario. Pendiente de adjuntar captura real.
+        Nota: este campo solo es visible cuando el método de autenticación configurado es OIDC/LDAP; con autenticación estándar el campo no aparece en el formulario.
       </td>
     </tr>
   </tbody>
@@ -3502,9 +3502,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-01.png" alt="cpf-09-01">
+        <img width="1152" height="882" alt="CPF-09-01a" src="https://github.com/user-attachments/assets/a960f73e-40c5-4966-bd7a-695b3bdde62b" />
+        <img width="1557" height="750" alt="CPF-09-01b" src="https://github.com/user-attachments/assets/a51d9641-f097-425a-b2ba-03cb0f27c9a3" />
         <br>
-        Se espera ver el formulario de creación completado y luego la página del estante mostrando nombre, descripción e imagen de portada. Pendiente de adjuntar captura real.
+        Se espera ver el formulario de creación completado y luego la página del estante mostrando nombre, descripción e imagen de portada.
       </td>
     </tr>
   </tbody>
@@ -3535,9 +3536,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-02.png" alt="cpf-09-02">
+        <img width="1087" height="762" alt="CPF-09-02" src="https://github.com/user-attachments/assets/7fd3154d-ccfb-4f2d-86cb-4a8604d36083" />
         <br>
-        Se espera ver el formulario de creación de estante con un mensaje de error bajo el campo "Name". Pendiente de adjuntar captura real.
+        Se espera ver el formulario de creación de estante con un mensaje de error bajo el campo "Name".
       </td>
     </tr>
   </tbody>
@@ -3568,9 +3569,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-03.png" alt="cpf-09-03">
+        <img width="1572" height="892" alt="CPF-09-03" src="https://github.com/user-attachments/assets/d9a41c65-3ef2-403b-8fb3-a8a8a67ac605" />
         <br>
-        Se espera ver la redirección a la página de inicio al intentar acceder a /create-shelf como Viewer. Pendiente de adjuntar captura real.
+        Se espera ver la redirección a la página de inicio al intentar acceder a /create-shelf como Viewer.
       </td>
     </tr>
   </tbody>
@@ -3601,9 +3602,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-04.png" alt="cpf-09-04">
+        <img width="1090" height="787" alt="CPF-09-04a" src="https://github.com/user-attachments/assets/bfafdbb5-04c6-440e-89e8-304f292a5c6e" />
+        <img width="1512" height="721" alt="CPF-09-04b" src="https://github.com/user-attachments/assets/42e544b7-ee2c-4422-814e-8d17c6e563d8" />
         <br>
-        Se espera ver el estante con el nuevo nombre, descripción e imagen tras guardar la edición. Pendiente de adjuntar captura real, en particular del cambio de imagen.
+        Se espera ver el estante con el nuevo nombre, descripción e imagen tras guardar la edición.
       </td>
     </tr>
   </tbody>
@@ -3615,14 +3617,16 @@ CPF-07-15
   <tbody>
     <tr><td>CPF-09-05</td><td>Asociar libros a un estante al crearlo o editarlo</td><td>Manual</td><td>Pendiente</td><td>Por evaluar</td></tr>
     <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
-    <tr><td colspan="2">Los libros seleccionados quedan asociados y visibles en el estante, sin duplicados.</td><td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
+    <tr><td colspan="2">Los libros seleccionados quedan asociados y visibles en el estante, sin duplicados.</td><td colspan="3">Ejecutado. Reemplazar este texto por el comportamiento observado durante la prueba.</td></tr>
     <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr><td colspan="2">RF-009.3 — Asociar libros a un estante</td><td>Positiva</td><td colspan="2">Tabla de decisión y pruebas negativas</td></tr>
     <tr><th colspan="5">Evidencia</th></tr>
     <tr><td colspan="5">
       <!-- tests/Entity/BookshelfModelTest.php::test_append_book_adds_book_to_shelf, test_append_book_does_not_add_duplicate; tests/Entity/BookshelfRepoTest.php::test_create_assigns_given_books, test_create_with_empty_books_creates_shelf_without_books; tests/Entity/BookshelfControllerTest.php::test_store_can_assign_books; tests/Api/BookshelfApiControllerTest.php::test_create_accepts_books_array -->
-      <img src="images/functional-tests/run/bookstack/cpf-09-05.png" alt="cpf-09-05"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-09-05.
+      <img width="1115" height="707" alt="CPF-09-05a" src="https://github.com/user-attachments/assets/37802fa8-1aa8-4912-ac8f-f9c83ee31ae1" />
+      <img width="1122" height="587" alt="CPF-09-05b" src="https://github.com/user-attachments/assets/7ecced7f-0dcf-4c40-a15c-ed4c84f82c4e" />
+      <img width="1542" height="757" alt="CPF-09-05c" src="https://github.com/user-attachments/assets/2c3adb18-29bd-4f56-815a-8e3acdfc514d" />
+      <br>
     </td></tr>
   </tbody>
 </table>
@@ -3653,9 +3657,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-06.png" alt="cpf-09-06">
+        <img width="1062" height="782" alt="CPF-09-06a" src="https://github.com/user-attachments/assets/56794bbd-9628-4c06-a0d8-922db2aba292" />
+        <img width="1531" height="805" alt="CPF-09-06b" src="https://github.com/user-attachments/assets/71e1bd7e-83bc-4533-8d28-c27f96da4f0f" />
         <br>
-        Se espera ver el estante ya sin el libro removido en su listado. Pendiente de adjuntar captura real.
+        Se espera ver el estante ya sin el libro removido en su listado.
       </td>
     </tr>
   </tbody>
@@ -3687,9 +3692,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-07.png" alt="cpf-09-07">
+        <img width="1917" height="862" alt="CPF-09-07a" src="https://github.com/user-attachments/assets/5d1e0fb9-a8a3-4085-b5cb-333a4143c501" />
+        <img width="1915" height="875" alt="CPF-09-07b" src="https://github.com/user-attachments/assets/42ba84e0-e378-45c8-8cb7-d0f291b7eaa0" />
         <br>
-        Se espera ver /shelves listando solo los estantes/libros a los que el usuario tiene acceso. Pendiente de adjuntar captura real.
+        Se espera ver /shelves listando solo los estantes/libros a los que el usuario tiene acceso.
       </td>
     </tr>
   </tbody>
@@ -3721,9 +3727,11 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-08.png" alt="cpf-09-08">
+        <img width="1207" height="692" alt="CPF-09-08a" src="https://github.com/user-attachments/assets/f9b0986e-118f-4e33-977b-6788edc5c280" />
+        <img width="1211" height="612" alt="CPF-09-08b" src="https://github.com/user-attachments/assets/d1e9f6ae-77bc-44c1-9f9a-fb0a993b2cac" />
+        <img width="1190" height="670" alt="CPF-09-08c" src="https://github.com/user-attachments/assets/a87ca82f-d10f-4db9-b2d5-cf97ed8a7619" />
         <br>
-        Se espera ver los libros del estante reordenados según lo configurado. Pendiente de adjuntar captura real.
+        Se espera ver los libros del estante reordenados según lo configurado.
       </td>
     </tr>
   </tbody>
@@ -3754,9 +3762,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-09.png" alt="cpf-09-09">
+        <img width="1142" height="467" alt="CPF-09-09a" src="https://github.com/user-attachments/assets/fec15e41-f558-4fd4-8743-b09310a04574" />
+        <img width="1516" height="845" alt="CPF-09-09b" src="https://github.com/user-attachments/assets/1d3efaa1-c3e9-4284-adc2-37c158692b1d" />
         <br>
-        Se espera ver la notificación "Shelf Successfully Deleted" y el estante ausente en /shelves. Pendiente de adjuntar captura real.
+        Se espera ver la notificación "Shelf Successfully Deleted" y el estante ausente en /shelves.
       </td>
     </tr>
   </tbody>
@@ -3788,9 +3797,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-10.png" alt="cpf-09-10">
+        <img width="1917" height="817" alt="CPF-09-10" src="https://github.com/user-attachments/assets/822312fe-041e-4b95-a27d-efe68d7ff0cd" />
+        <img width="1917" height="957" alt="CPF-09-10b" src="https://github.com/user-attachments/assets/e05f2ac6-2869-4682-a79f-981e730f15ce" />
         <br>
-        Se espera ver la redirección al intentar eliminar el estante como Viewer, y el estante seguir presente en /shelves. Pendiente de adjuntar captura real.
+        Se espera ver la redirección al intentar eliminar el estante como Viewer, y el estante seguir presente en /shelves.
       </td>
     </tr>
   </tbody>
@@ -3821,9 +3831,12 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-09-11.png" alt="cpf-09-11">
+        <img width="1795" height="777" alt="CPF-09-11a" src="https://github.com/user-attachments/assets/677520f8-32ed-452d-ac36-f2a6534d85a6" />
+        <img width="1752" height="762" alt="CPF-09-11b" src="https://github.com/user-attachments/assets/7a962dd2-6c3a-4982-ad63-f5784c99de0e" />
+        <img width="1751" height="497" alt="CPF-09-11c" src="https://github.com/user-attachments/assets/d2751b5d-d325-4cfd-8517-a03c6f097867" />
+        <img width="1557" height="682" alt="CPF-09-11d" src="https://github.com/user-attachments/assets/e5bbacf7-f484-4fc4-9b94-be67fa0229ed" />
         <br>
-        Se espera ver el aviso de no-cascada en la página de permisos del estante, y luego los permisos reflejados en un libro hijo tras usar "Copy Permissions". Pendiente de adjuntar captura real.
+        Se espera ver el aviso de no-cascada en la página de permisos del estante, y luego los permisos reflejados en un libro hijo tras usar "Copy Permissions".
       </td>
     </tr>
   </tbody>
@@ -3844,7 +3857,6 @@ CPF-07-15
     <tr><td colspan="5">
       <!-- tests/Entity/BookControllerTest.php::test_store_creates_book_and_redirects; tests/Entity/BookRepoTest.php::test_create_returns_book_instance, test_create_persists_name_to_database, test_create_assigns_description, test_create_logs_book_create_activity, test_create_assigns_current_user_as_owner; tests/Entity/BookTest.php::test_create, test_create_sets_tags; tests/Api/BookApiControllerTest.php::test_create_returns_new_book_json, test_create_accepts_description; tests/Api/BooksApiTest.php::test_create_endpoint, test_create_endpoint_with_html -->
       <img src="images/functional-tests/run/bookstack/cpf-10-01.png" alt="cpf-10-01"><br>
-      Pendiente de adjuntar captura o enlace de evidencia para CPF-10-01.
     </td></tr>
   </tbody>
 </table>
