@@ -142,18 +142,18 @@ El único flujo que supera los 10 s en total es **ST-05** (17.37 s / 20 casos) p
 
 > **PR #75** — [Ver pipeline completo](../pull/75) · Aprobado y mergeado a `main` · Issue de cierre: [#46](../issues/46)
 
-El pipeline implementado en GitHub Actions consta de **5 jobs** ejecutados con paralelismo:
+El pipeline implementado en GitHub Actions consta de **5 jobs** ejecutados en paralelo. Los cuatro primeros corresponden a las suites de pruebas y el quinto consolida la cobertura final.
 
-```
-┌─────────────────────────────────────────────────────┐
-│  [1] unit-tests        │  [2] integration-tests      │
-│  [3] system-tests      │  [4] feature-tests           │
-└─────────────────────────────────────────────────────┘
-                         │
-                         ▼
-               [5] coverage-merge
-               (phpunit/phpcov)
-               CodeCoverageSummary
+```mermaid
+flowchart LR
+    A[unit-tests] --> E[coverage-merge]
+    B[integration-tests] --> E
+    C[system-tests] --> E
+    D[feature-tests] --> E
+
+    E --> F[phpunit / phpcov]
+    F --> G[CodeCoverageSummary]
+    G --> H[Cobertura final]
 ```
 
 **Infraestructura de base de datos en pipeline:**
