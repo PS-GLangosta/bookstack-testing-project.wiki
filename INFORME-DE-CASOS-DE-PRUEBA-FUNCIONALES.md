@@ -5215,7 +5215,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="1517" height="305" alt="image" src="https://github.com/user-attachments/assets/7a299684-f80a-4e0e-a4cd-d79bb32e4e15" />
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/7a299684-f80a-4e0e-a4cd-d79bb32e4e15" />
         <br>
         Pantalla de BookStack mostrando al usuario Editor 2 dentro del editor de la misma página, junto con una advertencia de edición reciente por otro usuario, evidenciando el control de concurrencia y la posibilidad de continuar la edición por un usuario autorizado.
       </td>
