@@ -2093,10 +2093,8 @@ CPF-05-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        
         <img width="1211" height="767" alt="CPF-05-15" src="https://github.com/user-attachments/assets/ce08cd04-39fa-45c6-a32a-0169a6074430" />
         <img width="1106" height="707" alt="CPF-05-15b" src="https://github.com/user-attachments/assets/e16e97c9-1773-4b8a-a61b-d72f468126fd" />
-
         <br>
         Obtenemos el resultado por búsqueda mediante correo y nombre.
       </td>
