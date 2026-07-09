@@ -5257,7 +5257,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/7a299684-f80a-4e0e-a4cd-d79bb32e4e15" />
+        <img width="1517" height="605" alt="image" src="https://github.com/user-attachments/assets/7a299684-f80a-4e0e-a4cd-d79bb32e4e15" />
         <br>
         Pantalla de BookStack mostrando al usuario Editor 2 dentro del editor de la misma página, junto con una advertencia de edición reciente por otro usuario, evidenciando el control de concurrencia y la posibilidad de continuar la edición por un usuario autorizado.
       </td>
@@ -5267,6 +5267,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-13**
+
 <table>
   <thead>
     <tr>
@@ -5282,8 +5283,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-13</td>
       <td>Autoguardado durante edición prolongada</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5291,7 +5292,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Conservar cambios temporales como borrador.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la edición prolongada de la página, el sistema conservó los cambios temporales como borrador. Al salir del editor sin publicar manualmente y volver a ingresar a la edición, el contenido agregado previamente se mantuvo disponible en el borrador, permitiendo continuar la edición sin pérdida de información.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5308,10 +5309,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-13.png" alt="cpf-12-13">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/471d9bcd-ef89-4417-b914-7f3957a0ac76" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-13.
+        Pantalla del editor mostrando el borrador recuperado con el contenido temporal agregado durante la edición prolongada, evidenciando que BookStack conservó los cambios sin publicación manual.
       </td>
     </tr>
   </tbody>
@@ -5319,6 +5319,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-14**
+
 <table>
   <thead>
     <tr>
@@ -5334,8 +5335,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-14</td>
       <td>Eliminar página con confirmación</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5343,7 +5344,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Enviar página a papelera o eliminar según regla.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 accedió a la página temporal y seleccionó la opción de eliminación. BookStack mostró una pantalla de confirmación antes de completar la acción. Tras confirmar, la página dejó de aparecer en el capítulo y el sistema aplicó correctamente la eliminación según su regla de papelera.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5360,10 +5361,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-14.png" alt="cpf-12-14">
+        <img width="1517" height="405" alt="Captura de pantalla 2026-07-08 204300" src="https://github.com/user-attachments/assets/22559d17-ec95-41cd-ba18-9223fcb3b884" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-14.
+        Pantalla posterior a la confirmación de eliminación, mostrando que la página temporal dejó de aparecer en el capítulo o que el sistema registró la eliminación correctamente.
       </td>
     </tr>
   </tbody>
@@ -5371,6 +5371,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-15**
+
 <table>
   <thead>
     <tr>
@@ -5386,8 +5387,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-15</td>
       <td>Usuario Viewer intenta editar página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5395,7 +5396,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Ocultar botón de edición y denegar URL directa.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la ejecución, el usuario Viewer accedió a la página publicada y pudo visualizar su contenido, pero el sistema no mostró el botón ni la opción de edición. Además, al intentar acceder directamente a la URL de edición de la página, BookStack denegó el acceso y no permitió abrir el formulario del editor.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5412,10 +5413,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-15.png" alt="cpf-12-15">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/f45a02fe-43b2-45db-9991-ff728dcb496c" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-15.
+        Pantalla de BookStack con sesión de usuario Viewer, mostrando la página sin botón de edición y/o el intento de acceso directo a la URL de edición denegado por el sistema.
       </td>
     </tr>
   </tbody>
@@ -5423,6 +5423,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-16**
+
 <table>
   <thead>
     <tr>
@@ -5438,8 +5439,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-16</td>
       <td>Crear página dentro de capítulo autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5447,7 +5448,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Guardar página en la ubicación seleccionada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 accedió al capítulo autorizado “Ejecución de pruebas funcionales” y creó la página “Diseño de datos de prueba”. Al guardar, BookStack registró la página correctamente dentro del capítulo seleccionado y el contenido ingresado quedó visible en la vista publicada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5464,10 +5465,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-16.png" alt="cpf-12-16">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/edd9ce99-fdb2-4bcc-9473-2556fc2be883" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-16.
+        Pantalla de BookStack mostrando la página “Diseño de datos de prueba” creada dentro del capítulo “Ejecución de pruebas funcionales”, confirmando que se guardó en la ubicación seleccionada.
       </td>
     </tr>
   </tbody>
@@ -5475,6 +5475,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-17**
+
 <table>
   <thead>
     <tr>
@@ -5490,8 +5491,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-17</td>
       <td>Crear página en raíz de libro autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5499,7 +5500,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Mostrar página en índice del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 accedió al libro autorizado “Manual de pruebas de software para aplicaciones web” y creó la página “Resumen de estrategia de pruebas” directamente desde la raíz del libro. Al guardar, BookStack mostró la página en el índice principal del libro, fuera del capítulo existente y en la ubicación seleccionada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5516,10 +5517,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-17.png" alt="cpf-12-17">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/499bab6a-155d-49ee-841c-64eedb55a081" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-17.
+        Vista del índice del libro mostrando la página “Resumen de estrategia de pruebas” creada directamente en la raíz del libro, confirmando que no fue ubicada dentro de un capítulo.
       </td>
     </tr>
   </tbody>
@@ -5527,6 +5527,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-18**
+
 <table>
   <thead>
     <tr>
@@ -5542,8 +5543,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-18</td>
       <td>Título con caracteres especiales</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5551,7 +5552,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Normalizar identificador y guardar título visible.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 creó una página con el título “Prueba funcional: validación, edición &amp; control #2026”. BookStack guardó correctamente el título visible con caracteres especiales y generó una URL normalizada, sin afectar la navegación ni el acceso a la página creada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5568,10 +5569,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-18.png" alt="cpf-12-18">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/3b521e31-7b43-479a-98c6-2c091a6488fa" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-18.
+        Pantalla de BookStack mostrando la página creada con un título que contiene caracteres especiales, junto con la URL normalizada generada por el sistema.
       </td>
     </tr>
   </tbody>
@@ -5579,6 +5579,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-19**
+
 <table>
   <thead>
     <tr>
@@ -5594,8 +5595,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-19</td>
       <td>Título por encima del límite permitido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5603,7 +5604,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Rechazar o truncar según validación esperada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la ejecución, el usuario Editor 1 intentó crear una página con un título por encima del límite permitido. Al guardar, BookStack rechazó la operación y mostró una validación asociada a la longitud máxima del título. La página no fue publicada con el título inválido, por lo que el sistema controló correctamente el valor fuera de límite.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5620,10 +5621,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-19.png" alt="cpf-12-19">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/a0b6c72f-9b3e-475f-b6e7-bba8ab713efb" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-19.
+        Formulario de creación de página mostrando el título por encima del límite permitido y el mensaje de validación que impide guardar la página con un valor inválido.
       </td>
     </tr>
   </tbody>
@@ -5631,6 +5631,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-20**
+
 <table>
   <thead>
     <tr>
@@ -5646,8 +5647,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-12-20</td>
       <td>Contenido con script HTML potencialmente peligroso</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5655,7 +5656,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Sanitizar o bloquear contenido para evitar ejecución no autorizada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la ejecución, el usuario Editor 1 ingresó contenido con una etiqueta &lt;script&gt; dentro de una página de prueba. Al guardar y visualizar la página publicada, BookStack no ejecutó el script ingresado; el contenido fue mostrado como texto no ejecutable, evitando la ejecución no autorizada dentro de la página.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5672,10 +5673,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-20.png" alt="cpf-12-20">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/eaaf5e9e-0901-483e-b234-991e6e8a6f91" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-20.
+        Pantalla de BookStack mostrando la página publicada con la etiqueta &lt;script&gt; visible como texto, sin ejecución de alertas ni comportamiento no autorizado.
       </td>
     </tr>
   </tbody>
@@ -5685,6 +5685,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 ### 13. Historial y revisiones de páginas (RF-013)
 
 **CPF-13-01**
+
 <table>
   <thead>
     <tr>
@@ -5700,8 +5701,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-01</td>
       <td>Generar revisión al editar una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5709,7 +5710,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Crear registro histórico con fecha y usuario.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 editó la página “Registro de ejecución de casos funcionales” y guardó los cambios correctamente. Al ingresar a la sección de revisiones, BookStack mostró una nueva revisión asociada a la edición realizada, incluyendo el identificador de revisión, la fecha o tiempo de modificación y el usuario responsable del cambio.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5726,10 +5727,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-01.png" alt="cpf-13-01">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/12261c97-ad6d-4916-a6d5-bcc0f7fe0d1e" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-01.
+        Pantalla de revisiones de BookStack mostrando la nueva revisión generada después de editar la página, junto con la fecha de modificación y el usuario responsable del cambio.
       </td>
     </tr>
   </tbody>
@@ -5737,6 +5737,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-13-02**
+
 <table>
   <thead>
     <tr>
@@ -5752,8 +5753,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-02</td>
       <td>Listar historial de revisiones</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5761,7 +5762,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Mostrar versiones disponibles ordenadas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar a la sección de revisiones de la página “Registro de ejecución de casos funcionales”, BookStack mostró el historial de versiones disponibles. Cada revisión presentó información asociada al número de versión, fecha o tiempo de modificación y usuario responsable, permitiendo identificar los cambios realizados en orden cronológico.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5778,10 +5779,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-02.png" alt="cpf-13-02">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/54048ce2-6257-4f91-b58b-18b79e735375" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-02.
+        Pantalla de historial de revisiones mostrando las versiones disponibles de la página, ordenadas y con información de fecha y usuario responsable.
       </td>
     </tr>
   </tbody>
@@ -5789,6 +5789,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-13-03**
+
 <table>
   <thead>
     <tr>
@@ -5804,8 +5805,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-03</td>
       <td>Visualizar contenido de una revisión anterior</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5813,7 +5814,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Mostrar la versión seleccionada sin modificar actual.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar al historial de revisiones de la página “Registro de ejecución de casos funcionales”, el usuario seleccionó una revisión anterior. BookStack mostró el contenido correspondiente a esa versión sin alterar la página actual ni generar cambios adicionales en el contenido publicado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5830,10 +5831,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-03.png" alt="cpf-13-03">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/15398d56-6ae0-49ae-ba7c-4604d5f048a4" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-03.
+        Pantalla de BookStack mostrando el contenido de una revisión anterior seleccionada, sin modificar la versión actual de la página publicada.
       </td>
     </tr>
   </tbody>
@@ -5841,6 +5841,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-13-04**
+
 <table>
   <thead>
     <tr>
@@ -5856,8 +5857,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-04</td>
       <td>Comparar revisión anterior con actual</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5865,7 +5866,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Mostrar diferencias entre versiones.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar al historial de revisiones de la página “Registro de ejecución de casos funcionales” y seleccionar la opción <em>Changes</em>, BookStack mostró la comparación entre la revisión anterior y la versión actual. Las diferencias fueron resaltadas visualmente, mostrando los cambios agregados en color verde y permitiendo identificar claramente las modificaciones realizadas entre ambas versiones.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5882,17 +5883,16 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-04.png" alt="cpf-13-04">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/73ba7762-31dd-4ca6-9359-165db58fc901" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-04.
+        Pantalla de BookStack en la opción <em>Changes</em>, mostrando la comparación entre una revisión anterior y la versión actual, con los cambios agregados resaltados en color verde.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-13-05**
+
 <table>
   <thead>
     <tr>
@@ -5908,8 +5908,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-05</td>
       <td>Restaurar revisión anterior</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5917,7 +5917,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Reemplazar contenido actual por versión restaurada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al ingresar al historial de revisiones de la página “Registro de ejecución de casos funcionales”, se seleccionó la revisión #2 y se utilizó la opción <em>Restore</em>. BookStack restauró correctamente el contenido de esa revisión, reemplazando la versión actual de la página por la versión seleccionada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5934,10 +5934,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-05.png" alt="cpf-13-05">
+        <img width="1517" height="405" alt="Captura de pantalla 2026-07-08 214756" src="https://github.com/user-attachments/assets/ec527f3f-a42e-48d4-98bc-0dbb13765593" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-05.
+        Pantalla de BookStack mostrando la página restaurada desde la revisión #2 mediante la opción <em>Restore</em>, confirmando que el contenido actual fue reemplazado por la versión seleccionada.
       </td>
     </tr>
   </tbody>
@@ -5945,6 +5944,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-13-06**
+
 <table>
   <thead>
     <tr>
@@ -5960,8 +5960,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-13-06</td>
       <td>Usuario sin permiso intenta restaurar revisión</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5969,7 +5969,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Denegar acción de restauración.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la ejecución, el usuario Viewer accedió al historial de revisiones de la página “Registro de ejecución de casos funcionales” y pudo visualizar las revisiones disponibles. Sin embargo, la opción <em>Restore</em> no estuvo disponible para este usuario, a diferencia de un usuario con permisos de edición. Por ello, BookStack denegó correctamente la acción de restauración y la versión actual de la página no fue modificada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5986,10 +5986,13 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-13-06.png" alt="cpf-13-06">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/cf0a6eed-f2a2-459f-9307-5d82c6f0b4de" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-13-06.
+        Vista de usuario con permisos de edición, donde la opción <em>Restore</em> aparece disponible para restaurar una revisión anterior.
+        <br><br>
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/4c9727d2-1692-411d-b6c1-56620c971dad" />
+        <br>
+        Vista del usuario Viewer en el historial de revisiones, mostrando que puede visualizar revisiones pero no dispone del botón <em>Restore</em>, confirmando la restricción de restauración.
       </td>
     </tr>
   </tbody>
@@ -5999,6 +6002,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 ### 14. Plantillas de páginas (RF-014)
 
 **CPF-14-01**
+
 <table>
   <thead>
     <tr>
@@ -6014,8 +6018,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-14-01</td>
       <td>Crear plantilla con nombre y contenido válidos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6023,7 +6027,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Guardar plantilla y mostrarla como disponible.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador creó la página “Plantilla de caso de prueba funcional” con nombre y contenido válidos. Luego marcó la opción <em>Page is a template</em> desde la pestaña <em>Templates</em> del editor y guardó la página. Al crear una nueva página y abrir la pestaña <em>Templates</em>, BookStack mostró la plantilla como disponible para su uso.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6040,10 +6044,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-14-01.png" alt="cpf-14-01">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/3e4c0e21-9389-483e-ae22-d3b9cbef8f3e" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-14-01.
+        Pantalla de BookStack mostrando la plantilla “Plantilla de caso de prueba funcional” disponible en la pestaña <em>Templates</em> del editor luego de ser creada y guardada correctamente por el usuario Administrador.
       </td>
     </tr>
   </tbody>
@@ -6051,6 +6054,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-14-02**
+
 <table>
   <thead>
     <tr>
@@ -6066,8 +6070,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-14-02</td>
       <td>Aplicar plantilla al crear página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6075,7 +6079,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Insertar contenido base en el editor.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Editor 1 inició la creación de una nueva página y accedió a la pestaña <em>Templates</em> del editor. Desde allí seleccionó la plantilla “Plantilla de caso de prueba funcional”, creada previamente por el Administrador. BookStack insertó correctamente el contenido base de la plantilla en el editor, mostrando las secciones predefinidas para registrar un caso de prueba funcional.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6092,10 +6096,9 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-14-02.png" alt="cpf-14-02">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/15620664-be38-4b29-8cb5-5403db97d4db" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-14-02.
+        Pantalla de BookStack con sesión de usuario Editor, mostrando una nueva página con el contenido base de la plantilla “Plantilla de caso de prueba funcional” insertado correctamente en el editor.
       </td>
     </tr>
   </tbody>
@@ -6103,6 +6106,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-14-03**
+
 <table>
   <thead>
     <tr>
@@ -6118,8 +6122,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-14-03</td>
       <td>Editar contenido de plantilla existente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6127,7 +6131,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Guardar cambios y usarlos en nuevas páginas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador editó la plantilla “Plantilla de caso de prueba funcional” y agregó la sección “Observaciones del tester”. Luego guardó los cambios manteniendo la página como plantilla. Posteriormente, el usuario Editor 1 creó una nueva página y aplicó la plantilla actualizada desde la pestaña <em>Templates</em>. BookStack insertó correctamente el contenido actualizado, incluyendo la nueva sección agregada a la plantilla.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6144,10 +6148,13 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-14-03.png" alt="cpf-14-03">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/69e82c3f-968a-4303-ada6-e0935435a97e" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-14-03.
+        Plantilla “Plantilla de caso de prueba funcional” editada por el usuario Administrador, mostrando la nueva sección “Observaciones del tester”.
+        <br><br>
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/35066fac-cc9d-4907-baab-0d85139f7196" />
+        <br>
+        Nueva página creada por el usuario Editor con la plantilla actualizada aplicada, mostrando que la sección agregada fue insertada correctamente en el editor.
       </td>
     </tr>
   </tbody>
@@ -6155,6 +6162,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-14-04**
+
 <table>
   <thead>
     <tr>
@@ -6170,8 +6178,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>CPF-14-04</td>
       <td>Eliminar plantilla permitida</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -6179,7 +6187,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Retirar plantilla de la lista sin afectar páginas ya creadas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El usuario Administrador eliminó la plantilla “Plantilla de caso de prueba funcional”. Después de la eliminación, BookStack retiró la plantilla de la lista disponible en la pestaña <em>Templates</em> del editor. Además, la página creada anteriormente a partir de esa plantilla continuó existiendo y conservó su contenido, confirmando que la eliminación de la plantilla no afectó páginas ya generadas.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -6196,10 +6204,13 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-14-04.png" alt="cpf-14-04">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/fad7c09b-8590-4f58-a60a-080c0825f486" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-14-04.
+        Pestaña <em>Templates</em> del editor mostrando que la plantilla “Plantilla de caso de prueba funcional” ya no aparece como opción disponible después de su eliminación.
+        <br><br>
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/13db9803-1d2b-4700-874c-5f361e9243b7" />
+        <br>
+        Página creada previamente desde la plantilla, mostrando que conserva su contenido y no fue afectada por la eliminación de la plantilla original.
       </td>
     </tr>
   </tbody>
