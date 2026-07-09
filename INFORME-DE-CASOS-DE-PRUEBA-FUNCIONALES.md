@@ -1285,11 +1285,11 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/40f4175d-689c-4c41-b652-2c2d1fa62cf6" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aedcd74a-4148-40b3-9606-edcd3f73c46f" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/dc0604be-11cc-4fe7-aa7e-5ae123117d47" />
-<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/f882558f-3823-4446-a367-5e3022cc2a83" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/39fddb4f-a05e-46af-92c3-714ba9ac7449" />
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/40f4175d-689c-4c41-b652-2c2d1fa62cf6" />
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/aedcd74a-4148-40b3-9606-edcd3f73c46f" />
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/dc0604be-11cc-4fe7-aa7e-5ae123117d47" />
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/f882558f-3823-4446-a367-5e3022cc2a83" />
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/39fddb4f-a05e-46af-92c3-714ba9ac7449" />
 
         <br>
         Sección de seguridad de la cuenta mostrando el estado MFA como "Not configured" o "0 methods configured" tras la desactivación. El login posterior muestra acceso directo al panel sin pantalla de verificación MFA intermedia.
