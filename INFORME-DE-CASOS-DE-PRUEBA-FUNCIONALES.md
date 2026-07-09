@@ -17,9 +17,9 @@
 
 El presente informe documenta el formato de ejecución de las pruebas funcionales diseñadas para BookStack, una plataforma web autohospedada orientada a la gestión de documentación, conocimiento y contenido colaborativo.
 
-El documento se encuentra preparado para registrar los resultados de los **220 casos de prueba funcionales** asociados a los requisitos RF-001 al RF-020. Cada caso incluye campos para descripción, tipo de prueba, estado, defectos, resultado esperado, resultado obtenido, requisito vinculado, técnica aplicada y evidencia.
+El documento se encuentra preparado para registrar los resultados de los **246 casos de prueba funcionales** asociados a los requisitos RF-001 al RF-021. Cada caso incluye campos para descripción, tipo de prueba, estado, defectos, resultado esperado, resultado obtenido, requisito vinculado, técnica aplicada y evidencia.
 
-Inicialmente los casos se encuentran marcados como **Pendiente**, con texto base para ser reemplazado luego de la ejecución manual y la incorporación de capturas. En el bloque de usuarios se considera que el alta principal se realiza desde administración y que el campo **External Authentication ID** solo se completa cuando se usa SAML2, OIDC o LDAP.
+El informe combina casos ya ejecutados con casos pendientes de completar. Los casos pendientes conservan texto base para ser reemplazado luego de la ejecución manual y la incorporación de capturas. En el bloque de usuarios se considera que el alta principal se realiza desde administración y que el campo **External Authentication ID** solo se completa cuando se usa SAML2, OIDC o LDAP.
 
 ## 2. Propósito
 
@@ -32,6 +32,8 @@ Este documento sirve como plantilla de informe para:
 - Mantener trazabilidad entre requisitos funcionales, técnicas de prueba y resultados.
 
 ## 3. Alcance
+
+Las pruebas abarcan los principales módulos funcionales de BookStack:
 
 Las pruebas abarcan los principales módulos funcionales de BookStack:
 
@@ -51,7 +53,8 @@ Las pruebas abarcan los principales módulos funcionales de BookStack:
 - Plantillas de páginas.
 - Adjuntos e imágenes.
 - Búsqueda, filtros y selectores.
-- Comentarios, favoritos, etiquetas y seguimiento.
+- Comentarios, favoritos y seguimiento.
+- Gestión de etiquetas de contenido.
 - Ordenamiento, movimiento, copia y conversión de contenido.
 - Exportación, importación, papelera y restauración.
 - API REST.
@@ -93,8 +96,6 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
 ---
 
 ## 6. Resultados de Pruebas Funcionales
-
-> Nota: todos los casos están preparados con estado **Pendiente** para que el equipo reemplace el resultado obtenido, el estado, los defectos y la evidencia luego de ejecutar cada prueba.
 
 ### 1. Autenticación, sesión y recuperación de contraseña (RF-001)
 
