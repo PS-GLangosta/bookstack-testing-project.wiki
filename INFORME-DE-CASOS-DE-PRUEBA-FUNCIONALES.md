@@ -216,7 +216,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-03.png" alt="cpf-01-03">
+        <img width="100%" alt="imagen_2026-07-08_214300107" src="https://github.com/user-attachments/assets/184457cd-cb3e-4d3b-b58b-2630fca9b66f" />
         <br>
         Formulario de login con el campo de correo completado y el campo de contraseña vacío, mostrando el tooltip de validación del navegador que indica que el campo es obligatorio.
       </td>
