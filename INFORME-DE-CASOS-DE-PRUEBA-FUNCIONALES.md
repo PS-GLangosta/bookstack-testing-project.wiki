@@ -258,7 +258,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-01-04.png" alt="cpf-01-04">
+       <img width="100%" alt="imagen_2026-07-08_214510172" src="https://github.com/user-attachments/assets/c6c7d304-4ba7-4d9b-8665-b519cdfa8040" />
         <br>
         Formulario de login mostrando la alerta de error roja con el mensaje "These credentials do not match our records." El campo de correo contiene la dirección no registrada y el campo de contraseña está vacío. La URL permanece en <code>/login</code>.
       </td>
