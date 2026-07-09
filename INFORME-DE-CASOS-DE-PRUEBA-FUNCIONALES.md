@@ -174,7 +174,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="1875" height="967" alt="imagen_2026-07-08_213854083" src="https://github.com/user-attachments/assets/fbb66779-1039-42f8-90c3-8a25260ffef0" />
+        <img width="100%" alt="imagen_2026-07-08_213854083" src="https://github.com/user-attachments/assets/fbb66779-1039-42f8-90c3-8a25260ffef0" />
         <br>
         Formulario de login con el campo de correo vacío y el tooltip de validación nativa del navegador indicando que el campo es obligatorio. La URL permanece en <code>/login</code> sin redirección.
       </td>
