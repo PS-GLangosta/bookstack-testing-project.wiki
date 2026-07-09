@@ -986,7 +986,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-01.png" alt="cpf-03-01">
+       <img width="100%" alt="imagen_2026-07-09_072050609" src="https://github.com/user-attachments/assets/e6fe9c02-4daf-4013-bf48-7a3e31ac79ca" />
         <br>
         Sección de seguridad de la cuenta mostrando el mensaje de confirmación "Multi-factor method successfully configured" y la pantalla de códigos de respaldo generados. El estado del MFA aparece como configurado con la opción "Reconfigure".
       </td>
@@ -1028,7 +1028,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-02.png" alt="cpf-03-02">
+        <img width="100%" alt="imagen_2026-07-09_072315896" src="https://github.com/user-attachments/assets/9f6773b8-5214-4251-825f-4bf179ab37f3" />
         <br>
         Formulario de activación MFA con el campo de código completado con un valor inválido y el mensaje de error "The provided code is not valid or has expired." visible. El código QR permanece visible para un nuevo intento.
       </td>
@@ -1070,7 +1070,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-03.png" alt="cpf-03-03">
+        <img width="100%" alt="imagen_2026-07-09_072718192" src="https://github.com/user-attachments/assets/e712243a-57e4-48e6-a27f-1453bbbc1000" />
         <br>
         Pantalla intermedia de verificación MFA de BookStack (<code>/mfa/verify</code>) solicitando el código de verificación TOTP. Las credenciales fueron aceptadas pero el acceso al panel principal está pendiente del segundo factor.
       </td>
@@ -1112,7 +1112,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-04.png" alt="cpf-03-04">
+       <img width="1915" height="1076" alt="imagen_2026-07-09_072756347" src="https://github.com/user-attachments/assets/8cf597c2-fb57-424e-a099-ddb913799151" />
+<img width="100%" alt="imagen_2026-07-09_072822760" src="https://github.com/user-attachments/assets/7b793086-ea0a-4072-bdc8-dd34143a9227" />
         <br>
         Pantalla principal de BookStack con la sesión del usuario activa tras completar la verificación MFA. El nombre del usuario es visible en la barra de navegación superior derecha, confirmando el acceso exitoso.
       </td>
@@ -1154,7 +1155,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-05.png" alt="cpf-03-05">
+        <img width="100%" alt="imagen_2026-07-09_073140633" src="https://github.com/user-attachments/assets/c5715b2c-d8e8-4a3e-8d5b-b6dc3d5c96ea" />
+  <img width="100%" alt="imagen_2026-07-09_073217679" src="https://github.com/user-attachments/assets/4fcd27d4-ae67-4d1a-b872-5312e6d76220" />
         <br>
         Pantalla <code>/mfa/verify</code> mostrando el mensaje de error "The provided code is not valid or has expired." El sistema permanece en la pantalla de verificación MFA sin conceder acceso al panel principal.
       </td>
@@ -1196,7 +1198,11 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-06.png" alt="cpf-03-06">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4fe6acea-fc8a-4ebd-982f-90d9534571cb" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e72f6b5e-b92e-409c-af42-54957a34051b" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a655111c-1912-4ea1-8fb1-e5a03deb7d21" />
+<img width="100%"alt="image" src="https://github.com/user-attachments/assets/3639deca-4c56-45a4-b89c-b30722b7816f" />
+
         <br>
         Formulario de código de respaldo con un código válido ingresado y, tras el envío, la pantalla principal de BookStack con la sesión activa. La sección de seguridad de la cuenta muestra que el código utilizado ya no aparece en la lista de códigos disponibles.
       </td>
@@ -1238,7 +1244,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-07.png" alt="cpf-03-07">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3b4e469d-2a3c-4dbe-b29c-bf83897f60b3" />
         <br>
         Formulario de código de respaldo con el código previamente usado ingresado nuevamente y el mensaje de error "The provided code is not valid or has already been used." El sistema no permite el acceso con el mismo código dos veces.
       </td>
@@ -1280,7 +1286,12 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-03-08.png" alt="cpf-03-08">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/40f4175d-689c-4c41-b652-2c2d1fa62cf6" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aedcd74a-4148-40b3-9606-edcd3f73c46f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/dc0604be-11cc-4fe7-aa7e-5ae123117d47" />
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/f882558f-3823-4446-a367-5e3022cc2a83" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/39fddb4f-a05e-46af-92c3-714ba9ac7449" />
+
         <br>
         Sección de seguridad de la cuenta mostrando el estado MFA como "Not configured" o "0 methods configured" tras la desactivación. El login posterior muestra acceso directo al panel sin pantalla de verificación MFA intermedia.
       </td>
@@ -1326,7 +1337,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-04-01.png" alt="cpf-04-01">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/02155a86-fa88-4118-9374-fcf7a9c50fa2" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/cff8bd73-b28f-4254-8501-1269323d76f8" />
         <br>
         Pantalla de perfil de cuenta con el campo "Name" con el nuevo valor y el mensaje de confirmación "Your account details were saved." visible. La barra de navegación superior ya refleja el nombre actualizado.
       </td>
@@ -1368,7 +1380,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-04-02.png" alt="cpf-04-02">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/8ce16f86-b8bb-449b-97e4-9ff1a9681488" />
         <br>
         Formulario de perfil con el campo de correo conteniendo un valor inválido y el mensaje de error "The email must be a valid email address." destacado en rojo bajo el campo. La URL permanece en <code>/my-account/profile</code>.
       </td>
@@ -1410,7 +1422,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-04-03.png" alt="cpf-04-03">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/2a20c7a3-df8b-4865-bc00-98323317988e" />
         <br>
         Sección de cambio de contraseña con el mensaje de confirmación "Password successfully updated." visible. El login posterior con la nueva contraseña fue exitoso, confirmando la actualización correcta.
       </td>
@@ -1452,7 +1464,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-04-04.png" alt="cpf-04-04">
+        <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4abd5d3a-7c0f-4a40-bbcf-9d795a5c473b" />
         <br>
         Formulario de cambio de contraseña mostrando el mensaje de error "The password-confirm and password must match." Los campos de nueva contraseña y confirmación aparecen vacíos por seguridad. La contraseña anterior sigue siendo válida para el login.
       </td>
