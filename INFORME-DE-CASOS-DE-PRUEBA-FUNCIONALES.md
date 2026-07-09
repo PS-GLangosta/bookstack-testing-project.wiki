@@ -1197,13 +1197,22 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     </tr>
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
-      <td colspan="5">
-        <img width="850" height:auto alt="image" src="https://github.com/user-attachments/assets/4fe6acea-fc8a-4ebd-982f-90d9534571cb" />
-<img width="850" alt="image" src="https://github.com/user-attachments/assets/e72f6b5e-b92e-409c-af42-54957a34051b" />
-<img width="850" alt="image" src="https://github.com/user-attachments/assets/a655111c-1912-4ea1-8fb1-e5a03deb7d21" />
-<img width="850" alt="image" src="https://github.com/user-attachments/assets/3639deca-4c56-45a4-b89c-b30722b7816f" />
+      <td colspan="5" align="center">
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/4fe6acea-fc8a-4ebd-982f-90d9534571cb">
+        <br><br>
 
-        <br>
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/e72f6b5e-b92e-409c-af42-54957a34051b">
+        <br><br>
+
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/a655111c-1912-4ea1-8fb1-e5a03deb7d21">
+        <br><br>
+
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/a655111c-1912-4ea1-8fb1-e5a03deb7d21">
+        <br><br>
+
+        <img width="850" alt="image" src="https://github.com/user-attachments/assets/3639deca-4c56-45a4-b89c-b30722b7816f">
+        <br><br>
+
         Formulario de código de respaldo con un código válido ingresado y, tras el envío, la pantalla principal de BookStack con la sesión activa. La sección de seguridad de la cuenta muestra que el código utilizado ya no aparece en la lista de códigos disponibles.
       </td>
     </tr>
