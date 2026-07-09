@@ -645,7 +645,8 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-01.png" alt="cpf-02-01">
+        <img width="100%" alt="imagen_2026-07-09_065350417" src="https://github.com/user-attachments/assets/2834d154-891c-4110-b3aa-80487f478e03" />
+<img width="100%" alt="imagen_2026-07-09_065437824" src="https://github.com/user-attachments/assets/2480b7be-8d6f-4f8d-b6ae-9775494418c7" />
         <br>
         Panel de administración de usuarios mostrando el nuevo usuario creado en la lista con su nombre, correo y rol asignado. El mensaje de confirmación "User successfully created." es visible en la parte superior de la pantalla.
       </td>
@@ -687,7 +688,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-02.png" alt="cpf-02-02">
+        <img width="100%" alt="imagen_2026-07-09_065604207" src="https://github.com/user-attachments/assets/0272bd71-29a3-4217-bac9-b6a414ab2ab9" />
         <br>
         Formulario de creación de usuario con el campo "Name" vacío y el mensaje de error "The name field is required." resaltado en rojo debajo del campo. Los campos de correo y contraseña mantienen los valores ingresados.
       </td>
@@ -729,7 +730,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-03.png" alt="cpf-02-03">
+        <img width="100%" alt="imagen_2026-07-09_065727545" src="https://github.com/user-attachments/assets/bd7ee5c4-2413-4b3f-a8e0-19b04ae29e8d" />
         <br>
         Formulario de alta con el campo de correo conteniendo una dirección ya registrada y el mensaje de error "The email has already been taken." destacado en rojo. La lista de usuarios no muestra un registro duplicado.
       </td>
@@ -771,7 +772,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-04.png" alt="cpf-02-04">
+        <img width="100%" alt="imagen_2026-07-09_065919551" src="https://github.com/user-attachments/assets/959d36c6-fa42-44ce-b152-44baeb02e74a" />
         <br>
         Formulario de alta con un valor de correo sin formato válido (sin @ o sin dominio) y el mensaje de error "The email must be a valid email address." visible bajo el campo de correo electrónico.
       </td>
@@ -813,7 +814,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-05.png" alt="cpf-02-05">
+        <img width="100%" alt="imagen_2026-07-09_070014328" src="https://github.com/user-attachments/assets/b7473244-5889-49f3-a31e-175380cd6b9e" />
         <br>
         Formulario de creación de usuario con el campo de contraseña con un valor corto y el mensaje de error "The password must be at least 8 characters." resaltado en rojo. No se produce redirección a la lista de usuarios.
       </td>
@@ -855,7 +856,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-06.png" alt="cpf-02-06">
+        <img width="100%" alt="imagen_2026-07-09_070543726" src="https://github.com/user-attachments/assets/614d4c8c-bbc5-4cc6-a73e-8c2d8fa34781" />
         <br>
         Pantalla de configuración de contraseña desde el enlace de invitación con los campos "Password" y "Confirm Password" completados. El resultado muestra la pantalla principal de BookStack con la sesión del nuevo usuario invitado activa.
       </td>
@@ -897,7 +898,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-07.png" alt="cpf-02-07">
+        <img width="100%" alt="imagen_2026-07-09_071401359" src="https://github.com/user-attachments/assets/36c46346-db38-4b7b-93b2-5bcbb1dbfff3" />
         <br>
         Pantalla mostrando el mensaje de error de invitación inválida o expirada. El formulario para establecer contraseña no es accesible y el sistema redirige al login sin conceder acceso al nuevo usuario.
       </td>
@@ -939,7 +940,7 @@ Esta numeración permite agregar nuevos casos dentro de un módulo sin renumerar
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-02-08.png" alt="cpf-02-08">
+        <img width="100%" alt="imagen_2026-07-09_071703806" src="https://github.com/user-attachments/assets/79cab0b9-1c43-4620-a132-b464ab0a93de" />
         <br>
         Pantalla de login de BookStack mostrando únicamente el formulario de acceso con campos de correo y contraseña, sin ningún enlace o botón de registro público. La opción "Sign up" no es visible en ninguna parte de la pantalla.
       </td>
