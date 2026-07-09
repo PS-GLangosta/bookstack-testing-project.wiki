@@ -4464,7 +4464,6 @@ CPF-07-15
       <td colspan="5">
         <img width="1918" height="887" alt="11-01-01" src="https://github.com/user-attachments/assets/bd4aeea5-9dbb-4461-9e04-f38b67e9cb10" />
         <img width="1918" height="907" alt="11-01-02" src="https://github.com/user-attachments/assets/93ad9ff3-de08-4327-b4e0-2322d804e0b7" />
-        <img width="1918" height="898" alt="11-01-03" src="https://github.com/user-attachments/assets/a4724c88-d07e-44b7-bd50-e37d60c56973" />
       </td>
     </tr>
   </tbody>
