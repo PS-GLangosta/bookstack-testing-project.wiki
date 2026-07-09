@@ -2635,7 +2635,8 @@ CPF-07-01
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-01.png" alt="cpf-07-01">
+        <img width="1051" height="897" alt="CPF-07-01" src="https://github.com/user-attachments/assets/0767d0e8-bd34-4889-b4ec-4f89ee25772b" />
+        <img width="1480" height="862" alt="CPF-07-01b" src="https://github.com/user-attachments/assets/4e0986b0-3e39-43b4-83e4-18d8807661c4" />
         <br>
         Se espera ver el formulario "Create New Role" completado y luego el listado de roles con "Test Role" y su descripción. Pendiente de adjuntar captura real.
       </td>
@@ -2668,13 +2669,15 @@ CPF-07-02
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-02.png" alt="cpf-07-02">
+        <img width="1142" height="872" alt="CPF-07-02a" src="https://github.com/user-attachments/assets/00825638-c9a0-4bc0-b9ac-ea4419613ce0" />
+        <img width="1176" height="780" alt="CPF-07-02b" src="https://github.com/user-attachments/assets/e74fd921-51a3-402e-b253-67b547fd4836" />
         <br>
         Se espera ver el formulario de creación de rol con un mensaje de error bajo el campo "Display Name" y sin redirección. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-03
 
 <table>
@@ -2701,13 +2704,14 @@ CPF-07-03
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-03.png" alt="cpf-07-03">
+        <img width="1152" height="822" alt="CPF-07-03" src="https://github.com/user-attachments/assets/72cd9e10-8fb3-44b9-bd5b-8b263a0a3c45" />
         <br>
         Pendiente de adjuntar captura y de determinar si el sistema bloquea o permite el nombre repetido.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-04
 
 <table>
@@ -2734,13 +2738,16 @@ CPF-07-04
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-04.png" alt="cpf-07-04">
+        <img width="1162" height="806" alt="CPF-07-04a" src="https://github.com/user-attachments/assets/82f6cb26-5741-4f63-942b-bcdbc1d92365" />
+        <img width="1295" height="857" alt="CPF-07-04b" src="https://github.com/user-attachments/assets/020e12e1-24bd-4136-831a-2269aea10554" />
+        <img width="1440" height="827" alt="CPF-07-04c" src="https://github.com/user-attachments/assets/8ebe8f61-e0ed-4c7a-bf08-0fdcd7852f2f" />
         <br>
         Se espera ver la página del contenido devolviendo "Page not found" (404) tras quitar el permiso al rol. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-05
 
 <table>
@@ -2767,13 +2774,15 @@ CPF-07-05
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-05.png" alt="cpf-07-05">
+        <img width="1240" height="872" alt="CPF-07-05a" src="https://github.com/user-attachments/assets/99b01372-7310-4073-8555-2916bb577cbe" />
+        <img width="1505" height="852" alt="CP-07-05b" src="https://github.com/user-attachments/assets/208605c2-3a97-4c3c-8254-49d3558ffccc" />
         <br>
         Se espera ver el mensaje "Role successfully deleted" en /settings/roles tras confirmar el borrado. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-06
 
 <table>
@@ -2800,13 +2809,14 @@ CPF-07-06
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-06.png" alt="cpf-07-06">
+        <img width="1457" height="676" alt="CPF-07-06" src="https://github.com/user-attachments/assets/39a6073a-7989-4c01-969a-d5c525804dfd" />
         <br>
         Se espera ver el mensaje "This role is a system role and cannot be deleted" en la página de confirmación de borrado. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-07
 
 <table>
@@ -2833,13 +2843,15 @@ CPF-07-07
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-07.png" alt="cpf-07-07">
+        <img width="1120" height="702" alt="CPF-07-07" src="https://github.com/user-attachments/assets/0b9ea04d-2201-4983-a9a7-26076c56b498" />
+        <img width="1451" height="866" alt="CPF-07-07b" src="https://github.com/user-attachments/assets/8a3a2e22-ea02-4ce1-a3c9-3d131fe564b3" />
         <br>
-        Se espera ver el botón "Create New Book" ausente antes del permiso y presente después, junto con el libro creado. Pendiente de adjuntar captura real.
+        Ausencia de create new book
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-08
 
 <table>
@@ -2866,13 +2878,14 @@ CPF-07-08
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-08.png" alt="cpf-07-08">
+        <img width="1907" height="882" alt="CPF-07-08" src="https://github.com/user-attachments/assets/63f59c6a-b3fb-49b1-a0c5-0f3c59aa49e3" />
         <br>
         Se espera ver la redirección a la página de inicio al intentar acceder a /settings/users sin el permiso. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-09
 
 <table>
@@ -2899,13 +2912,15 @@ CPF-07-09
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-09.png" alt="cpf-07-09">
+        <img width="1917" height="936" alt="CPF-07-09a" src="https://github.com/user-attachments/assets/c79c748a-c574-4c2f-953a-b11110349482" />
+        <img width="1917" height="912" alt="CPF-07-09b" src="https://github.com/user-attachments/assets/c518bd94-cb0d-44df-bcd6-e1e8095400f5" />
         <br>
         Se espera ver el botón "Edit" ausente sobre un libro ajeno y presente sobre uno propio tras asignar el permiso correspondiente. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-10
 
 <table>
@@ -2932,13 +2947,14 @@ CPF-07-10
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-10.png" alt="cpf-07-10">
+        <img width="1917" height="930" alt="CPF-07-10" src="https://github.com/user-attachments/assets/5169a9c8-e43f-4ae0-8c8c-71e99a6185f9" />
         <br>
         Se espera ver la redirección a la página de inicio al ingresar directamente la URL /settings/roles/1 sin el permiso. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
+
 CPF-07-11 — (caso nuevo, no estaba en la lista original)
 
 <table>
@@ -2965,14 +2981,17 @@ CPF-07-11 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-11.png" alt="cpf-07-11">
+        <img width="1107" height="512" alt="CPF-07-11" src="https://github.com/user-attachments/assets/b38a11a4-c02d-4a0e-8723-ce66d7139cea" />
+        <img width="1097" height="485" alt="CPF-07-11b" src="https://github.com/user-attachments/assets/dd9c67bc-edae-4f16-9a74-d712738f34f8" />
+        <img width="1427" height="852" alt="CPF-07-11c" src="https://github.com/user-attachments/assets/de93bd10-6f14-4c7d-8afd-5804c036bfd9" />
+        <img width="1167" height="852" alt="CPF-07-11d" src="https://github.com/user-attachments/assets/e9396afa-8b81-4d40-aa44-fb9cdf729059" />
         <br>
         Se espera ver el selector de "rol de migración" en la pantalla de confirmación de borrado, y luego el usuario reasignado al nuevo rol. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-07-12 — (caso nuevo, no estaba en la lista original)
+CPF-07-12
 
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -2998,14 +3017,14 @@ CPF-07-12 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-12.png" alt="cpf-07-12">
+        <img width="1572" height="855" alt="CPF-07-12" src="https://github.com/user-attachments/assets/eeb3ab8b-e495-4814-931e-cbc3656d37ca" />
         <br>
         Se espera ver el mensaje "This user is the only user assigned to the administrator role" tras el intento de reasignación. Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-07-13 — (caso nuevo, no estaba en la lista original)
+CPF-07-13
 
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -3031,14 +3050,16 @@ CPF-07-13 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-13.png" alt="cpf-07-13">
+        <img width="1211" height="587" alt="CPF-07-13a" src="https://github.com/user-attachments/assets/385839b5-9be3-47f1-bb0f-3fb8769ac8e0" />
+        <img width="1462" height="792" alt="CPF-07-13b" src="https://github.com/user-attachments/assets/c34b6843-afbb-4dea-8614-c3553aa3d867" />
         <br>
         Este caso se valida a nivel de base de datos, no de interfaz; puede documentarse con la vista de "página eliminada exitosamente" como evidencia indirecta. Pendiente de definir con el equipo si aplica captura.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-07-14 — (caso nuevo, no estaba en la lista original)
+
+CPF-07-14
 
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -3064,14 +3085,17 @@ CPF-07-14 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-14.png" alt="cpf-07-14">
+        <img width="1167" height="821" alt="CPF-07-14a" src="https://github.com/user-attachments/assets/b6751768-bc80-4ca7-8aef-ef8a46f9ee84" />
+        <img width="1146" height="767" alt="CPF-07-14b" src="https://github.com/user-attachments/assets/b823b8b3-ad8c-40f5-b090-7aaa670d18d6" />
+        <img width="1492" height="862" alt="CPF-07-14c" src="https://github.com/user-attachments/assets/b0116ed0-f74e-49ff-b0ff-cdf50ecf4d76" />
         <br>
         Se espera ver el formulario de nuevo rol con el campo de nombre precargado como "{rol origen} (Copy)". Pendiente de adjuntar captura real.
       </td>
     </tr>
   </tbody>
 </table>
-CPF-07-15 — (caso nuevo, no estaba en la lista original)
+
+CPF-07-15
 
 <table>
   <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
@@ -3097,7 +3121,8 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img src="images/functional-tests/run/bookstack/cpf-07-15.png" alt="cpf-07-15">
+        <img width="1257" height="847" alt="CPF-07-15a" src="https://github.com/user-attachments/assets/016d2ee9-ea2b-4e7d-a5fc-b76dd3397a77" />
+        <img width="1137" height="727" alt="CPF-07-15b" src="https://github.com/user-attachments/assets/6b6be534-3c46-4cb8-973d-95f234c08509" />
         <br>
         Nota: este campo solo es visible cuando el método de autenticación configurado es OIDC/LDAP; con autenticación estándar el campo no aparece en el formulario. Pendiente de adjuntar captura real.
       </td>
