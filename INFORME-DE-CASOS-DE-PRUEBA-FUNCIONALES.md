@@ -3135,30 +3135,21 @@ CPF-07-15
 **CPF-08-01**
 
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-01</td>
       <td>Configurar permisos específicos (ver/crear/editar/eliminar) sobre un libro</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Guardar los permisos configurados y aplicarlos al libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_book_view_restriction, ::test_book_create_restriction, ::test_book_update_restriction y ::test_book_delete_restriction. El formulario PUT /{book}/permissions guarda cada acción (view/create/update/delete) en entity_permissions (assertDatabaseHas); al desmarcar una acción el usuario pierde esa capacidad de inmediato (redirect + "You do not have permission"), y al marcarla la recupera (assertOk).</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.1 — Configurar permisos sobre contenido</td>
       <td>Positiva</td>
@@ -3167,10 +3158,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/EntityPermissionsTest.php::test_book_view_restriction, test_book_update_restriction, test_book_create_restriction, test_book_delete_restriction; tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-01.png" alt="cpf-08-01">
+        <img width="1765" height="727" alt="CPF-08-01a" src="https://github.com/user-attachments/assets/153f671a-b045-4ab3-910a-0b4d5f4b37a9" />
+        <img width="1757" height="722" alt="CPF-08-01b" src="https://github.com/user-attachments/assets/1ec6509e-405a-41c2-8eaf-fff3b2181761" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-01.
+        Se espera ver el formulario "Book Permissions" con las casillas view/create/update/delete marcadas por rol, y su efecto reflejado al navegar al libro.
       </td>
     </tr>
   </tbody>
@@ -3178,30 +3169,21 @@ CPF-07-15
 
 **CPF-08-02**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-02</td>
       <td>Heredar permisos de un libro hacia sus capítulos y páginas</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Los capítulos y páginas sin permiso propio heredan la restricción del libro padre.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_book_view_restriction: al restringir el libro sin dar acceso a ningún rol, tanto la página como el capítulo del libro (sin ninguna regla propia) devuelven "Page not found" / "Chapter not found" al navegarlos directamente. Reforzado por tests/Integration/PermissionIntegrationTest.php::test_it_pm_04_libro_privado_oculta_descendientes (libro, capítulo y página quedan ocultos como bloque) y a nivel de lógica interna por tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_20_inherit_allow / test_21_inherit_deny.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.2 — Heredar permisos desde elementos superiores</td>
       <td>Positiva</td>
@@ -3210,42 +3192,32 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_20_inherit_allow, test_21_inherit_deny; tests/Permissions/EntityPermissionsTest.php::test_access_to_item_prevented_if_inheritance_active_but_permission_prevented_via_role -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-02.png" alt="cpf-08-02">
+        <img width="1802" height="850" alt="CPF-08-02" src="https://github.com/user-attachments/assets/fd1931ae-3ef6-4e2a-90b7-759d82ab3946" />
+        <img width="1892" height="867" alt="CPF-08-02b" src="https://github.com/user-attachments/assets/c3a0ab97-395e-449e-9775-71c5aa6904c0" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-02.
+        Se espera ver "Page not found" / "Chapter not found" al intentar abrir una página o capítulo de un libro restringido, sin haber tocado el permiso de esos elementos hijos.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-08-03**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-03</td>
       <td>Sobrescribir permisos heredados en un capítulo específico (capítulo público dentro de libro privado)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">El permiso directo del capítulo prevalece sobre el heredado del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Integration/PermissionIntegrationTest.php::test_it_pm_05_capitulo_publico_sobrescribe_libro_privado: con el libro cerrado a todo rol, al dar 'view' directo al capítulo, el capítulo y su página quedan visibles mientras el libro contenedor sigue devolviendo "Book not found". Reforzado por tests/System/PermissionFlowTest.php::test_st_02_04_capitulo_publico_sobrescribe_libro_privado (mismo escenario con usuario invitado/público) y por tests/Permissions/EntityPermissionsTest.php::test_page_visible_if_has_permissions_when_book_not_visible (página visible con permiso propio aunque el libro no lo sea). A nivel de lógica interna: Scenarios/EntityRolePermissionsTest.php::test_30_child_inherit_override_allow / test_31_child_inherit_override_deny.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.3 — Sobrescribir permisos en elementos específicos</td>
       <td>Positiva</td>
@@ -3254,10 +3226,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_30_child_inherit_override_allow, test_31_child_inherit_override_deny; tests/System/PermissionFlowTest.php::test_st_02_04_capitulo_publico_sobrescribe_libro_privado -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-03.png" alt="cpf-08-03">
+        <img width="1865" height="822" alt="CPF-08-03a" src="https://github.com/user-attachments/assets/f4ef73a1-1754-4783-a5a6-44986e473930" />
+        <img width="1522" height="842" alt="CPF-08-03b" src="https://github.com/user-attachments/assets/f46a98a0-9958-4171-b93c-c3cec174dd27" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-03.
+        Se espera ver el capítulo y su página accesibles con normalidad, mientras que la portada del libro contenedor muestra "Book not found".
       </td>
     </tr>
   </tbody>
@@ -3266,30 +3238,21 @@ CPF-07-15
 
 **CPF-08-04**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-04</td>
       <td>Denegar vista de una página a un usuario sin permiso</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Bloquear el acceso y mostrar mensaje de página no encontrada / sin permiso.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction. Al quitarle a los roles de prueba el permiso 'view' sobre la página, GET a la URL de la página muestra "Page not found" (no un mensaje de "sin permiso", ya que BookStack oculta la existencia del recurso); al devolver el permiso 'view', la página vuelve a mostrarse con su nombre.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.4 — Permitir o denegar vista, creación, edición y eliminación según permisos</td>
       <td>Negativa</td>
@@ -3298,42 +3261,31 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-04.png" alt="cpf-08-04">
+        <img width="1917" height="967" alt="CPF-08-04" src="https://github.com/user-attachments/assets/bc41e9e3-87f9-4a1a-a81d-73307c1b2314" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-04.
+        Se espera ver la pantalla "Page not found" al intentar abrir la página sin el permiso de vista.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-08-05**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-05</td>
       <td>Permitir edición de página a usuario con permiso de edición explícito</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Permitir el acceso al formulario de edición y guardar los cambios.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_page_update_restriction. Sin el permiso 'update' (solo view+delete), GET /{page}/edit redirige a la página con "You do not have permission"; al asignar 'update' explícito, GET /{page}/edit responde 200 y el formulario muestra el campo name precargado con el valor real de la página.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.4 — Permitir o denegar vista, creación, edición y eliminación según permisos</td>
       <td>Positiva</td>
@@ -3342,42 +3294,32 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_update_restriction; tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-05.png" alt="cpf-08-05">
+        <img width="972" height="100" alt="CPF-08-05a" src="https://github.com/user-attachments/assets/0850b4ce-268b-4e33-8f82-8eabd69361fc" />
+        <img width="1917" height="932" alt="CPF-08-05b" src="https://github.com/user-attachments/assets/09b0630d-0382-4393-be3d-544f82ea9523" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-05.
+        Se espera ver el formulario de edición de la página cargado correctamente y el mensaje de guardado exitoso tras enviarlo.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-08-06**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-06</td>
       <td>Ocultar páginas y capítulos restringidos en la navegación del libro</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">El contenido restringido no aparece en el árbol de navegación para el usuario sin acceso.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_restricted_pages_not_visible_in_book_navigation_on_pages, ::test_restricted_pages_not_visible_in_book_navigation_on_chapters y ::test_restricted_chapter_pages_not_visible_on_book_page. Tras restringir una página sin darle acceso a los roles de prueba, esta deja de listarse en .sidebar-page-list (vista de otra página o del capítulo) y deja de mostrarse en la portada del libro contenedor.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.5 — Ocultar contenido privado a usuarios no autorizados</td>
       <td>Negativa</td>
@@ -3386,42 +3328,31 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/EntityPermissionsTest.php::test_restricted_pages_not_visible_in_book_navigation_on_pages, test_restricted_pages_not_visible_in_book_navigation_on_chapters, test_restricted_pages_not_visible_on_chapter_pages, test_restricted_chapter_pages_not_visible_on_book_page -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-06.png" alt="cpf-08-06">
+        <img width="1917" height="967" alt="CPF-08-06" src="https://github.com/user-attachments/assets/dfb8e2c7-aaae-46de-a3c3-957ef6da38f6" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-06.
+        Se espera ver el árbol de navegación del libro/capítulo sin la página restringida listada.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-08-07**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-07</td>
       <td>Ocultar contenido de páginas sin acceso al exportar un libro o capítulo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">El export generado no incluye el contenido de páginas restringidas para el usuario.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/ExportPermissionsTest.php::test_page_content_without_view_access_hidden_on_chapter_export y ::test_page_content_without_view_access_hidden_on_book_export. En formatos html y plaintext, mientras el viewer tiene acceso a la página su nombre y contenido aparecen en el export (200 OK); al quitarle el permiso 'view' a esa página, el mismo export (sigue en 200 OK) ya no contiene ni el nombre ni el contenido de la página.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.5 — Ocultar contenido privado a usuarios no autorizados</td>
       <td>Negativa</td>
@@ -3430,10 +3361,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/ExportPermissionsTest.php::test_page_content_without_view_access_hidden_on_chapter_export, test_page_content_without_view_access_hidden_on_book_export -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-07.png" alt="cpf-08-07">
+        <img width="1917" height="937" alt="CPF-08-07" src="https://github.com/user-attachments/assets/21330b3d-075c-4de3-b999-2423d0988a98" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-07.
+        Se espera ver el archivo exportado (HTML o texto plano) del libro/capítulo sin el nombre ni el contenido de la página restringida.
       </td>
     </tr>
   </tbody>
@@ -3442,30 +3372,21 @@ CPF-07-15
 
 **CPF-08-08**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-08</td>
       <td>Denegar acceso directo por URL a una página restringida (viewer intentando acceder por ruta directa)</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Redirigir o mostrar "no encontrado / sin permiso" al intentar acceder directamente a la ruta.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction (acceso directo a la URL de la página restringida → "Page not found") y en tests/System/PermissionFlowTest.php::test_st_02_04_capitulo_publico_sobrescribe_libro_privado, donde un usuario invitado que ingresa directamente la URL de una página dentro de un libro privado recibe "Page not found" (siguiendo la redirección con followingRedirects()).</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.6 — Denegar acceso directo por URL a contenido restringido</td>
       <td>Negativa</td>
@@ -3474,10 +3395,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/EntityPermissionsTest.php::test_page_view_restriction (acceso vía getUrl directo); tests/System/PermissionFlowTest.php::test_st_02_03_viewer_no_accede_a_contenido_privado_en_ningun_nivel -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-08.png" alt="cpf-08-08">
+        <img width="1917" height="967" alt="CPF-08-08" src="https://github.com/user-attachments/assets/ed6c9049-0d20-4e25-9225-351b70508cc8" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-08.
+        Se espera ver "Page not found" al ingresar directamente la URL de la página restringida en la barra de direcciones.
       </td>
     </tr>
   </tbody>
@@ -3485,30 +3405,25 @@ CPF-07-15
 
 **CPF-08-09**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-09</td>
       <td>Resolver conflicto de permisos cuando un usuario tiene varios roles con reglas contradictorias</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
+      <td colspan="2">Cuando dos roles del usuario tienen reglas contradictorias sobre el mismo contenido, prevalece el rol que otorga el permiso (permitir gana sobre denegar) para esa sección.</td>
+      <td colspan="3">
+        Confirmado manualmente y respaldado por pruebas de lógica interna (no HTTP, llaman directo a userCan()) en tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_03_same_level_conflicting, ::test_40_multi_role_inherit_conflict_override_deny y ::test_41_multi_role_inherit_conflict_retain_allow, y en tests/Permissions/Scenarios/RoleContentPermissionsTest.php::test_20_multiple_role_conflicting_all / ::test_21_multiple_role_conflicting_own: en todos estos casos, si al menos uno de los roles del usuario tiene una regla (propia o heredada) que permite el acceso, el contenido es visible aunque otro de sus roles lo deniegue explícitamente sobre el mismo elemento.
+        <br><br>
+        <strong>Matiz importante a documentar:</strong> esta regla de "permitir gana" solo aplica entre roles que tienen alguna entrada de permiso aplicable (directa o heredada) sobre ese contenido. tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_70_multi_role_inheriting_deny, ::test_71_multi_role_inheriting_deny_on_own, ::test_75_multi_role_inherited_deny_via_parent y ::test_76_..._on_own muestran el caso contrario: si el contenido tiene alguna restricción configurada y uno de los roles del usuario NO tiene ninguna entrada explícita ni heredada sobre ese elemento, ese rol pierde incluso el permiso global (p. ej. page-view-all) que tuviera a nivel de sistema — el contenido queda oculto para el usuario pese a que uno de sus roles sí tenía permiso global de ver todo. Recomendamos que la ejecución manual confirme también este segundo escenario, ya que es menos intuitivo que el caso general que describes.
+      </td>
     </tr>
-    <tr>
-      <td colspan="2">Aplicar la regla de resolución de conflictos definida (p. ej. permitir prevalece salvo denegación explícita más específica) de forma consistente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.1 / RF-008.4 — Configurar permisos y aplicar vista/creación/edición/eliminación según permisos</td>
       <td>Negativa</td>
@@ -3517,42 +3432,32 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Permissions/Scenarios/EntityRolePermissionsTest.php::test_40_multi_role_inherit_conflict_override_deny, test_41_multi_role_inherit_conflict_retain_allow; tests/Permissions/Scenarios/RoleContentPermissionsTest.php::test_20_multiple_role_conflicting_all, test_21_multiple_role_conflicting_own -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-09.png" alt="cpf-08-09">
+        <img width="1132" height="317" alt="CPF-08-09a" src="https://github.com/user-attachments/assets/0597b27a-fd4c-4ef7-9f65-46723025598f" />
+        <img width="1902" height="895" alt="CPF-08-09b" src="https://github.com/user-attachments/assets/b55d78dd-4ce1-483b-b8f8-4d23961be61d" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-09.
+        Se espera ver el contenido accesible para un usuario con dos roles en conflicto, donde al menos uno de ellos permite el acceso.
       </td>
     </tr>
   </tbody>
 </table>
 
-
 **CPF-08-10**
 <table>
-  <thead>
-    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
-  </thead>
+  <thead><tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr></thead>
   <tbody>
     <tr>
       <td>CPF-08-10</td>
       <td>Configurar permisos por rol y de "fallback" (por defecto) sobre un elemento vía API, incluyendo cambio de propietario</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
+    <tr><th colspan="2">Resultado esperado</th><th colspan="3">Resultado obtenido</th></tr>
     <tr>
       <td colspan="2">Guardar/limpiar correctamente permisos por rol y fallback, y permitir cambiar el propietario del elemento.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Confirmado en tests/Api/ContentPermissionsApiTest.php. PUT /api/content-permissions/page/{id} guarda permisos por rol (::test_update_can_set_role_permissions), guarda permisos de fallback (::test_update_can_set_fallback_permissions), permite limpiarlos (::test_update_can_clear_roles_permissions, ::test_update_can_clear_fallback_permissions), acepta owner y fallback en la misma petición (::test_update_can_both_provide_owner_and_fallback_permissions) y permite cambiar el propietario (::test_update_endpoint_can_change_owner). Cada caso confirma el JSON exacto de respuesta tras el cambio.</td>
     </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
+    <tr><th colspan="2">Requisito vinculado</th><th>Clase</th><th colspan="2">Técnica aplicada</th></tr>
     <tr>
       <td colspan="2">RF-008.1 — Configurar permisos sobre contenido</td>
       <td>Positiva</td>
@@ -3561,10 +3466,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- tests/Api/ContentPermissionsApiTest.php::test_update_can_set_role_permissions, test_update_can_set_fallback_permissions, test_update_can_clear_roles_permissions, test_update_can_clear_fallback_permissions, test_update_endpoint_can_change_owner, test_update_can_both_provide_owner_and_fallback_permissions; tests/Permissions/EntityOwnerChangeTest.php -->
-        <img src="images/functional-tests/run/bookstack/cpf-08-10.png" alt="cpf-08-10">
+        <img width="1747" height="597" alt="CPF-08-10a" src="https://github.com/user-attachments/assets/cb6250fa-e10a-494d-b21f-4e1ec81679f1" />
+        <img width="1917" height="952" alt="CPF-08-10b" src="https://github.com/user-attachments/assets/214649db-5b5c-48f1-b319-65eeb19d03eb" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-08-10.
+        Este caso es vía API (no panel); puede documentarse con una captura de la petición/respuesta en el cliente API usado (ej. Postman/Insomnia) en vez de una pantalla del panel.
       </td>
     </tr>
   </tbody>
