@@ -3892,7 +3892,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-01" src="images/functional-tests/run/bookstack/cpf-10-01.png">
+        <img width="1918" height="901" alt="10-01" src="https://github.com/user-attachments/assets/d6318104-f912-47fb-b2da-a70f5d5abc46" />
       </td>
     </tr>
   </tbody>
@@ -3932,7 +3932,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-02" src="images/functional-tests/run/bookstack/cpf-10-02.png">
+        <img width="1918" height="897" alt="10-02" src="https://github.com/user-attachments/assets/2aa22a7a-95e0-49f8-b5b9-3d5f02cb2c35" />
       </td>
     </tr>
   </tbody>
@@ -3972,7 +3972,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-03" src="images/functional-tests/run/bookstack/cpf-10-03.png">
+        <img width="1918" height="897" alt="10-03" src="https://github.com/user-attachments/assets/ee1b8f67-4777-4014-8c9b-3e0e62e26bbc" />
       </td>
     </tr>
   </tbody>
@@ -4012,7 +4012,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-04" src="images/functional-tests/run/bookstack/cpf-10-04.png">
+        <img width="1918" height="887" alt="10-04" src="https://github.com/user-attachments/assets/af0e778c-516f-4253-9fd0-dab2b45cc06f" />
       </td>
     </tr>
   </tbody>
@@ -4052,7 +4052,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-05" src="images/functional-tests/run/bookstack/cpf-10-05.png">
+        <img width="1918" height="941" alt="10-05" src="https://github.com/user-attachments/assets/3db8f3b6-b419-4c86-98db-06f2da7d065c" />
       </td>
     </tr>
   </tbody>
@@ -4092,7 +4092,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-06" src="images/functional-tests/run/bookstack/cpf-10-06.png">
+        <img width="1918" height="897" alt="10-06" src="https://github.com/user-attachments/assets/a651cc9a-8638-46ed-b6e8-6aa8a8a5584e" />
       </td>
     </tr>
   </tbody>
@@ -4132,7 +4132,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-07" src="images/functional-tests/run/bookstack/cpf-10-07.png">
+        <img width="1918" height="901" alt="10-07" src="https://github.com/user-attachments/assets/f941dd53-9274-4e32-929b-f6d3ac486346" />
       </td>
     </tr>
   </tbody>
@@ -4172,7 +4172,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-08" src="images/functional-tests/run/bookstack/cpf-10-08.png">
+        <img width="1917" height="895" alt="10-08-01" src="https://github.com/user-attachments/assets/b9706654-547c-4203-9b37-bf69f2e736f6" />
+        <img width="1918" height="887" alt="10-08-02" src="https://github.com/user-attachments/assets/df59ae4e-e170-4c8d-8579-bab917f4b7c2" />
       </td>
     </tr>
   </tbody>
@@ -4212,7 +4213,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-09" src="images/functional-tests/run/bookstack/cpf-10-09.png">
+        <img width="1918" height="905" alt="10-09-01" src="https://github.com/user-attachments/assets/66a92713-c3f1-4526-9f18-3d5fc47a273a" />
+        <img width="1918" height="905" alt="10-09-02" src="https://github.com/user-attachments/assets/d6cb5037-227d-4b86-a1e9-e1a4cf1240af" />
       </td>
     </tr>
   </tbody>
@@ -4252,7 +4254,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-10" src="images/functional-tests/run/bookstack/cpf-10-10.png">
+        <img width="1917" height="887" alt="10-10" src="https://github.com/user-attachments/assets/9f1620e4-dde5-4fc9-ad3d-48ab8d5844f0" />
       </td>
     </tr>
   </tbody>
@@ -4292,7 +4294,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-11" src="images/functional-tests/run/bookstack/cpf-10-11.png">
+        <img width="1918" height="887" alt="10-11-01" src="https://github.com/user-attachments/assets/cde8f092-7182-433e-85f7-9cc1ca5d2e67" />
+        <img width="1918" height="901" alt="10-11-02" src="https://github.com/user-attachments/assets/99ceecc9-434d-441d-b5b0-5c368374beee" />
+        <img width="1918" height="893" alt="10-11-03" src="https://github.com/user-attachments/assets/3a6fcddf-1914-4620-a850-7216149748f7" />
       </td>
     </tr>
   </tbody>
@@ -4332,7 +4336,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-12" src="images/functional-tests/run/bookstack/cpf-10-12.png">
+        <img width="1918" height="893" alt="10-12-01" src="https://github.com/user-attachments/assets/1bd96f42-3781-4c62-ac73-fa2939e21bbf" />
+        <img width="1918" height="898" alt="10-12-02" src="https://github.com/user-attachments/assets/3b0ed04a-e280-4bf9-8599-36c3734e146d" />
+        <img width="1918" height="892" alt="10-12-03" src="https://github.com/user-attachments/assets/67b39a5d-0292-484e-9995-e03f90ce8048" />
       </td>
     </tr>
   </tbody>
@@ -4372,7 +4378,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-13" src="images/functional-tests/run/bookstack/cpf-10-13.png">
+        <img width="1918" height="900" alt="10-13" src="https://github.com/user-attachments/assets/475b47e0-4523-463a-a292-6e5b8d636880" />
       </td>
     </tr>
   </tbody>
@@ -4412,7 +4418,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-10-14" src="images/functional-tests/run/bookstack/cpf-10-14.png">
+        <img width="1918" height="952" alt="10-14-01" src="https://github.com/user-attachments/assets/aa4c944d-658d-42f1-afd1-d55b47d2ef8f" />
+        <img width="1917" height="958" alt="10-14-02" src="https://github.com/user-attachments/assets/10cf4993-6dd8-4fb1-bc34-dd18fbd6317d" />
       </td>
     </tr>
   </tbody>
