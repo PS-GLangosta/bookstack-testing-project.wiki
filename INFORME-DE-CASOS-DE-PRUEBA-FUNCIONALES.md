@@ -4955,7 +4955,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-01" src="images/functional-tests/run/bookstack/cpf-12-01.png">
+        <img width="1918" height="950" alt="12-01-01" src="https://github.com/user-attachments/assets/4917f087-60e2-46b7-8467-3000693835a5" />
+        <img width="1918" height="912" alt="12-01-02" src="https://github.com/user-attachments/assets/525492a4-d6a6-4e18-b000-6ca1673f8865" />
+        <img width="1917" height="902" alt="12-01-03" src="https://github.com/user-attachments/assets/1eb7a7f3-86eb-49c8-95a7-13470339ddb6" />
       </td>
     </tr>
   </tbody>
@@ -4995,7 +4997,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-02" src="images/functional-tests/run/bookstack/cpf-12-02.png">
+        <img width="1918" height="900" alt="12-02" src="https://github.com/user-attachments/assets/610d415c-cc06-47f1-8d88-2fedd5160df7" />
       </td>
     </tr>
   </tbody>
@@ -5035,7 +5037,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-03" src="images/functional-tests/run/bookstack/cpf-12-03.png">
+        <img width="1918" height="947" alt="12-03-01" src="https://github.com/user-attachments/assets/d13b3b3b-d117-4fa4-a4fa-0771fc6e6cb8" />
+        <img width="1917" height="956" alt="12-03-02" src="https://github.com/user-attachments/assets/25600599-6573-4b06-ab19-3f9b9e2dffe0" />
       </td>
     </tr>
   </tbody>
@@ -5075,7 +5078,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-04" src="images/functional-tests/run/bookstack/cpf-12-04.png">
+        <img width="1918" height="972" alt="12-04-01" src="https://github.com/user-attachments/assets/84358379-7799-49b4-a844-818710404e92" />
+        <img width="1918" height="947" alt="12-04-02" src="https://github.com/user-attachments/assets/45f47eb2-1e77-40c8-b11b-0df74dcd02a4" />
       </td>
     </tr>
   </tbody>
@@ -5115,7 +5119,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-05" src="images/functional-tests/run/bookstack/cpf-12-05.png">
+        <img width="1918" height="908" alt="12-05-01" src="https://github.com/user-attachments/assets/25b8bfb4-a577-4bcc-bf56-83f6f8be4360" />
+        <img width="1918" height="917" alt="12-05-02" src="https://github.com/user-attachments/assets/6c075c4d-3fc9-4dfe-9b4f-3863b6a398a7" />
+        <img width="1918" height="911" alt="12-05-03" src="https://github.com/user-attachments/assets/64c321e3-a639-405e-a9d8-2df1f86b5086" />
       </td>
     </tr>
   </tbody>
@@ -5155,7 +5161,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-06" src="images/functional-tests/run/bookstack/cpf-12-06.png">
+        <img width="1918" height="890" alt="12-06-01" src="https://github.com/user-attachments/assets/32db86db-b33e-41e3-90b0-9b843f4f8104" />
+        <img width="1918" height="882" alt="12-06-02" src="https://github.com/user-attachments/assets/97825485-74d5-4bc1-8088-c59d4680ba66" />
       </td>
     </tr>
   </tbody>
@@ -5195,7 +5202,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-07" src="images/functional-tests/run/bookstack/cpf-12-07.png">
+        <img width="1918" height="900" alt="12-07-01" src="https://github.com/user-attachments/assets/bc899280-b3db-4a82-a2ad-d37868b0171c" />
+        <img width="1918" height="906" alt="12-07-02" src="https://github.com/user-attachments/assets/eea20fa0-5cc8-44d4-ae91-4cb5295de636" />
       </td>
     </tr>
   </tbody>
@@ -5235,7 +5243,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-08" src="images/functional-tests/run/bookstack/cpf-12-08.png">
+        <img width="1917" height="907" alt="12-08" src="https://github.com/user-attachments/assets/57f5a7c6-73ba-4ca7-8ce8-61c8dd94e540" />
       </td>
     </tr>
   </tbody>
@@ -5275,7 +5283,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-09" src="images/functional-tests/run/bookstack/cpf-12-09.png">
+        <img width="1918" height="902" alt="12-09" src="https://github.com/user-attachments/assets/c7471ca8-ce11-444d-9ccd-e20bb158f600" />
       </td>
     </tr>
   </tbody>
@@ -5315,7 +5323,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-10" src="images/functional-tests/run/bookstack/cpf-12-10.png">
+        <img width="1918" height="932" alt="12-10-01" src="https://github.com/user-attachments/assets/947dea89-c051-4ea0-8462-11567efb2f61" />
+        <img width="1917" height="940" alt="12-10-02" src="https://github.com/user-attachments/assets/be55affe-1467-4111-9831-3b402c6be9aa" />
       </td>
     </tr>
   </tbody>
@@ -5355,7 +5364,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-11" src="images/functional-tests/run/bookstack/cpf-12-11.png">
+        <img width="1918" height="1000" alt="12-11" src="https://github.com/user-attachments/assets/00023141-1e21-4021-88c8-88735a84912b" />
       </td>
     </tr>
   </tbody>
@@ -5435,7 +5444,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-13" src="images/functional-tests/run/bookstack/cpf-12-13.png">
+        <img width="1918" height="956" alt="12-13-01" src="https://github.com/user-attachments/assets/a191647f-9619-4a96-91e4-6613701ca72a" />
+        <img width="1918" height="907" alt="12-13-02" src="https://github.com/user-attachments/assets/b05f8b89-b93e-4eb7-ab59-0c431a67abda" />
       </td>
     </tr>
   </tbody>
@@ -5475,7 +5485,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-14" src="images/functional-tests/run/bookstack/cpf-12-14.png">
+        <img width="1918" height="932" alt="12-14-01" src="https://github.com/user-attachments/assets/fe5e133e-27f0-4ba6-af68-70b2272c62cb" />
+        <img width="1918" height="955" alt="12-14-02" src="https://github.com/user-attachments/assets/5faedc1e-2068-4cd6-8d13-3beadb8f6739" />
       </td>
     </tr>
   </tbody>
@@ -5515,7 +5526,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-15" src="images/functional-tests/run/bookstack/cpf-12-15.png">
+        <img width="1918" height="1011" alt="12-15-01" src="https://github.com/user-attachments/assets/24274a0b-a430-4625-81dc-33345d4641e8" />
+        <img width="1918" height="995" alt="12-15-02" src="https://github.com/user-attachments/assets/39eee814-89b9-4dac-be75-07d98a255155" />
       </td>
     </tr>
   </tbody>
@@ -5555,7 +5567,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-16" src="images/functional-tests/run/bookstack/cpf-12-16.png">
+        <img width="1918" height="962" alt="12-16" src="https://github.com/user-attachments/assets/c5be39e2-a273-44ae-a282-cb091bfdc929" />
       </td>
     </tr>
   </tbody>
@@ -5595,7 +5607,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-17" src="images/functional-tests/run/bookstack/cpf-12-17.png">
+        <img width="1918" height="907" alt="12-17" src="https://github.com/user-attachments/assets/07cfd89d-6603-4e69-8c7b-6348594e5eb5" />
       </td>
     </tr>
   </tbody>
@@ -5635,7 +5647,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-18" src="images/functional-tests/run/bookstack/cpf-12-18.png">
+        <img width="1918" height="902" alt="12-18" src="https://github.com/user-attachments/assets/d81ef45c-0e4e-43a0-aec0-d6f199288a10" />
       </td>
     </tr>
   </tbody>
@@ -5675,7 +5687,7 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-19" src="images/functional-tests/run/bookstack/cpf-12-19.png">
+        <img width="1918" height="907" alt="12-19" src="https://github.com/user-attachments/assets/a4fb249c-9863-4638-80d0-57d29916b6c6" />
       </td>
     </tr>
   </tbody>
@@ -5715,7 +5727,8 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <img width="100%" alt="cpf-12-20" src="images/functional-tests/run/bookstack/cpf-12-20.png">
+        <img width="1918" height="906" alt="12-20-01" src="https://github.com/user-attachments/assets/d3a73389-ed78-484d-9faf-de94b616d032" />
+        <img width="1918" height="901" alt="12-20-02" src="https://github.com/user-attachments/assets/49b95a6d-04ce-41d1-9d43-a0107e87977a" />
       </td>
     </tr>
   </tbody>
