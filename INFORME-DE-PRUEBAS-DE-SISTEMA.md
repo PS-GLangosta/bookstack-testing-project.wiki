@@ -211,14 +211,13 @@ Los únicos módulos con cobertura 0 % corresponden a código de infraestructura
 
 **Evolución visual:**
 
+```mermaid
+xychart-beta
+    title "Evolución de cobertura por sprint"
+    x-axis ["Sprint 1", "Sprint 2", "Sprint 3", "Sprint 4"]
+    y-axis "Cobertura (%)" 0 --> 100
+    bar [42, 68, 82, 95]
 ```
-Sprint 1  ████████████████░░░░░░░░░░░░░░░░░░░░  42 %
-Sprint 2  ██████████████████████████░░░░░░░░░░  68 %
-Sprint 3  █████████████████████████████████░░░  82 %
-Sprint 4  ██████████████████████████████████████ 95 %
-```
-
----
 
 ## 7. Conclusiones y lecciones aprendidas
 
