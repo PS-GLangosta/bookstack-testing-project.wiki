@@ -5181,23 +5181,18 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
 
 
 **CPF-12-12**
+
 <table>
   <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
+    <tr><th>ID</th><th>Descripción</th><th>Tipo</th><th>Estado</th><th>Defectos</th></tr>
   </thead>
   <tbody>
     <tr>
       <td>CPF-12-12</td>
       <td>Liberar bloqueo de edición al salir correctamente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -5205,7 +5200,7 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
     </tr>
     <tr>
       <td colspan="2">Permitir edición posterior por otro usuario autorizado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Durante la ejecución, el usuario Editor 1 abrió la página en modo edición. Luego, el usuario Editor 2 accedió a la misma página y pudo ingresar al editor. El sistema mostró una advertencia indicando que otro usuario había comenzado a editar la página recientemente y que existía riesgo de sobrescribir cambios. Posteriormente, la edición pudo continuar por el usuario autorizado, cumpliéndose el comportamiento esperado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -5217,15 +5212,12 @@ CPF-07-15 — (caso nuevo, no estaba en la lista original)
       <td>Positiva</td>
       <td colspan="2">Transición de estados, valores límite y pruebas de caso de uso</td>
     </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
+    <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-12-12.png" alt="cpf-12-12">
+        <img width="1517" height="605" alt="image" src="https://github.com/user-attachments/assets/7a299684-f80a-4e0e-a4cd-d79bb32e4e15" />
         <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-12-12.
+        Pantalla de BookStack mostrando al usuario Editor 2 dentro del editor de la misma página, junto con una advertencia de edición reciente por otro usuario, evidenciando el control de concurrencia y la posibilidad de continuar la edición por un usuario autorizado.
       </td>
     </tr>
   </tbody>
