@@ -10549,8 +10549,8 @@ CPF-07-15
       <td>CPF-21-01</td>
       <td>Agregar etiqueta con nombre y valor a una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10558,7 +10558,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar la etiqueta y mostrarla en la vista de la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema guardó correctamente la etiqueta con nombre y valor. Al volver a visualizar la página, la etiqueta apareció asociada al contenido sin perderse después de guardar.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10573,10 +10573,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-01.png" alt="cpf-21-01">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/1537f2d2-458c-40a3-aba5-1219581e2517" />
         <br>
-        Pendiente de adjuntar captura de la página editada con la etiqueta guardada y visible en el contenido.
+        Página editada mostrando la etiqueta guardada con nombre y valor en la sección de etiquetas del contenido.
       </td>
     </tr>
   </tbody>
@@ -10592,16 +10591,16 @@ CPF-07-15
       <td>CPF-21-02</td>
       <td>Agregar etiqueta solo con nombre y sin valor</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Guardar la etiqueta simple si BookStack permite etiquetas sin valor.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Guardar la etiqueta simple si el sistema permite valor vacío.</td>
+      <td colspan="3">BookStack permitió guardar una etiqueta compuesta solo por nombre, sin valor asociado. La etiqueta quedó visible en la página luego de guardar los cambios.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10616,10 +10615,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-02.png" alt="cpf-21-02">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/2a90ff13-947c-4675-9ba6-e0c6afe3a8db" />
         <br>
-        Pendiente de adjuntar captura de la etiqueta simple guardada sin valor asociado.
+        Página mostrando una etiqueta simple guardada únicamente con nombre y sin valor asociado.
       </td>
     </tr>
   </tbody>
@@ -10635,16 +10633,16 @@ CPF-07-15
       <td>CPF-21-03</td>
       <td>Editar etiqueta existente en una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Actualizar el nombre o valor de la etiqueta y reflejar el cambio luego de guardar.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Actualizar nombre o valor de la etiqueta y reflejar el cambio.</td>
+      <td colspan="3">El sistema permitió modificar la etiqueta existente. Después de guardar, el nuevo valor se mostró correctamente en la página y reemplazó al valor anterior.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10659,10 +10657,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-03.png" alt="cpf-21-03">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/b33389f0-928b-400b-bf54-bf728f1ca31b" />
         <br>
-        Pendiente de adjuntar captura del formulario de edición y de la etiqueta actualizada en la página.
+        Página mostrando la etiqueta editada con el nuevo valor guardado correctamente.
       </td>
     </tr>
   </tbody>
@@ -10678,16 +10675,16 @@ CPF-07-15
       <td>CPF-21-04</td>
       <td>Eliminar etiqueta de una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Retirar la etiqueta seleccionada sin eliminar ni modificar el contenido de la página.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Retirar la etiqueta sin eliminar ni modificar el contenido de la página.</td>
+      <td colspan="3">La etiqueta fue retirada correctamente de la página. El contenido principal de la página se mantuvo sin cambios y la etiqueta eliminada dejó de mostrarse en la vista del contenido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10702,10 +10699,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-04.png" alt="cpf-21-04">
+        <img width="1886" height="852" alt="image" src="https://github.com/user-attachments/assets/bbd25487-d513-497c-8953-970261851827" />
         <br>
-        Pendiente de adjuntar captura de la página luego de eliminar la etiqueta.
+        Página visualizada después de guardar, donde la etiqueta eliminada ya no aparece.
       </td>
     </tr>
   </tbody>
@@ -10721,8 +10717,8 @@ CPF-07-15
       <td>CPF-21-05</td>
       <td>Agregar etiqueta a un libro</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10730,7 +10726,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar la etiqueta y mostrarla en la vista del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema guardó la etiqueta asociada al libro. Al volver a la vista del libro, la etiqueta se mostró correctamente como parte de la información del contenido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10745,10 +10741,10 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-05.png" alt="cpf-21-05">
-        <br>
-        Pendiente de adjuntar captura del libro con la etiqueta guardada correctamente.
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/cf98fa78-d5ed-46b4-bb69-63948c4ef4f7" />
+        <br><br>
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/aefa981b-8de6-4cd3-ad04-80eb42a746da" />
+        Vista mostrando la etiqueta guardada en el libro.
       </td>
     </tr>
   </tbody>
@@ -10764,8 +10760,8 @@ CPF-07-15
       <td>CPF-21-06</td>
       <td>Agregar etiqueta a un capítulo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10773,7 +10769,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar la etiqueta y mostrarla en la vista del capítulo.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">BookStack guardó correctamente la etiqueta asociada al capítulo. Al visualizar nuevamente el capítulo, la etiqueta apareció registrada en la información del contenido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10788,10 +10784,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-06.png" alt="cpf-21-06">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/34760cb2-b486-4e53-b7a4-62e51f53a228" />
         <br>
-        Pendiente de adjuntar captura del capítulo con la etiqueta guardada correctamente.
+        Vista del capítulo mostrando la etiqueta guardada.
       </td>
     </tr>
   </tbody>
@@ -10807,8 +10802,8 @@ CPF-07-15
       <td>CPF-21-07</td>
       <td>Agregar etiqueta a un estante</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10816,7 +10811,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Guardar la etiqueta y mostrarla en la vista del estante.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">El sistema permitió agregar una etiqueta al estante y guardó los cambios correctamente. Al volver a visualizar el estante, la etiqueta se mostró asociada al recurso.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10831,10 +10826,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-07.png" alt="cpf-21-07">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/95582c76-78b3-49d9-ba12-53d429f244b7" />
         <br>
-        Pendiente de adjuntar captura del estante con la etiqueta guardada correctamente.
+        Vista del estante mostrando la etiqueta guardada correctamente en la información del recurso.
       </td>
     </tr>
   </tbody>
@@ -10850,16 +10844,16 @@ CPF-07-15
       <td>CPF-21-08</td>
       <td>Buscar contenido mediante etiqueta existente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Mostrar los contenidos asociados a la etiqueta buscada, respetando los permisos de visualización del usuario.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Mostrar los contenidos asociados a la etiqueta, respetando permisos de visualización.</td>
+      <td colspan="3">La búsqueda por etiqueta devolvió el contenido asociado a la etiqueta indicada. El resultado listado correspondió al recurso previamente etiquetado y pudo abrirse correctamente desde la pantalla de búsqueda.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10874,10 +10868,9 @@ CPF-07-15
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-08.png" alt="cpf-21-08">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/31376e51-edb8-4315-baa8-9e674b07a812" />
         <br>
-        Pendiente de adjuntar captura de los resultados de búsqueda filtrados por etiqueta.
+        Pantalla de búsqueda mostrando el contenido asociado a la etiqueta consultada mediante la sintaxis de búsqueda por etiqueta.
       </td>
     </tr>
   </tbody>
@@ -10891,18 +10884,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-21-09</td>
-      <td>Usuario Viewer intenta modificar etiquetas</td>
+      <td>Guardar etiqueta con nombre de longitud extensa</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Fallido</td>
+      <td>El sistema aceptó una etiqueta excesivamente larga sin advertencia, validación ni limitación visible.</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Denegar la edición o no mostrar controles de modificación de etiquetas para el usuario sin permiso.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Rechazar, limitar o advertir el uso de una etiqueta excesivamente larga para evitar problemas de visualización, búsqueda o mantenimiento del contenido.</td>
+      <td colspan="3">BookStack permitió guardar como nombre de etiqueta el texto extenso: <em>“Documento técnico orientado a la planificación, diseño, ejecución y registro de pruebas de software en aplicaciones web. Incluye conceptos de pruebas funcionales, gestión de evidencias, reporte de defectos, trazabilidad y control de calidad del sistema.”</em>. La etiqueta quedó asociada al contenido sin mostrar advertencia, límite de caracteres ni mensaje de validación, por lo que el comportamiento observado fue diferente al esperado para un valor extremo.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10912,15 +10905,14 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
       <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+      <td colspan="2">Valores límite, partición de equivalencia y pruebas de robustez</td>
     </tr>
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-09.png" alt="cpf-21-09">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/fb0b437c-c6a3-483d-9ff9-99c94578653a" />
         <br>
-        Pendiente de adjuntar captura de la vista del usuario Viewer sin controles de edición de etiquetas o con acceso denegado.
+        Página mostrando una etiqueta con nombre excesivamente largo guardada correctamente por el sistema, a pesar de que se esperaba una validación, advertencia o limitación del valor ingresado.
       </td>
     </tr>
   </tbody>
@@ -10934,18 +10926,18 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-21-10</td>
-      <td>Guardar etiqueta con nombre vacío</td>
+      <td>Agregar etiqueta duplicada en el mismo contenido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Fallido</td>
+      <td>El sistema permitió guardar etiquetas duplicadas en el mismo contenido.</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
       <th colspan="3">Resultado obtenido</th>
     </tr>
     <tr>
-      <td colspan="2">Rechazar la etiqueta o impedir guardar el formulario por campo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="2">Impedir, consolidar o evitar la duplicidad exacta de etiquetas dentro del mismo recurso.</td>
+      <td colspan="3">BookStack permitió guardar dos etiquetas idénticas con el mismo nombre <em>estado</em> y el mismo valor <em>revisado</em> dentro del mismo contenido. El sistema no mostró advertencia, validación ni consolidación automática, por lo que se registró una duplicidad exacta en la sección de etiquetas.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10955,15 +10947,14 @@ CPF-07-15
     <tr>
       <td colspan="2">RF-021 — Gestión de etiquetas de contenido</td>
       <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia, valores límite, casos de uso y pruebas negativas</td>
+      <td colspan="2">Partición de equivalencia, pruebas negativas y validación de consistencia de datos</td>
     </tr>
     <tr><th colspan="5">Evidencia</th></tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-21-10.png" alt="cpf-21-10">
+        <img width="1517" height="405" alt="image" src="https://github.com/user-attachments/assets/e3ef6311-06b5-441e-ad95-c769bb9c534f" />
         <br>
-        Pendiente de adjuntar captura del mensaje de validación al intentar guardar una etiqueta sin nombre.
+        Vista del contenido mostrando dos etiquetas idénticas registradas con el mismo nombre y valor, evidenciando que el sistema permite duplicidad exacta dentro del mismo recurso.
       </td>
     </tr>
   </tbody>
