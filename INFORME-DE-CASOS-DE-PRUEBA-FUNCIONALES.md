@@ -8703,7 +8703,12 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="950" alt="19-05-01" src="https://github.com/user-attachments/assets/5da1c00f-3797-424b-b505-7cf3d751b08d" />
+<img width="1917" height="945" alt="19-05-02" src="https://github.com/user-attachments/assets/598f9ff2-3a17-47cb-a634-5fb120513ed6" />
+<img width="1917" height="971" alt="19-05-03" src="https://github.com/user-attachments/assets/f922fe8e-6f29-41e0-a471-988229f8a872" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8750,7 +8755,12 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="945" alt="19-06-01" src="https://github.com/user-attachments/assets/a1a0d902-6ef4-4018-8c48-b57af076f7e4" />
+<img width="1917" height="943" alt="19-06-02" src="https://github.com/user-attachments/assets/16ea633c-fe98-4ac8-8518-af937ff5f12e" />
+<img width="1917" height="952" alt="19-06-03" src="https://github.com/user-attachments/assets/4e820dd3-abda-429c-ab16-d670df821fbb" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8797,7 +8807,10 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="1005" alt="19-07" src="https://github.com/user-attachments/assets/03276490-3da8-4ae2-a681-aa2b66922210" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8844,7 +8857,11 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="957" alt="19-08-01" src="https://github.com/user-attachments/assets/62d4c8ed-8b37-4a2a-a8ee-12b96b969966" />
+<img width="1917" height="945" alt="19-08-02" src="https://github.com/user-attachments/assets/e3f657af-9df8-4d88-b386-84f6771caccd" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8891,7 +8908,13 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="952" alt="19-09-01" src="https://github.com/user-attachments/assets/587adb74-cab5-46fd-b423-d8444bd677a3" />
+<img width="1917" height="948" alt="19-09-02" src="https://github.com/user-attachments/assets/d7364fea-266e-4b0a-afc7-82364abd2069" />
+<img width="1917" height="952" alt="19-09-03" src="https://github.com/user-attachments/assets/aa062511-1c22-4788-a9a2-3f780b17cb3d" />
+<img width="1917" height="950" alt="19-09-04" src="https://github.com/user-attachments/assets/7c8edd64-0377-414e-8cae-cb2e0dfb7591" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8938,7 +8961,10 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="953" alt="19-10" src="https://github.com/user-attachments/assets/ad83397b-d9c0-4b7c-9d1d-fb1230e1d8aa" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -8985,13 +9011,16 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="950" alt="19-11" src="https://github.com/user-attachments/assets/c4a8b2cd-d00f-45e8-b2d8-0e936c3ade64" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-13**
+**CPF-19-12**
 <table>
   <thead>
     <tr>
@@ -9004,7 +9033,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-13</td>
+      <td>CPF-19-12</td>
       <td>Eliminar página y enviarla a papelera</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9032,13 +9061,18 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="957" alt="19-12" src="https://github.com/user-attachments/assets/1166f685-fa5e-4859-ba5b-46e1f2c85a3b" />
+<img width="1917" height="962" alt="19-12-02" src="https://github.com/user-attachments/assets/90522345-2902-40ae-bd39-0fc5f9b9b915" />
+<img width="1917" height="948" alt="19-12-03" src="https://github.com/user-attachments/assets/fb441e7a-c721-4889-b5d1-6a84591698fe" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-14**
+**CPF-19-13**
 <table>
   <thead>
     <tr>
@@ -9051,7 +9085,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-14</td>
+      <td>CPF-19-13</td>
       <td>Eliminar capítulo y enviarlo a papelera</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9079,13 +9113,17 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="957" alt="19-13-01" src="https://github.com/user-attachments/assets/3f5efc64-61ca-4a8a-948f-adc62b7fec2d" />
+<img width="1917" height="951" alt="19-13-02" src="https://github.com/user-attachments/assets/e4ae35e6-099e-474f-a980-701a7c1ef24d" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-15**
+**CPF-19-14**
 <table>
   <thead>
     <tr>
@@ -9098,7 +9136,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-15</td>
+      <td>CPF-19-14</td>
       <td>Eliminar libro y enviarlo a papelera</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9126,13 +9164,18 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="937" alt="19-14-01" src="https://github.com/user-attachments/assets/7e025847-b67b-4598-b40c-e6c243a1ed4e" />
+<img width="1917" height="955" alt="19-14-02" src="https://github.com/user-attachments/assets/3170bcc5-930e-43f2-9387-429a1495cc74" />
+<img width="1917" height="935" alt="19-14-03" src="https://github.com/user-attachments/assets/87f2ba7e-e843-4432-921f-90cf7dcef346" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-16**
+**CPF-19-15**
 <table>
   <thead>
     <tr>
@@ -9145,7 +9188,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-16</td>
+      <td>CPF-19-15</td>
       <td>Consultar papelera como administrador</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9173,13 +9216,16 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="961" alt="19-15" src="https://github.com/user-attachments/assets/d7e70bcf-456e-4054-8300-65472b0aff09" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-17**
+**CPF-19-16**
 <table>
   <thead>
     <tr>
@@ -9192,7 +9238,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-17</td>
+      <td>CPF-19-16</td>
       <td>Restaurar página desde papelera</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9220,13 +9266,18 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="961" alt="19-16-01" src="https://github.com/user-attachments/assets/2c01bd5d-bbc2-4af4-b385-f44ce508f7cb" />
+<img width="1917" height="960" alt="19-16-02" src="https://github.com/user-attachments/assets/b5483895-592f-4c69-88e6-b01b5c935672" />
+<img width="1917" height="955" alt="19-16-03" src="https://github.com/user-attachments/assets/120f0ac1-7677-4def-a113-f093bd90f5b6" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-18**
+**CPF-19-17**
 <table>
   <thead>
     <tr>
@@ -9239,7 +9290,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-18</td>
+      <td>CPF-19-17</td>
       <td>Restaurar libro desde papelera</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9267,13 +9318,19 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="955" alt="19-17-01" src="https://github.com/user-attachments/assets/1140abaa-907f-4e97-b66c-c79eb5fb2358" />
+<img width="1917" height="942" alt="19-17-02" src="https://github.com/user-attachments/assets/a156cf95-d2a7-4d82-b9cb-aab27baf9dc2" />
+<img width="1917" height="948" alt="19-17-03" src="https://github.com/user-attachments/assets/0c718538-c373-45c4-911d-f4e36eb25441" />
+<img width="1917" height="961" alt="19-17-04" src="https://github.com/user-attachments/assets/42fade75-d2a9-4e2b-b7aa-43f2a5ee73eb" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-19**
+**CPF-19-18**
 <table>
   <thead>
     <tr>
@@ -9286,7 +9343,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-19</td>
+      <td>CPF-19-18</td>
       <td>Eliminar definitivamente una página</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9314,13 +9371,18 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="971" alt="19-18-01" src="https://github.com/user-attachments/assets/ecaf7e1d-2bbf-471f-8451-aa5448c8ce4f" />
+<img width="1917" height="953" alt="19-18-02" src="https://github.com/user-attachments/assets/e820262b-cc5f-4778-8daf-a14e4ddf04d8" />
+<img width="1917" height="955" alt="19-18-03" src="https://github.com/user-attachments/assets/f4cd3dcb-b04a-4067-87ad-e3baf50a8cdd" />
+
+</td>
     </tr>
   </tbody>
 </table>
 
 
-**CPF-19-20**
+**CPF-19-19**
 <table>
   <thead>
     <tr>
@@ -9333,7 +9395,7 @@ CPF-07-15
   </thead>
   <tbody>
     <tr>
-      <td>CPF-19-20</td>
+      <td>CPF-19-19</td>
       <td>Usuario sin permiso intenta restaurar contenido</td>
       <td>Manual</td>
       <td>Exitoso</td>
@@ -9361,7 +9423,71 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5"></td>
+      <td colspan="5">
+<img width="1917" height="1013" alt="19-19" src="https://github.com/user-attachments/assets/d1fac4cf-4009-4d82-b1b2-79bdb185ea80" />
+</td>
+    </tr>
+  </tbody>
+</table>
+
+
+**CPF-19-20**
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Descripción</th>
+      <th>Tipo</th>
+      <th>Estado</th>
+      <th>Defectos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CPF-19-20</td>
+      <td>Restaurar contenido cuyo padre fue eliminado</td>
+      <td>Manual</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
+    </tr>
+    <tr>
+      <th colspan="2">Resultado esperado</th>
+      <th colspan="3">Resultado obtenido</th>
+    </tr>
+    <tr>
+      <td colspan="2">Aplicar ubicación válida o mostrar advertencia controlada.</td>
+      <td colspan="3">Al restaurar un elemento cuyo padre había sido eliminado, el sistema mostró una advertencia controlada indicando el conflicto.</td>
+    </tr>
+    <tr>
+      <th colspan="2">Requisito vinculado</th>
+      <th>Clase</th>
+      <th colspan="2">Técnica aplicada</th>
+    </tr>
+    <tr>
+      <td colspan="2">RF-019 — Exportación, importación, papelera y restauración</td>
+      <td>Negativa</td>
+      <td colspan="2">Partición de equivalencia, transición de estados y valores límite</td>
+    </tr>
+    <tr>
+      <th colspan="5">Evidencia</th>
+    </tr>
+    <tr>
+      <td colspan="5">
+Primero intentamos reestablecer una página de un libro borrada.
+<img width="1917" height="971" alt="19-20-01" src="https://github.com/user-attachments/assets/2dcfb204-6434-4f93-b0c3-1d974631f51c" />
+<img width="1917" height="935" alt="19-20-02" src="https://github.com/user-attachments/assets/97233833-a05e-4f74-9b2d-5a5eeeffc07d" />
+La restauración no podrá hacerse válida, y la página será dirigida al registro del libro eliminado, permaneciendo en la papelera.
+<img width="1917" height="922" alt="19-20-03" src="https://github.com/user-attachments/assets/b82b0edb-fafd-48ba-a9ea-89eff824a5ff" />
+Ahora restauramos el libro.
+<img width="1917" height="968" alt="19-20-04" src="https://github.com/user-attachments/assets/7c4a6c26-3232-4744-bd41-245ab5688208" />
+Vemos que la página que intentamos restaurar, efectivamente está en el registro del libro eliminado.
+<img width="1917" height="946" alt="19-20-05" src="https://github.com/user-attachments/assets/cb3ba051-363f-41f3-8fb2-0ac31d251e5f" />
+Restauramos
+<img width="1917" height="927" alt="19-20-06" src="https://github.com/user-attachments/assets/0cfa86d2-746c-44a3-80a1-29c2011d7678" />
+<img width="1917" height="937" alt="19-20-07" src="https://github.com/user-attachments/assets/c75a0838-8165-4320-89db-2ee9e83bfab4" />
+<img width="1917" height="947" alt="19-20-08" src="https://github.com/user-attachments/assets/527b3be8-6a36-48c4-97c9-5d1c7e28e949" />
+
+</td>
     </tr>
   </tbody>
 </table>
@@ -9381,53 +9507,6 @@ CPF-07-15
   <tbody>
     <tr>
       <td>CPF-19-21</td>
-      <td>Restaurar contenido cuyo padre fue eliminado</td>
-      <td>Manual</td>
-      <td>Exitoso</td>
-      <td>No se encontraron defectos</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Aplicar ubicación válida o mostrar advertencia controlada.</td>
-      <td colspan="3">Al restaurar un elemento cuyo padre había sido eliminado, el sistema aplicó una ubicación válida alternativa o mostró una advertencia controlada indicando el conflicto.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-019 — Exportación, importación, papelera y restauración</td>
-      <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia, transición de estados y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5"></td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-19-22**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-19-22</td>
       <td>Vaciar papelera o eliminar lote autorizado</td>
       <td>Manual</td>
       <td>Exitoso</td>
