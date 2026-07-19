@@ -93,7 +93,7 @@ Verificar que BookStack cumple los criterios de aceptación definidos para los f
  
 ## 7. Resultado
  
-Ver [[Informe-de-Pruebas-de-Aceptacion]] para el detalle completo de la ejecución.
+Ver [[INFORME-DE-PRUEBAS-DE-ACEPTACION-DE-USUARIO-(UAT)]] para el detalle completo de la ejecución.
  
 | Resumen | Valor |
 |---------|-------|
