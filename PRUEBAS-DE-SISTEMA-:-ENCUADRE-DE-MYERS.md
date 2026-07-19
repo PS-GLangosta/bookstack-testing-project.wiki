@@ -1,7 +1,5 @@
 # PATCH — Encuadre Myers para el Informe de Pruebas de Sistema
-## Instrucción: insertar este bloque DESPUÉS del resumen ejecutivo (métricas globales)
-## y ANTES de la sección de resultados por flujo
- 
+
 ---
  
 ## Atributos de calidad evaluados
