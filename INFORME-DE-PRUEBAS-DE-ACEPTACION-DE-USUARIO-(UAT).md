@@ -52,8 +52,8 @@ php artisan test tests/UAT/Issue45UatTest.php
   Duration: 32.53s
 ```
  
-> 📷 _[Captura de pantalla del terminal — insertar imagen aquí]_
- 
+<img width="838" height="451" alt="image" src="https://github.com/user-attachments/assets/68ee6b6c-dfec-4ef2-a1af-f1bc5786188c" />
+  
 ---
  
 ## 2. Criterios de aceptación del sistema
@@ -68,8 +68,6 @@ php artisan test tests/UAT/Issue45UatTest.php
 ---
  
 ## 3. Escenarios UAT — Flujos de rol
-<img width="838" height="451" alt="image" src="https://github.com/user-attachments/assets/68ee6b6c-dfec-4ef2-a1af-f1bc5786188c" />
- 
 
 ### UAT-01 — Admin crea jerarquía completa y gestiona contenido
 **Tiempo:** 3.97s
