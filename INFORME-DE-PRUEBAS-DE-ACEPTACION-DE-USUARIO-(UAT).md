@@ -1,203 +1,155 @@
 # Informe de Pruebas de Aceptación de Usuario (UAT)
 ## BookStack Testing Project · UNSA 2026
  
-> **Sprint:** 3 – 4 &nbsp;|&nbsp; **Issue:** [#48](../issues/48) + [#45](../issues/45) &nbsp;|&nbsp; **Fecha de cierre:** 2026-07-08 &nbsp;|&nbsp; **Estado:** ✅ UAT Aprobado
+> **Sprint:** 3–4 &nbsp;|&nbsp; **Issue:** [#48](../issues/48) · [#45](../issues/45) &nbsp;|&nbsp; **Fecha de cierre:** 2026-07-08 &nbsp;|&nbsp; **Estado:** ✅ UAT Aprobado
  
 ---
  
 ## 1. Resumen ejecutivo
+
+Este informe consolida los resultados de las Pruebas de Aceptación de Usuario (UAT) ejecutadas sobre BookStack v26.05-dev. La suite automatizada `Issue45UatTest.php` (PR [#68](../pull/68)) combina **6 escenarios UAT** que validan los flujos de negocio críticos con perspectiva de rol de usuario, y **10 casos funcionales complementarios** (CF-11 a CF-20) que verifican validaciones de entrada y restricciones de acceso.
  
-Este informe consolida los resultados de las Pruebas de Aceptación de Usuario (UAT) ejecutadas sobre BookStack v26.05-dev para verificar que el sistema satisface los criterios de negocio y experiencia de usuario establecidos en el análisis de requisitos.
- 
-Las pruebas de aceptación fueron automatizadas mediante `Issue45UatTest.php` (PR #68) y complementadas con pruebas de cobertura de rutas HTTP y validación de comportamiento real de la aplicación. El veredicto general es **APROBADO**: el sistema cumple los criterios de aceptación definidos para los flujos de negocio críticos.
- 
-### Métricas de aceptación
+### Métricas de ejecución
  
 | Métrica | Valor |
 |---------|-------|
-| Escenarios UAT definidos | 8 |
-| Escenarios ejecutados | 8 |
-| Escenarios aprobados | 8 |
-| Escenarios rechazados | 0 |
+| Tests UAT (flujos de rol) | 6 |
+| Tests CF complementarios | 10 |
+| **Total de tests** | **16** |
+| Aserciones | **124** |
+| Tests PASS | 16 |
+| Tests FAIL | 0 |
 | Tasa de aceptación | **100%** |
-| Archivo de prueba | `tests/Unit/Issue45UatTest.php` |
+| Tiempo total de ejecución | 32.53s |
+| Archivo | `tests/UAT/Issue45UatTest.php` |
 | PR de implementación | [#68](../pull/68) |
 | Autores | cmezav · jperezh04 |
+ 
+### Evidencia de ejecución
+ 
+```
+php artisan test tests/UAT/Issue45UatTest.php
+ 
+   PASS  Tests\UAT\Issue45UatTest
+  ✓ uat 01 admin crea jerarquia completa y gestiona contenido            3.97s
+  ✓ uat 02 editor accede a libro permitido crea y edita paginas          3.73s
+  ✓ uat 03 viewer lee contenido publico exporta y no puede editar        4.14s
+  ✓ uat 04 admin crea usuario asigna rol y valida permisos correctos     3.06s
+  ✓ uat 05 busqueda retorna resultado relevante y tiempo aceptable       1.73s
+  ✓ uat 06 instalacion limpia tiene archivos base documentados           0.21s
+  ✓ cf 11 crear libro sin nombre no registra libro vacio                 0.49s
+  ✓ cf 12 crear capitulo sin nombre no registra capitulo vacio           0.43s
+  ✓ cf 13 crear pagina sin nombre no publica pagina vacia                1.86s
+  ✓ cf 14 viewer no puede eliminar pagina publica                        2.08s
+  ✓ cf 15 admin actualiza nombre y descripcion de libro                  1.87s
+  ✓ cf 16 admin actualiza nombre y descripcion de capitulo               1.78s
+  ✓ cf 17 busqueda con termino inexistente retorna sin error             0.71s
+  ✓ cf 18 admin crea varias paginas en un mismo capitulo                 3.16s
+  ✓ cf 19 admin exporta pagina en texto plano                            2.24s
+  ✓ cf 20 viewer no puede acceder a edicion de libro                     0.62s
+ 
+  Tests: 16 passed (124 assertions)
+  Duration: 32.53s
+```
+ 
+> 📷 _[Captura de pantalla del terminal — insertar imagen aquí]_
  
 ---
  
 ## 2. Criterios de aceptación del sistema
  
-Los criterios UAT se establecieron a partir de los requisitos funcionales del sistema y reflejan las expectativas del usuario final en los flujos de negocio más críticos.
- 
-| Criterio | Requisito vinculado | Umbral de aceptación |
-|----------|--------------------|--------------------|
-| Autenticación y control de acceso | RF-001, RF-007 | 100% de escenarios de login y permisos pasan |
-| Gestión de contenido jerárquico | RF-010, RF-011, RF-012 | Creación, edición y eliminación sin errores |
-| Búsqueda y recuperación de información | RF-016 | Contenido indexado recuperable en < 1s |
-| Exportación de contenido | RF-019 | Todos los formatos generan archivo descargable |
-| Revisión y trazabilidad de cambios | RF-013 | Historial de revisiones íntegro y restaurable |
-| Gestión de usuarios y roles | RF-005 | Ciclo de vida completo de usuario ejecutable |
-| API REST | RF-020 | Endpoints protegidos responden con token válido |
-| Estabilidad del entorno | RNF-004 | Suite completa ejecuta sin errores de entorno |
+| Criterio | Umbral | Resultado |
+|----------|--------|-----------|
+| Flujos de rol de usuario (Admin, Editor, Viewer) | 100% PASS | ✅ 6/6 |
+| Validaciones de entrada (campos vacíos, restricciones) | 100% PASS | ✅ 10/10 |
+| Sin defectos bloqueantes en flujos críticos | 0 defectos bloqueantes | ✅ Cumplido |
+| Tiempo de ejecución total | < 120s | ✅ 32.53s |
  
 ---
  
-## 3. Escenarios UAT ejecutados
- 
+## 3. Escenarios UAT — Flujos de rol
 <img width="838" height="451" alt="image" src="https://github.com/user-attachments/assets/68ee6b6c-dfec-4ef2-a1af-f1bc5786188c" />
+ 
 
-
-### UAT-01 — Autenticación y acceso por roles
+### UAT-01 — Admin crea jerarquía completa y gestiona contenido
+**Tiempo:** 3.97s
  
-**Descripción:** Verificar que los diferentes roles del sistema (Admin, Editor, Viewer) acceden únicamente a las funciones que les corresponden.
+Verifica que un administrador puede crear la estructura completa libro → capítulo → página, editar contenido y realizar operaciones de gestión sobre las entidades creadas. Cubre el flujo de negocio más crítico del sistema.
  
-| Sub-escenario | Resultado |
-|--------------|-----------|
-| Admin inicia sesión y accede al panel de administración | ✅ PASS |
-| Editor inicia sesión y puede crear/editar contenido | ✅ PASS |
-| Viewer inicia sesión y solo puede leer contenido | ✅ PASS |
-| Usuario no autenticado es redirigido al login | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-02 — Ciclo de vida completo de contenido
+### UAT-02 — Editor accede a libro permitido, crea y edita páginas
+**Tiempo:** 3.73s
  
-**Descripción:** Verificar que un administrador puede crear la estructura completa de contenido (libro → capítulo → página) y que ésta es visible para otros usuarios.
+Verifica que un usuario con rol Editor puede acceder a libros sobre los cuales tiene permiso, crear nuevas páginas y editarlas, pero no puede realizar operaciones de administración del sistema.
  
-| Paso | Resultado |
-|------|-----------|
-| Admin crea libro con nombre y descripción | ✅ PASS |
-| Admin crea capítulo dentro del libro | ✅ PASS |
-| Admin crea página con contenido HTML dentro del capítulo | ✅ PASS |
-| Editor puede ver y editar la página creada | ✅ PASS |
-| Viewer puede leer la página publicada | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-03 — Control de visibilidad y privacidad
+### UAT-03 — Viewer lee contenido público, exporta y no puede editar
+**Tiempo:** 4.14s
  
-**Descripción:** Verificar que el sistema aplica correctamente las restricciones de visibilidad entre contenido público y privado.
+Verifica que un usuario con rol Viewer puede leer contenido publicado y exportarlo, pero el sistema le impide modificar cualquier elemento. Valida el principio de mínimo privilegio.
  
-| Sub-escenario | Resultado |
-|--------------|-----------|
-| Contenido marcado como privado no aparece para Viewer | ✅ PASS |
-| Borrador no es visible para usuarios distintos al autor | ✅ PASS |
-| Contenido privado retorna 404 (no revela existencia) | ✅ PASS — comportamiento intencional HT-06 |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-04 — Búsqueda y recuperación de contenido
+### UAT-04 — Admin crea usuario, asigna rol y valida permisos correctos
+**Tiempo:** 3.06s
  
-**Descripción:** Verificar que el motor de búsqueda indexa y recupera contenido de forma correcta y con filtros aplicables.
+Verifica el ciclo de vida de gestión de usuarios: creación, asignación de rol y validación de que los permisos correspondientes al rol se aplican correctamente desde el primer acceso.
  
-| Sub-escenario | Resultado |
-|--------------|-----------|
-| Búsqueda por término único retorna página relevante | ✅ PASS |
-| Búsqueda con filtro `{type:page}` retorna solo páginas | ✅ PASS |
-| Búsqueda sin parámetro retorna error de validación 422 | ✅ PASS |
-| Contenido privado no aparece en búsqueda para usuarios sin acceso | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-05 — Exportación de contenido
+### UAT-05 — Búsqueda retorna resultado relevante en tiempo aceptable
+**Tiempo:** 1.73s
  
-**Descripción:** Verificar que los usuarios con permisos pueden exportar contenido en todos los formatos disponibles.
+Verifica que el motor de búsqueda indexa el contenido creado y lo recupera con el término correcto dentro de un tiempo de respuesta aceptable para el usuario.
  
-| Formato | Elemento | Resultado |
-|---------|---------|-----------|
-| PDF | Página | ✅ PASS — archivo descargable generado |
-| HTML | Libro | ✅ PASS — incluye páginas del libro |
-| Texto plano | Página | ✅ PASS — etiquetas HTML eliminadas |
-| Markdown | Página | ✅ PASS — archivo `.md` con contenido correcto |
-| ZIP | Página | ✅ PASS — archivo descargable válido |
-| Sin permiso `content-export` | Cualquiera | ✅ PASS — retorna 403 |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-06 — Revisiones y trazabilidad de cambios
+### UAT-06 — Instalación limpia tiene archivos base documentados
+**Tiempo:** 0.21s
  
-**Descripción:** Verificar que el sistema mantiene un historial completo de revisiones y permite restaurar versiones anteriores.
+Verifica que el entorno de la aplicación contiene los archivos base esperados para una instalación funcional. Valida la integridad del despliegue.
  
-| Sub-escenario | Resultado |
-|--------------|-----------|
-| 3 ediciones generan 3 revisiones distintas en BD | ✅ PASS |
-| Historial muestra autor y timestamp por revisión | ✅ PASS |
-| Restaurar revisión anterior actualiza contenido visible | ✅ PASS |
-| Comparación entre revisiones muestra diff correcto | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
+**Veredicto:** ✅ PASS
  
 ---
  
-### UAT-07 — Gestión del ciclo de vida de usuarios
+## 4. Casos funcionales complementarios (CF-11 a CF-20)
  
-**Descripción:** Verificar que un administrador puede gestionar el ciclo de vida completo de un usuario: creación, cambio de rol y desactivación.
+Estos casos amplían la cobertura UAT verificando validaciones de entrada, restricciones de acceso por rol y operaciones de actualización.
  
-| Paso | Resultado |
-|------|-----------|
-| Admin crea usuario con rol Editor | ✅ PASS |
-| Usuario recién creado puede iniciar sesión | ✅ PASS |
-| Cambio de rol Editor → Viewer actualiza acceso de inmediato | ✅ PASS |
-| Admin desactiva usuario — login es rechazado | ✅ PASS |
-| Email duplicado es rechazado con error de validación | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
- 
----
- 
-### UAT-08 — API REST con autenticación por token
- 
-**Descripción:** Verificar que los endpoints REST de BookStack son accesibles con token válido y rechazan accesos no autorizados.
- 
-| Sub-escenario | Resultado |
-|--------------|-----------|
-| Token válido retorna 200 y datos del usuario | ✅ PASS |
-| Crear libro vía API persiste en BD | ✅ PASS |
-| Crear página dentro del libro — relación verificada en BD | ✅ PASS |
-| Leer libro vía API — datos coinciden con lo creado | ✅ PASS |
-| Eliminar libro vía API — soft-delete en cascada confirmado | ✅ PASS |
-| Token inválido retorna 401 | ✅ PASS |
-| Token expirado retorna 403 | ✅ PASS |
- 
-**Veredicto:** ✅ Aceptado
+| Caso | Descripción | Tiempo | Resultado |
+|------|-------------|--------|-----------|
+| CF-11 | Crear libro sin nombre no registra libro vacío | 0.49s | ✅ PASS |
+| CF-12 | Crear capítulo sin nombre no registra capítulo vacío | 0.43s | ✅ PASS |
+| CF-13 | Crear página sin nombre no publica página vacía | 1.86s | ✅ PASS |
+| CF-14 | Viewer no puede eliminar página pública | 2.08s | ✅ PASS |
+| CF-15 | Admin actualiza nombre y descripción de libro | 1.87s | ✅ PASS |
+| CF-16 | Admin actualiza nombre y descripción de capítulo | 1.78s | ✅ PASS |
+| CF-17 | Búsqueda con término inexistente retorna sin error | 0.71s | ✅ PASS |
+| CF-18 | Admin crea varias páginas en un mismo capítulo | 3.16s | ✅ PASS |
+| CF-19 | Admin exporta página en texto plano | 2.24s | ✅ PASS |
+| CF-20 | Viewer no puede acceder a edición de libro | 0.62s | ✅ PASS |
  
 ---
  
-## 4. Cobertura adicional — Rutas HTTP y Service Providers
- 
-Como parte del PR #68, el equipo implementó pruebas adicionales de cobertura sobre rutas y configuración del sistema que complementan los escenarios UAT:
- 
-| Componente | Prueba | Resultado |
-|-----------|--------|-----------|
-| `/robots.txt` | Retorna contenido válido con status 200 | ✅ PASS |
-| `/manifest.json` | Retorna JSON con metadatos de la app | ✅ PASS |
-| `/opensearch.xml` | Retorna XML válido para búsqueda integrada | ✅ PASS |
-| Service Providers | Registro e inicialización correctos | ✅ PASS |
-| SlugGenerator (vacío) | Mitiga HT-04 — comportamiento validado | ✅ PASS |
-| Controladores de entidades (Web + API) | Cobertura extendida sobre CRUD completo | ✅ PASS |
- 
-Archivo de prueba: `tests/Unit/AppHttpCoverageTest.php` · `tests/Unit/SlugGeneratorTest.php`
- 
----
- 
-## 5. Observaciones y limitaciones de la UAT
+## 5. Observaciones
  
 | Observación | Impacto | Decisión |
 |------------|---------|---------|
-| ST-D-01: Soft-delete no limpia índice de búsqueda | Medio — páginas eliminadas visibles en búsqueda hasta regeneración del índice | Documentado como deuda técnica. No bloquea la aceptación. |
-| HT-06: Contenido privado retorna 404 (no 403) | Ninguno — es comportamiento intencional de `findVisibleByIdOrFail()` | Registrado como hallazgo. El sistema no revela existencia de contenido restringido. |
-| Entorno de UAT: pruebas automatizadas con `DatabaseTransactions` | Ejecución en entorno de prueba, no en producción real | Aceptable para el contexto académico. El deploy Railway permite UAT manual adicional. |
+| ST-D-01: Soft-delete no limpia el índice de búsqueda | Medio — páginas eliminadas visibles en búsqueda hasta regeneración del índice | Documentado como deuda técnica en el [Informe de Pruebas de Sistema](Informe-de-Pruebas-de-Sistema). No bloquea la aceptación. |
+| HT-06: Contenido privado retorna 404 (no 403) | Ninguno — comportamiento intencional de `findVisibleByIdOrFail()` | Registrado como hallazgo. El sistema no revela la existencia de contenido restringido. |
  
 ---
  
@@ -205,24 +157,16 @@ Archivo de prueba: `tests/Unit/AppHttpCoverageTest.php` · `tests/Unit/SlugGener
  
 | Categoría | Estado |
 |-----------|--------|
-| Funcionalidad principal | ✅ Aceptado |
-| Control de acceso y seguridad | ✅ Aceptado |
-| Usabilidad de flujos críticos | ✅ Aceptado |
-| API REST | ✅ Aceptado |
-| Estabilidad del entorno | ✅ Aceptado |
+| Flujos de rol (Admin, Editor, Viewer) | ✅ Aceptado |
+| Validaciones de entrada | ✅ Aceptado |
+| Control de acceso y permisos | ✅ Aceptado |
+| Búsqueda y exportación | ✅ Aceptado |
+| Integridad del entorno | ✅ Aceptado |
 | **VEREDICTO GENERAL** | ✅ **SISTEMA ACEPTADO** |
  
-El sistema BookStack, en su versión v26.05-dev bajo la configuración del entorno de prueba del proyecto, cumple los criterios de aceptación establecidos. La única observación abierta (ST-D-01) es un comportamiento de la arquitectura nativa de BookStack y no representa un bloqueo para la aceptación.
+BookStack v26.05-dev cumple todos los criterios de aceptación establecidos. La única observación abierta (ST-D-01) es un comportamiento de la arquitectura nativa del sistema y no representa un bloqueo para la aceptación.
  
 ---
  
-## 7. Recomendaciones
- 
-1. **ST-D-01:** Evaluar la configuración de reindexación síncrona en producción o documentar el comportamiento para los usuarios finales.
-2. **Deploy Railway:** Ejecutar los escenarios UAT-01 a UAT-08 manualmente sobre la URL de producción antes de la defensa para confirmar el comportamiento en entorno real.
-3. **Ampliación futura:** Los escenarios de UAT pueden extenderse hacia módulos de invitación de usuarios, MFA y LDAP en iteraciones futuras.
----
- 
-*Issue [#48](../issues/48) — Informe de Pruebas de Aceptación — BookStack Testing · UNSA 2026*
+*Issue [#48](../issues/48) — Informe de Pruebas de Aceptación · BookStack Testing · UNSA 2026*
 *Implementación: PR [#68](../pull/68) · Autores: cmezav · jperezh04*
- 
