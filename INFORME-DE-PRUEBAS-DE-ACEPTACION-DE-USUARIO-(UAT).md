@@ -45,6 +45,9 @@ Los criterios UAT se establecieron a partir de los requisitos funcionales del si
  
 ## 3. Escenarios UAT ejecutados
  
+<img width="838" height="451" alt="image" src="https://github.com/user-attachments/assets/68ee6b6c-dfec-4ef2-a1af-f1bc5786188c" />
+
+
 ### UAT-01 — Autenticación y acceso por roles
  
 **Descripción:** Verificar que los diferentes roles del sistema (Admin, Editor, Viewer) acceden únicamente a las funciones que les corresponden.
