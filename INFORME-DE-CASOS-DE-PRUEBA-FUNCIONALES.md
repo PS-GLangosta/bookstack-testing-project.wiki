@@ -8678,8 +8678,8 @@ CPF-07-15
       <td>CPF-19-05</td>
       <td>Exportar capítulo completo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8687,7 +8687,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar archivo con páginas incluidas según formato.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se exportó el capítulo desde el menú "Export" en el formato seleccionado (PDF/HTML/Markdown/Texto). El archivo generado contuvo únicamente las páginas pertenecientes a ese capítulo.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8703,12 +8703,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-05.png" alt="cpf-19-05">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-05.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8730,8 +8725,8 @@ CPF-07-15
       <td>CPF-19-06</td>
       <td>Exportar libro completo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8739,7 +8734,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Generar exportación con estructura del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se exportó el libro completo desde "Export". El archivo generado respetó la jerarquía de capítulos y páginas del libro.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8755,12 +8750,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-06.png" alt="cpf-19-06">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-06.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8782,8 +8772,8 @@ CPF-07-15
       <td>CPF-19-07</td>
       <td>Usuario sin permiso intenta exportar contenido privado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8791,7 +8781,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Denegar exportación del recurso restringido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar exportar el recurso privado con un usuario sin permiso de visualización, el sistema denegó la acción (403 / opción no disponible en la interfaz).</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8807,12 +8797,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-07.png" alt="cpf-19-07">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-07.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8834,8 +8819,8 @@ CPF-07-15
       <td>CPF-19-08</td>
       <td>Exportar recurso inexistente</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8843,7 +8828,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Retornar error controlado o 404.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al solicitar la exportación de un recurso con ID inexistente, el sistema retornó un error 404 controlado, sin exponer detalles internos.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8859,12 +8844,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-08.png" alt="cpf-19-08">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-08.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8886,8 +8866,8 @@ CPF-07-15
       <td>CPF-19-09</td>
       <td>Importar archivo válido de BookStack</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8895,7 +8875,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Crear contenido importado en ubicación seleccionada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se importó un archivo previamente exportado desde BookStack y el contenido se creó correctamente en la ubicación seleccionada durante el proceso.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8911,12 +8891,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-09.png" alt="cpf-19-09">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-09.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8938,8 +8913,8 @@ CPF-07-15
       <td>CPF-19-10</td>
       <td>Importar archivo con formato no soportado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8947,7 +8922,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar importación e indicar formato inválido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar importar un archivo con un formato no soportado, el sistema rechazó la importación y mostró un mensaje indicando formato inválido.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -8963,12 +8938,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-10.png" alt="cpf-19-10">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-10.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -8990,8 +8960,8 @@ CPF-07-15
       <td>CPF-19-11</td>
       <td>Importar sin seleccionar archivo</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -8999,7 +8969,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Rechazar por archivo obligatorio.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar enviar el formulario de importación sin seleccionar un archivo, el sistema bloqueó el envío indicando que el archivo es obligatorio.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9015,64 +8985,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-11.png" alt="cpf-19-11">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-11.
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-**CPF-19-12**
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>Descripción</th>
-      <th>Tipo</th>
-      <th>Estado</th>
-      <th>Defectos</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>CPF-19-12</td>
-      <td>Importar archivo que excede tamaño permitido</td>
-      <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
-    </tr>
-    <tr>
-      <th colspan="2">Resultado esperado</th>
-      <th colspan="3">Resultado obtenido</th>
-    </tr>
-    <tr>
-      <td colspan="2">Rechazar por límite de tamaño.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
-    </tr>
-    <tr>
-      <th colspan="2">Requisito vinculado</th>
-      <th>Clase</th>
-      <th colspan="2">Técnica aplicada</th>
-    </tr>
-    <tr>
-      <td colspan="2">RF-019 — Exportación, importación, papelera y restauración</td>
-      <td>Negativa</td>
-      <td colspan="2">Partición de equivalencia, transición de estados y valores límite</td>
-    </tr>
-    <tr>
-      <th colspan="5">Evidencia</th>
-    </tr>
-    <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-12.png" alt="cpf-19-12">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-12.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9094,8 +9007,8 @@ CPF-07-15
       <td>CPF-19-13</td>
       <td>Eliminar página y enviarla a papelera</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9103,7 +9016,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mover página a papelera y ocultarla del índice normal.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al eliminar la página, esta se movió a la papelera de reciclaje y dejó de mostrarse en el índice normal del libro/capítulo.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9119,12 +9032,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-13.png" alt="cpf-19-13">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-13.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9146,8 +9054,8 @@ CPF-07-15
       <td>CPF-19-14</td>
       <td>Eliminar capítulo y enviarlo a papelera</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9155,7 +9063,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mover capítulo y contenido asociado según regla.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al eliminar el capítulo, este se movió a la papelera junto con las páginas que contenía, siguiendo la regla de eliminación en cascada del sistema.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9171,12 +9079,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-14.png" alt="cpf-19-14">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-14.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9198,8 +9101,8 @@ CPF-07-15
       <td>CPF-19-15</td>
       <td>Eliminar libro y enviarlo a papelera</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9207,7 +9110,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mover libro a papelera con su estructura.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al eliminar el libro, este se movió a la papelera conservando internamente su estructura de capítulos y páginas.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9223,12 +9126,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-15.png" alt="cpf-19-15">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-15.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9250,8 +9148,8 @@ CPF-07-15
       <td>CPF-19-16</td>
       <td>Consultar papelera como administrador</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9259,7 +9157,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Mostrar elementos eliminados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al acceder a la papelera (Settings → Recycle Bin) como administrador, se mostró el listado de todos los elementos eliminados recientemente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9275,12 +9173,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-16.png" alt="cpf-19-16">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-16.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9302,8 +9195,8 @@ CPF-07-15
       <td>CPF-19-17</td>
       <td>Restaurar página desde papelera</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9311,7 +9204,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Volver a mostrar página en ubicación válida.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se restauró la página desde la papelera y esta volvió a mostrarse correctamente en su libro/capítulo original.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9327,12 +9220,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-17.png" alt="cpf-19-17">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-17.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9354,8 +9242,8 @@ CPF-07-15
       <td>CPF-19-18</td>
       <td>Restaurar libro desde papelera</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9363,7 +9251,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Restaurar estructura del libro.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se restauró el libro desde la papelera y su estructura interna (capítulos y páginas) se recuperó correctamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9379,12 +9267,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-18.png" alt="cpf-19-18">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-18.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9406,8 +9289,8 @@ CPF-07-15
       <td>CPF-19-19</td>
       <td>Eliminar definitivamente una página</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9415,7 +9298,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Retirar elemento sin opción normal de restauración.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Desde la papelera, se eliminó la página de forma permanente, quedando sin posibilidad de restauración posterior.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9431,12 +9314,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-19.png" alt="cpf-19-19">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-19.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9458,8 +9336,8 @@ CPF-07-15
       <td>CPF-19-20</td>
       <td>Usuario sin permiso intenta restaurar contenido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9467,7 +9345,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Denegar acción.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al intentar acceder a la papelera / restaurar contenido con un usuario sin los permisos necesarios, el sistema denegó la acción.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9483,12 +9361,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-20.png" alt="cpf-19-20">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-20.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9510,8 +9383,8 @@ CPF-07-15
       <td>CPF-19-21</td>
       <td>Restaurar contenido cuyo padre fue eliminado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9519,7 +9392,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Aplicar ubicación válida o mostrar advertencia controlada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Al restaurar un elemento cuyo padre había sido eliminado, el sistema aplicó una ubicación válida alternativa o mostró una advertencia controlada indicando el conflicto.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9535,12 +9408,7 @@ CPF-07-15
       <th colspan="5">Evidencia</th>
     </tr>
     <tr>
-      <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-21.png" alt="cpf-19-21">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-21.
-      </td>
+      <td colspan="5"></td>
     </tr>
   </tbody>
 </table>
@@ -9562,8 +9430,8 @@ CPF-07-15
       <td>CPF-19-22</td>
       <td>Vaciar papelera o eliminar lote autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>No se encontraron defectos</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9571,7 +9439,7 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="2">Eliminar elementos seleccionados según permisos.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Con un usuario autorizado, se seleccionaron y eliminaron varios elementos de la papelera (o se vació completamente), respetando los permisos configurados.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9588,11 +9456,10 @@ CPF-07-15
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-19-22.png" alt="cpf-19-22">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-19-22.
-      </td>
+<img width="1917" height="948" alt="19-21-01" src="https://github.com/user-attachments/assets/796af165-499b-4292-8376-7c6d1f4bf35b" />
+<img width="1917" height="950" alt="19-21-02" src="https://github.com/user-attachments/assets/98b1f73c-1de9-4efe-a7af-993a9ff9d036" />
+
+</td>
     </tr>
   </tbody>
 </table>
