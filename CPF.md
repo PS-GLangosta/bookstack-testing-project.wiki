@@ -1,6 +1,5 @@
 # Diseño de Casos de Pruebas Funcionales
 
-**Hito:** 2 – Sprint 3  
 **Sistema evaluado:** BookStack v26.05-dev  
 **Repositorio:** `PS-GLangosta/bookstack-testing-project`  
 **Técnica general:** Caja negra  
@@ -1015,24 +1014,28 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 | Técnica | Aplicación en este requisito |
 | :--- | :--- |
-| Partición de equivalencia | Se separan escenarios válidos e inválidos para formularios, permisos, recursos y acciones principales. |
-| Análisis de valores límite | Se consideran campos vacíos, longitudes máximas, tamaños permitidos o datos fuera de rango. |
-| Pruebas negativas | Se fuerzan entradas inválidas, permisos insuficientes o rutas no autorizadas para verificar control de errores. |
+| Partición de equivalencia | Se separan archivos válidos e inválidos según su tipo, contenido y formato. También se diferencian enlaces válidos, archivos no compatibles, imágenes válidas e imágenes corruptas. |
+| Análisis de valores límite | Se comprueba la aceptación de archivos dentro del tamaño máximo configurado y el rechazo de archivos que exceden dicho límite. |
+| Control de acceso | Se valida que solo los usuarios con permisos específicos puedan gestionar adjuntos, mientras que los usuarios autorizados para visualizar una página puedan descargar sus archivos cuando corresponda. |
+| Casos de uso | Se recorren flujos completos como subir un adjunto, agregar un enlace, descargar un archivo, cargar una imagen e insertarla dentro de una página. |
+| Transición de estados | Se verifica el cambio de una imagen desde el estado de archivo cargado en la galería hasta quedar insertada y publicada dentro del contenido de una página. |
+| Manejo de errores | Se comprueba que BookStack rechace archivos demasiado grandes, formatos no permitidos, archivos que no son imágenes y archivos de imagen vacíos o corruptos. |
+
 
 **Catálogo de pruebas**
 
 | #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | CPF-15-01 | Subir adjunto PDF válido a una página | Adjuntar archivo y mostrarlo en la lista. | f+ |
-| 2 | CPF-15-02 | Intentar subir adjunto sin seleccionar archivo | Rechazar acción e indicar archivo obligatorio. | f- |
-| 3 | CPF-15-03 | Subir archivo con extensión no permitida | Bloquear subida por tipo inválido. | f- |
+| 2 | CPF-15-02 | Agregar adjunto tipo enlace válido | Registrar enlace adjunto y mostrarlo en la lista. | f+ |
+| 3 | CPF-15-03 | Usuario Editor sin permiso de adjuntos intenta gestionar adjuntos | Ocultar o denegar acceso a la gestión de adjuntos. | f- |
 | 4 | CPF-15-04 | Subir archivo dentro del tamaño máximo permitido | Aceptar carga y permitir descarga. | f+ |
 | 5 | CPF-15-05 | Subir archivo por encima del tamaño máximo | Rechazar carga por límite excedido. | f- |
 | 6 | CPF-15-06 | Descargar adjunto con usuario autorizado | Iniciar descarga del archivo correcto. | f+ |
-| 7 | CPF-15-07 | Eliminar adjunto con permiso de edición | Retirar archivo de la página. | f+ |
-| 8 | CPF-15-08 | Viewer intenta eliminar adjunto | Denegar acción de eliminación. | f- |
-| 9 | CPF-15-09 | Subir imagen PNG válida | Cargar imagen y mostrar miniatura. | f+ |
-| 10 | CPF-15-10 | Subir archivo no imagen desde gestor de imágenes | Rechazar por tipo de archivo inválido. | f- |
+| 7 | CPF-15-07 | Subir imagen PNG válida | Cargar imagen y mostrar miniatura. | f+ |
+| 8 | CPF-15-08 | Subir archivo no imagen desde gestor de imágenes | Rechazar por tipo de archivo inválido. | f- |
+| 9 | CPF-15-09 | Insertar imagen subida en el editor | Mostrar imagen dentro del contenido de página. | f+ |
+| 10 | CPF-15-10 | Subir imagen vacía o corrupta | Rechazar archivo por contenido inválido. | f- |
 
 ---
 
