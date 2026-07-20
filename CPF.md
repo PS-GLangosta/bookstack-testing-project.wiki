@@ -1,11 +1,12 @@
 # Diseño de Casos de Pruebas Funcionales
+
 **Hito:** 2 – Sprint 2  
-**Sistema evaluado:** BookStack v24.x  
+**Sistema evaluado:** BookStack v26.05-dev  
 **Repositorio:** `PS-GLangosta/bookstack-testing-project`  
 **Técnica general:** Caja negra  
 **Entorno:** QA local/compartido con BookStack desplegado en Docker, PHP, Laravel y MariaDB  
-**Cantidad total de casos diseñados:** 220  
-**Versión:** 3.0 – Numeración modular por requisito funcional  
+**Cantidad total de casos diseñados:** 254  
+**Versión:** 4.0 – Catálogo consolidado con numeración modular por requisito funcional  
 
 ---
 
@@ -191,7 +192,7 @@ Donde:
 
 Ejemplo: `CPF-05-03` representa el tercer caso del módulo RF-005, Administración de usuarios.
 
-Esta convención evita que los casos dependan de una numeración global única. Si más adelante se agregan nuevos escenarios al módulo de usuarios, se puede continuar con `CPF-05-11`, `CPF-05-12`, etc., sin tener que renumerar los casos de libros, capítulos, páginas, exportación o API.
+Esta convención evita que los casos dependan de una numeración global única. Si más adelante se agregan nuevos escenarios al módulo de usuarios, se puede continuar con `CPF-05-16`, `CPF-05-17`, etc., sin tener que renumerar los casos de libros, capítulos, páginas, exportación o API.
 
 ---
 
@@ -200,26 +201,27 @@ Esta convención evita que los casos dependan de una numeración global única. 
 | Código | Requisito funcional | Prioridad | Técnica principal | Casos diseñados |
 |---|---|---|---|---:|
 | RF-001 | Autenticación, sesión y recuperación de contraseña | Alta | Partición de equivalencia, valores límite y pruebas negativas | 12 |
-| RF-002 | Alta de usuarios, invitaciones y confirmación de acceso | Media | Partición de equivalencia y pruebas de caso de uso | 8 |
+| RF-002 | Alta de usuarios, invitaciones y confirmación de acceso | Media | Partición de equivalencia y casos de uso | 8 |
 | RF-003 | Autenticación multifactor MFA | Alta | Tabla de decisión y transición de estados | 8 |
 | RF-004 | Cuenta personal y preferencias del usuario | Media | Partición de equivalencia y valores límite | 4 |
-| RF-005 | Administración de usuarios | Alta | Partición de equivalencia, valores límite y casos de uso | 10 |
-| RF-006 | Tokens API de usuario | Media | Partición de equivalencia y transición de estados | 4 |
-| RF-007 | Roles y permisos globales | Alta | Tabla de decisión y pruebas negativas | 10 |
-| RF-008 | Permisos sobre contenido | Alta | Tabla de decisión | 8 |
-| RF-009 | Gestión de estantes | Media | Casos de uso, partición de equivalencia y valores límite | 10 |
+| RF-005 | Administración de usuarios | Alta | Partición de equivalencia, valores límite y casos de uso | 15 |
+| RF-006 | Tokens API de usuario | Media | Partición de equivalencia y transición de estados | 15 |
+| RF-007 | Roles y permisos globales | Alta | Tabla de decisión y pruebas negativas | 15 |
+| RF-008 | Permisos sobre contenido | Alta | Tabla de decisión | 10 |
+| RF-009 | Gestión de estantes | Media | Casos de uso, partición de equivalencia y valores límite | 11 |
 | RF-010 | Gestión de libros | Alta | Valores límite, casos de uso y pruebas negativas | 14 |
 | RF-011 | Gestión de capítulos | Alta | Casos de uso, valores límite y pruebas negativas | 12 |
-| RF-012 | Gestión de páginas, editor y borradores | Alta | Transición de estados, valores límite y pruebas de caso de uso | 20 |
+| RF-012 | Gestión de páginas, editor y borradores | Alta | Transición de estados, valores límite y casos de uso | 20 |
 | RF-013 | Historial y revisiones de páginas | Alta | Transición de estados y casos de uso | 6 |
 | RF-014 | Plantillas de páginas | Media | Casos de uso y partición de equivalencia | 4 |
 | RF-015 | Adjuntos e imágenes | Alta | Valores límite, partición de equivalencia y pruebas negativas | 18 |
 | RF-016 | Búsqueda, filtros y selectores | Alta | Partición de equivalencia y pruebas negativas | 10 |
 | RF-017 | Comentarios, favoritos, etiquetas y seguimiento | Media | Casos de uso y partición de equivalencia | 10 |
-| RF-018 | Ordenamiento, movimiento, copia y conversión de contenido | Alta | Casos de uso, transición de estados y pruebas negativas | 12 |
+| RF-018 | Ordenamiento, movimiento, copia y conversión | Alta | Casos de uso, transición de estados y pruebas negativas | 12 |
 | RF-019 | Exportación, importación, papelera y restauración | Alta | Partición de equivalencia, transición de estados y valores límite | 22 |
 | RF-020 | API REST | Alta | Partición de equivalencia, pruebas negativas y valores límite | 18 |
-| **Total** |  |  |  | **220** |
+| RF-021 | Gestión de etiquetas de contenido | Media | Partición de equivalencia, valores límite, casos de uso y pruebas negativas | 10 |
+| **Total** |  |  |  | **254** |
 
 ---
 
@@ -1254,22 +1256,62 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 
 ---
 
+### 9.21 RF-021 — Gestión de etiquetas de contenido
+
+| Campo | Detalle |
+|:---|:---|
+| **ID de funcionalidad** | RF-021 |
+| **Funcionalidad** | Gestión de etiquetas de contenido |
+| **Descripción** | Permite crear, editar, eliminar y consultar etiquetas asociadas a estantes, libros, capítulos y páginas. |
+| **Requisito asociado** | RF-021 – Gestión de etiquetas de contenido |
+| **Precondiciones** | Existe contenido editable y usuarios con permisos de edición y visualización. |
+| **Datos de entrada** | Nombres y valores de etiqueta válidos, vacíos, extensos y duplicados. |
+| **Pasos generales de ejecución** | 1. Abrir un recurso autorizado. <br>2. Agregar, modificar o eliminar etiquetas. <br>3. Guardar el contenido. <br>4. Verificar persistencia, búsqueda y validaciones. |
+| **Técnicas de prueba** | Partición de equivalencia, valores límite, casos de uso y pruebas negativas |
+| **Prioridad** | Media |
+
+**Análisis de técnicas**
+
+| Técnica | Aplicación en este requisito |
+|:---|:---|
+| Partición de equivalencia | Se separan etiquetas válidas, incompletas y duplicadas. |
+| Análisis de valores límite | Se evalúan nombres de longitud extensa y valores vacíos. |
+| Casos de uso | Se recorren los flujos de alta, edición, eliminación y búsqueda por etiqueta. |
+| Pruebas negativas | Se valida el comportamiento ante duplicados y datos extremos. |
+
+**Catálogo de pruebas**
+
+| #CP | ID | Datos de entrada / Escenario | Resultado esperado | Obs |
+|:---|:---|:---|:---|:---|
+| 1 | CPF-21-01 | Agregar etiqueta con nombre y valor a una página | Guardar la etiqueta y mostrarla en la vista de la página. | f+ |
+| 2 | CPF-21-02 | Agregar etiqueta solo con nombre y sin valor | Guardar la etiqueta simple si el sistema permite valor vacío. | f+ |
+| 3 | CPF-21-03 | Editar etiqueta existente en una página | Actualizar el nombre o valor y reflejar el cambio. | f+ |
+| 4 | CPF-21-04 | Eliminar etiqueta de una página | Retirar la etiqueta sin modificar el contenido de la página. | f+ |
+| 5 | CPF-21-05 | Agregar etiqueta a un libro | Guardar la etiqueta y mostrarla en la vista del libro. | f+ |
+| 6 | CPF-21-06 | Agregar etiqueta a un capítulo | Guardar la etiqueta y mostrarla en la vista del capítulo. | f+ |
+| 7 | CPF-21-07 | Agregar etiqueta a un estante | Guardar la etiqueta y mostrarla en la vista del estante. | f+ |
+| 8 | CPF-21-08 | Buscar contenido mediante etiqueta existente | Mostrar el contenido asociado, respetando los permisos. | f+ |
+| 9 | CPF-21-09 | Guardar etiqueta con nombre de longitud extensa | Rechazar, limitar o advertir el uso de una etiqueta excesivamente larga. | f- |
+| 10 | CPF-21-10 | Agregar etiqueta duplicada en el mismo contenido | Impedir, consolidar o evitar la duplicidad exacta. | f- |
+
+---
+
 ## 10. Matriz de trazabilidad
 
 | RF | Casos de prueba asociados | Técnica aplicada | Casos mínimos | Casos diseñados |
 |---|---|---|---:|---:|
 | RF-001 | CPF-01-01 al CPF-01-12 | Partición de equivalencia, valores límite y pruebas negativas | 3 | 12 |
-| RF-002 | CPF-02-01 al CPF-02-08 | Partición de equivalencia y pruebas de caso de uso | 3 | 8 |
+| RF-002 | CPF-02-01 al CPF-02-08 | Partición de equivalencia y casos de uso | 3 | 8 |
 | RF-003 | CPF-03-01 al CPF-03-08 | Tabla de decisión y transición de estados | 3 | 8 |
 | RF-004 | CPF-04-01 al CPF-04-04 | Partición de equivalencia y valores límite | 3 | 4 |
-| RF-005 | CPF-05-01 al CPF-05-10 | Partición de equivalencia, valores límite y casos de uso | 3 | 10 |
-| RF-006 | CPF-06-01 al CPF-06-04 | Partición de equivalencia y transición de estados | 3 | 4 |
-| RF-007 | CPF-07-01 al CPF-07-10 | Tabla de decisión y pruebas negativas | 3 | 10 |
-| RF-008 | CPF-08-01 al CPF-08-08 | Tabla de decisión | 3 | 8 |
-| RF-009 | CPF-09-01 al CPF-09-10 | Casos de uso, partición de equivalencia y valores límite | 3 | 10 |
+| RF-005 | CPF-05-01 al CPF-05-15 | Partición de equivalencia, valores límite y casos de uso | 3 | 15 |
+| RF-006 | CPF-06-01 al CPF-06-15 | Partición de equivalencia y transición de estados | 3 | 15 |
+| RF-007 | CPF-07-01 al CPF-07-15 | Tabla de decisión y pruebas negativas | 3 | 15 |
+| RF-008 | CPF-08-01 al CPF-08-10 | Tabla de decisión | 3 | 10 |
+| RF-009 | CPF-09-01 al CPF-09-11 | Casos de uso, partición de equivalencia y valores límite | 3 | 11 |
 | RF-010 | CPF-10-01 al CPF-10-14 | Valores límite, casos de uso y pruebas negativas | 3 | 14 |
 | RF-011 | CPF-11-01 al CPF-11-12 | Casos de uso, valores límite y pruebas negativas | 3 | 12 |
-| RF-012 | CPF-12-01 al CPF-12-20 | Transición de estados, valores límite y pruebas de caso de uso | 3 | 20 |
+| RF-012 | CPF-12-01 al CPF-12-20 | Transición de estados, valores límite y casos de uso | 3 | 20 |
 | RF-013 | CPF-13-01 al CPF-13-06 | Transición de estados y casos de uso | 3 | 6 |
 | RF-014 | CPF-14-01 al CPF-14-04 | Casos de uso y partición de equivalencia | 3 | 4 |
 | RF-015 | CPF-15-01 al CPF-15-18 | Valores límite, partición de equivalencia y pruebas negativas | 3 | 18 |
@@ -1278,14 +1320,15 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | RF-018 | CPF-18-01 al CPF-18-12 | Casos de uso, transición de estados y pruebas negativas | 3 | 12 |
 | RF-019 | CPF-19-01 al CPF-19-22 | Partición de equivalencia, transición de estados y valores límite | 3 | 22 |
 | RF-020 | CPF-20-01 al CPF-20-18 | Partición de equivalencia, pruebas negativas y valores límite | 3 | 18 |
-| **TOTAL** | **CPF-01-01 al CPF-20-18** | Numeración independiente por RF | **60** | **220** |
+| RF-021 | CPF-21-01 al CPF-21-10 | Partición de equivalencia, valores límite, casos de uso y pruebas negativas | 3 | 10 |
+| **TOTAL** | **CPF-01-01 al CPF-21-10** | **Numeración independiente por RF** | **63** | **254** |
 
 ---
 
 
 ## 11. Métodos y herramientas
 
-### 10.1 Gestión y planificación
+### 11.1 Gestión y planificación
 
 - **Gestión de documentación:** GitHub Wiki.
 - **Gestión de incidencias:** GitHub Issues.
@@ -1293,11 +1336,11 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 - **Control de versiones:** Git.
 - **Evidencias:** Capturas de pantalla, comentarios en issue/PR y registros del entorno.
 
-### 10.2 Ejecución manual
+### 11.2 Ejecución manual
 
 La ejecución de los casos se realizará desde el navegador web, validando los resultados visibles en la interfaz de BookStack y, cuando sea necesario, mediante rutas directas o respuestas de API.
 
-### 10.3 Herramientas de apoyo
+### 11.3 Herramientas de apoyo
 
 | Herramienta | Uso |
 |---|---|
@@ -1313,8 +1356,8 @@ La ejecución de los casos se realizará desde el navegador web, validando los r
 
 ## 12. Conclusiones
 
-Se diseñaron **220 casos de prueba funcionales de caja negra** para BookStack, distribuidos en **20 requisitos funcionales**. La cantidad de casos responde a la amplitud real del sistema, ya que BookStack no solo contempla creación de libros, capítulos y páginas, sino también autenticación, usuarios, roles, permisos, adjuntos, imágenes, búsqueda, comentarios, exportación, importación, papelera y API REST.
+Se diseñaron **254 casos de prueba funcionales de caja negra** para BookStack, distribuidos en **21 requisitos funcionales**. El catálogo cubre autenticación, usuarios, roles, permisos, estantes, libros, capítulos, páginas, adjuntos, imágenes, búsqueda, comentarios, etiquetas, exportación, importación, papelera y API REST.
 
-El diseño mantiene trazabilidad entre requisito funcional, técnica de prueba y catálogo de casos. Esto permite que la ejecución posterior pueda realizarse por módulos, priorizando funcionalidades críticas como autenticación, permisos, páginas, archivos, exportación y API.
+La numeración modular `CPF-XX-YY` permite identificar directamente el requisito funcional asociado a cada caso y facilita agregar nuevos escenarios sin renumerar todo el catálogo.
 
-La estructura propuesta facilita documentar un informe funcional más sólido, con una base amplia de casos diseñados y una selección razonable de casos ejecutados con evidencia.
+El diseño mantiene trazabilidad entre los requisitos funcionales, las técnicas de prueba y los casos diseñados. Esto permite realizar la ejecución por módulos y priorizar funcionalidades críticas como autenticación, permisos, gestión de páginas, archivos, etiquetas, exportación y API REST.
