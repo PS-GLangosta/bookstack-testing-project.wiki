@@ -10904,7 +10904,7 @@ El informe queda preparado para registrar la ejecución de los 235casos de prueb
 
 | Métrica | Valor |
 |:---|:---|
-| Navegador utilizado | Pendiente de completar |
+| Navegador utilizado | Google Chrome y Opera |
 | Entorno de aplicación | BookStack Docker en entorno QA/local |
 | Total de casos de prueba diseñados | 246 |
 | Total de casos de prueba ejecutados | 235 |
