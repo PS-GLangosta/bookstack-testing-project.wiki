@@ -1,12 +1,12 @@
 # Diseño de Casos de Pruebas Funcionales
 
-**Hito:** 2 – Sprint 2  
+**Hito:** 2 – Sprint 3  
 **Sistema evaluado:** BookStack v26.05-dev  
 **Repositorio:** `PS-GLangosta/bookstack-testing-project`  
 **Técnica general:** Caja negra  
 **Entorno:** QA local/compartido con BookStack desplegado en Docker, PHP, Laravel y MariaDB  
-**Cantidad total de casos diseñados:** 254  
-**Versión:** 4.0 – Catálogo consolidado con numeración modular por requisito funcional  
+**Cantidad total de casos diseñados:** 246  
+**Versión:** 4.1 – Catálogo final  
 
 ---
 
@@ -32,6 +32,8 @@
 
 El propósito de este documento es definir y estructurar el diseño de casos de prueba funcionales para BookStack, con el fin de verificar que las funcionalidades principales del sistema cumplan los requisitos funcionales identificados.
 
+El catálogo evolucionó durante el proyecto: en el Hito 2 se planteó una primera versión de 30 casos funcionales y, luego de revisar los módulos reales de BookStack y ampliar la trazabilidad, en el Hito 3 se consolidaron 246 casos distribuidos entre RF-001 y RF-021.
+
 El diseño se basa en pruebas de caja negra, por lo que los casos se formulan desde el comportamiento observable del sistema: entradas, acciones del usuario, respuestas esperadas, validaciones, permisos, estados y flujos principales.
 
 Entre los objetivos específicos se incluyen:
@@ -40,7 +42,7 @@ Entre los objetivos específicos se incluyen:
 - Aplicar técnicas de diseño como partición de equivalencia, análisis de valores límite, tablas de decisión, transición de estados y casos de uso.
 - Diseñar un catálogo amplio de pruebas funcionales para cubrir módulos críticos de BookStack.
 - Mantener trazabilidad entre requisitos funcionales, técnicas de prueba y casos diseñados.
-- Facilitar la posterior ejecución manual y documentación de evidencias en el informe funcional.
+- Servir de base para la ejecución manual, el registro de resultados, las evidencias y los defectos documentados en el informe funcional.
 
 ---
 
@@ -109,13 +111,14 @@ Para iniciar la ejecución posterior de los casos diseñados se requiere:
 
 ### 4.2 Criterios de salida
 
-La fase de ejecución podrá considerarse concluida cuando:
+La fase de ejecución vinculada a este diseño se controla mediante los siguientes criterios:
 
-- Se hayan ejecutado los casos funcionales seleccionados para evidencia.
-- Se hayan registrado los resultados obtenidos.
-- Se hayan documentado los defectos encontrados.
-- Se hayan asociado las evidencias principales por módulo funcional.
-- Se haya actualizado el informe de ejecución con resumen, estados y limitaciones.
+- Los 246 casos deben mantener trazabilidad con RF-001 a RF-021.
+- Cada caso ejecutado debe registrar resultado obtenido, estado y evidencia.
+- Los casos fallidos deben asociarse con un defecto documentado.
+- Los casos bloqueados deben indicar la condición o dato de prueba faltante.
+- Los casos pendientes deben permanecer identificados para una ejecución posterior.
+- El resumen final debe diferenciar claramente casos diseñados, ejecutados, exitosos, fallidos, bloqueados y pendientes.
 
 ---
 
@@ -125,13 +128,13 @@ La fase de ejecución podrá considerarse concluida cuando:
 
 | Elemento | Descripción |
 |---|---|
-| Sistema | BookStack v24.x |
+| Sistema | BookStack v26.05-dev |
 | Despliegue | Docker |
-| Backend | PHP / Laravel |
-| Base de datos | MariaDB |
-| Navegador base | Google Chrome o Microsoft Edge |
+| Backend | PHP 8.4 / Laravel 12 |
+| Base de datos | MariaDB 11.4 |
+| Navegadores utilizados | Google Chrome y Opera (ambos basados en Chromium) |
 | Gestión de evidencias | GitHub Wiki, capturas de pantalla y comentarios en PR/issue |
-| Tipo de ejecución | Manual funcional |
+| Tipo de ejecución | Manual funcional de caja negra |
 
 ### 5.2 Datos de prueba
 
@@ -214,14 +217,14 @@ Esta convención evita que los casos dependan de una numeración global única. 
 | RF-012 | Gestión de páginas, editor y borradores | Alta | Transición de estados, valores límite y casos de uso | 20 |
 | RF-013 | Historial y revisiones de páginas | Alta | Transición de estados y casos de uso | 6 |
 | RF-014 | Plantillas de páginas | Media | Casos de uso y partición de equivalencia | 4 |
-| RF-015 | Adjuntos e imágenes | Alta | Valores límite, partición de equivalencia y pruebas negativas | 18 |
+| RF-015 | Adjuntos e imágenes | Alta | Valores límite, partición de equivalencia y pruebas negativas | 10 |
 | RF-016 | Búsqueda, filtros y selectores | Alta | Partición de equivalencia y pruebas negativas | 10 |
 | RF-017 | Comentarios, favoritos, etiquetas y seguimiento | Media | Casos de uso y partición de equivalencia | 10 |
 | RF-018 | Ordenamiento, movimiento, copia y conversión | Alta | Casos de uso, transición de estados y pruebas negativas | 12 |
 | RF-019 | Exportación, importación, papelera y restauración | Alta | Partición de equivalencia, transición de estados y valores límite | 22 |
 | RF-020 | API REST | Alta | Partición de equivalencia, pruebas negativas y valores límite | 18 |
 | RF-021 | Gestión de etiquetas de contenido | Media | Partición de equivalencia, valores límite, casos de uso y pruebas negativas | 10 |
-| **Total** |  |  |  | **254** |
+| **Total** |  |  |  | **246** |
 
 ---
 
@@ -1030,14 +1033,6 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | 8 | CPF-15-08 | Viewer intenta eliminar adjunto | Denegar acción de eliminación. | f- |
 | 9 | CPF-15-09 | Subir imagen PNG válida | Cargar imagen y mostrar miniatura. | f+ |
 | 10 | CPF-15-10 | Subir archivo no imagen desde gestor de imágenes | Rechazar por tipo de archivo inválido. | f- |
-| 11 | CPF-15-11 | Insertar imagen subida en el editor | Mostrar imagen dentro del contenido de página. | f+ |
-| 12 | CPF-15-12 | Buscar imagen en galería | Mostrar coincidencias por nombre o metadatos. | f+ |
-| 13 | CPF-15-13 | Eliminar imagen no utilizada | Retirar imagen de la galería según permisos. | f+ |
-| 14 | CPF-15-14 | Acceso directo a imagen restringida sin permiso | Denegar o bloquear visualización según control de acceso. | f- |
-| 15 | CPF-15-15 | Subir imagen con nombre duplicado | Guardar archivo sin colisionar con imagen existente. | f+ |
-| 16 | CPF-15-16 | Subir imagen vacía o corrupta | Rechazar archivo por contenido inválido. | f- |
-| 17 | CPF-15-17 | Insertar imagen y cancelar edición | No publicar referencia si los cambios no se guardan. | f- |
-| 18 | CPF-15-18 | Ver adjuntos en página solo lectura | Permitir descarga si tiene permiso de vista. | f+ |
 
 ---
 
@@ -1314,14 +1309,14 @@ El campo **External Authentication ID** se utiliza únicamente cuando BookStack 
 | RF-012 | CPF-12-01 al CPF-12-20 | Transición de estados, valores límite y casos de uso | 3 | 20 |
 | RF-013 | CPF-13-01 al CPF-13-06 | Transición de estados y casos de uso | 3 | 6 |
 | RF-014 | CPF-14-01 al CPF-14-04 | Casos de uso y partición de equivalencia | 3 | 4 |
-| RF-015 | CPF-15-01 al CPF-15-18 | Valores límite, partición de equivalencia y pruebas negativas | 3 | 18 |
+| RF-015 | CPF-15-01 al CPF-15-10 | Valores límite, partición de equivalencia y pruebas negativas | 3 | 10 |
 | RF-016 | CPF-16-01 al CPF-16-10 | Partición de equivalencia y pruebas negativas | 3 | 10 |
 | RF-017 | CPF-17-01 al CPF-17-10 | Casos de uso y partición de equivalencia | 3 | 10 |
 | RF-018 | CPF-18-01 al CPF-18-12 | Casos de uso, transición de estados y pruebas negativas | 3 | 12 |
 | RF-019 | CPF-19-01 al CPF-19-22 | Partición de equivalencia, transición de estados y valores límite | 3 | 22 |
 | RF-020 | CPF-20-01 al CPF-20-18 | Partición de equivalencia, pruebas negativas y valores límite | 3 | 18 |
 | RF-021 | CPF-21-01 al CPF-21-10 | Partición de equivalencia, valores límite, casos de uso y pruebas negativas | 3 | 10 |
-| **TOTAL** | **CPF-01-01 al CPF-21-10** | **Numeración independiente por RF** | **63** | **254** |
+| **TOTAL** | **CPF-01-01 al CPF-21-10** | **Numeración independiente por RF** | **63** | **246** |
 
 ---
 
