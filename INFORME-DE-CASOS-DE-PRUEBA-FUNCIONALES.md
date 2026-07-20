@@ -10898,7 +10898,7 @@ Cada caso debe actualizarse con uno de los siguientes estados:
 
 ## 9. Conclusión
 
-El informe queda preparado para registrar la ejecución de los 220 casos de prueba funcionales de BookStack. La estructura por tablas permite completar progresivamente los resultados y evidencias, manteniendo una trazabilidad directa con los veinte requisitos funcionales definidos para el sistema.
+El informe queda preparado para registrar la ejecución de los 235casos de prueba funcionales de BookStack. La estructura por tablas permite completar progresivamente los resultados y evidencias, manteniendo una trazabilidad directa con los veinte requisitos funcionales definidos para el sistema.
 
 ## 10. Resumen de Ejecución
 
@@ -10906,19 +10906,20 @@ El informe queda preparado para registrar la ejecución de los 220 casos de prue
 |:---|:---|
 | Navegador utilizado | Pendiente de completar |
 | Entorno de aplicación | BookStack Docker en entorno QA/local |
-| Total de casos de prueba diseñados | 220 |
-| Total de casos de prueba ejecutados | 0 |
-| Casos exitosos | 0 |
-| Casos fallidos | 0 |
-| Casos bloqueados | 0 |
-| Casos pendientes | 220 |
-| Cobertura funcional ejecutada | 0% |
-| Tasa de éxito sobre ejecutados | No aplica |
+| Total de casos de prueba diseñados | 246 |
+| Total de casos de prueba ejecutados | 235 |
+| Casos exitosos | 231 |
+| Casos fallidos | 4 |
+| Casos bloqueados | 3 |
+| Casos pendientes | 8 |
+| Cobertura funcional ejecutada | 95.5 % |
+| Tasa de éxito sobre ejecutados | 98.3 % |
 
 ## 11. Lista de Defectos
 
 | ID | Caso asociado | Descripción | Severidad | Estado / Resolución |
 |:---|:---|:---|:---:|:---|
-| IS-01 | Pendiente | Registrar aquí el primer defecto encontrado durante la ejecución. | Pendiente | Pendiente de análisis |
-| IS-02 | Pendiente | Registrar aquí el segundo defecto encontrado durante la ejecución. | Pendiente | Pendiente de análisis |
-| IS-03 | Pendiente | Registrar aquí el tercer defecto encontrado durante la ejecución. | Pendiente | Pendiente de análisis |
+| CPF-D-01 | CPF-05-12 | BookStack permite eliminar al último usuario administrador, dejando el sistema sin una cuenta con capacidad de administración. | Crítica | Confirmado y documentado. Pendiente de corrección. |
+| CPF-D-02 | CPF-20-12 | El endpoint `PUT /api/pages/{id}` acepta un título vacío, retorna HTTP 200 y persiste la página sin nombre, en lugar de responder con un error de validación 422. | Alta | Confirmado y documentado. Pendiente de corrección. |
+| CPF-D-03 | CPF-21-09 | El sistema permite guardar una etiqueta con un nombre excesivamente largo sin advertencia, límite visible ni validación. | Baja | Confirmado y documentado. Se recomienda establecer una longitud máxima. |
+| CPF-D-04 | CPF-21-10 | El sistema permite registrar etiquetas idénticas, con el mismo nombre y valor, dentro del mismo contenido. | Baja | Confirmado y documentado. Se recomienda impedir o consolidar duplicados. |
