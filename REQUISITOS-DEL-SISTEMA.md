@@ -3,10 +3,10 @@
 ## 1. Información general
 
 - **Repositorio:** `PS-GLangosta/bookstack-testing-project`
-- **Sistema evaluado:** BookStack v24.x
+- **Sistema evaluado:** BookStack v26.05-dev
 - **Tipo de sistema:** Plataforma wiki autohospedada para gestión de documentación y conocimiento
 - **Estándar de referencia:** IEEE 29148 — Requisitos de sistemas y software
-- **Versión:** 2.0 — actualización para diseño de casos de prueba funcionales
+- **Versión:** 3.0 — requisitos consolidados con el catálogo funcional vigente
 - **Enfoque:** requisitos funcionales derivados de módulos visibles del sistema, rutas funcionales, formularios, permisos, validaciones y flujos principales de usuario
 
 ---
@@ -26,7 +26,7 @@ Los requisitos descritos abarcan las funcionalidades principales de BookStack de
 El alcance incluye:
 
 - Autenticación, sesión y recuperación de contraseña.
-- Registro, invitaciones y confirmación de usuarios.
+- Alta de usuarios, invitaciones y confirmación de acceso.
 - Autenticación multifactor.
 - Administración de usuarios, roles y permisos.
 - Gestión de estantes, libros, capítulos y páginas.
@@ -54,7 +54,7 @@ No se consideran dentro del alcance principal las pruebas de rendimiento, prueba
 
 ## 5. Requisitos funcionales
 
-Los siguientes requisitos funcionales han sido organizados por módulo para permitir una trazabilidad más amplia con los casos de prueba funcionales. La separación en veinte requisitos facilita el diseño de una batería de pruebas funcionales más representativa del sistema.
+Los siguientes requisitos funcionales han sido organizados por módulo para permitir una trazabilidad más amplia con los casos de prueba funcionales. La separación en veintiún requisitos facilita el diseño de una batería de pruebas funcionales más representativa del sistema.
 
 ---
 
@@ -85,7 +85,7 @@ El sistema debe permitir que los usuarios registrados inicien sesión, cierren s
 
 ---
 
-### RF-002 — Registro, invitaciones y confirmación de usuarios
+### RF-002 — Alta de usuarios, invitaciones y confirmación de acceso
 
 **Módulo:** Registro e invitaciones  
 **Prioridad:** Media
@@ -579,6 +579,34 @@ El sistema debe permitir operaciones funcionales mediante API REST para consulta
 
 ---
 
+### RF-021 — Gestión de etiquetas de contenido
+
+**Módulo:** Etiquetas  
+**Prioridad:** Media
+
+El sistema debe permitir administrar etiquetas asociadas a estantes, libros, capítulos y páginas para clasificar y localizar contenido.
+
+> **Nota de trazabilidad:** RF-017 incluye la validación básica de agregar una etiqueta como interacción con el contenido. RF-021 amplía esta cobertura y evalúa de forma independiente el ciclo completo de gestión de etiquetas.
+
+**Subrequisitos:**
+
+- RF-021.1: El sistema debe permitir agregar etiquetas con nombre y valor al contenido autorizado.
+- RF-021.2: El sistema debe permitir guardar etiquetas solo con nombre cuando el valor sea opcional.
+- RF-021.3: El sistema debe permitir editar etiquetas existentes.
+- RF-021.4: El sistema debe permitir eliminar etiquetas sin modificar el contenido principal.
+- RF-021.5: El sistema debe permitir etiquetar estantes, libros, capítulos y páginas.
+- RF-021.6: El sistema debe permitir localizar contenido mediante etiquetas, respetando los permisos de visualización.
+- RF-021.7: El sistema debe validar longitudes extremas y duplicados exactos para conservar la consistencia de los datos.
+
+**Criterios de aceptación:**
+
+- Las etiquetas creadas o editadas persisten después de guardar el contenido.
+- Eliminar una etiqueta no elimina ni altera el recurso asociado.
+- La búsqueda por etiqueta solo muestra contenido visible para el usuario.
+- Los datos extremos o duplicados generan una validación o un comportamiento controlado.
+
+---
+
 ## 6. Requisitos no funcionales
 
 Los siguientes requisitos no funcionales se consideran como apoyo para el diseño de pruebas, aunque el documento se centra en requisitos funcionales.
@@ -616,21 +644,21 @@ Los siguientes requisitos no funcionales se consideran como apoyo para el diseñ
 
 ---
 
-## 7. Matriz de trazabilidad prevista para casos de prueba funcionales
+## 7. Matriz de trazabilidad de casos de prueba funcionales
 
-La siguiente matriz servirá como base para el diseño de casos de prueba funcionales. La cantidad estimada de casos puede ajustarse durante la elaboración del diseño, pero permite justificar una batería amplia y trazable.
+La siguiente matriz refleja el catálogo vigente de casos de prueba funcionales y mantiene la trazabilidad por requisito.
 
-| Requisito | Módulo | Cantidad estimada de CPF |
+| Requisito | Módulo | Cantidad de CPF diseñados |
 | --- | --- | ---: |
 | RF-001 | Autenticación, sesión y recuperación de contraseña | 12 |
-| RF-002 | Registro, invitaciones y confirmación de usuarios | 8 |
+| RF-002 | Alta de usuarios, invitaciones y confirmación de acceso | 8 |
 | RF-003 | Autenticación multifactor MFA | 8 |
-| RF-004 | Cuenta personal y preferencias | 4 |
-| RF-005 | Administración de usuarios | 10 |
-| RF-006 | Tokens API de usuario | 4 |
-| RF-007 | Roles y permisos globales | 10 |
-| RF-008 | Permisos sobre contenido | 8 |
-| RF-009 | Gestión de estantes | 10 |
+| RF-004 | Cuenta personal y preferencias del usuario | 4 |
+| RF-005 | Administración de usuarios | 15 |
+| RF-006 | Tokens API de usuario | 15 |
+| RF-007 | Roles y permisos globales | 15 |
+| RF-008 | Permisos sobre contenido | 10 |
+| RF-009 | Gestión de estantes | 11 |
 | RF-010 | Gestión de libros | 14 |
 | RF-011 | Gestión de capítulos | 12 |
 | RF-012 | Gestión de páginas, editor y borradores | 20 |
@@ -639,10 +667,11 @@ La siguiente matriz servirá como base para el diseño de casos de prueba funcio
 | RF-015 | Adjuntos e imágenes | 18 |
 | RF-016 | Búsqueda, filtros y selectores | 10 |
 | RF-017 | Comentarios, favoritos, etiquetas y seguimiento | 10 |
-| RF-018 | Ordenamiento, movimiento, copia y conversión | 12 |
+| RF-018 | Ordenamiento, movimiento, copia y conversión de contenido | 12 |
 | RF-019 | Exportación, importación, papelera y restauración | 22 |
 | RF-020 | API REST | 18 |
-| **Total estimado** |  | **220** |
+| RF-021 | Gestión de etiquetas de contenido | 10 |
+| **Total diseñado** |  | **254** |
 
 ---
 
@@ -663,6 +692,6 @@ Para el diseño de casos de prueba funcionales se aplicarán principalmente téc
 
 ## 9. Conclusión
 
-Los requisitos funcionales definidos representan los módulos principales de BookStack y permiten construir un diseño de pruebas funcionales más completo, trazable y defendible. La separación por veinte requisitos funcionales evita agrupar demasiadas funciones en categorías generales y facilita justificar una batería aproximada de 220 casos de prueba funcionales.
+Los requisitos funcionales definidos representan los módulos principales de BookStack y permiten construir un diseño de pruebas funcionales más completo, trazable y defendible. La separación por **21 requisitos funcionales** evita agrupar demasiadas funciones en categorías generales y mantiene trazabilidad directa con los **254 casos de prueba funcionales diseñados**.
 
-Esta estructura permite evaluar el sistema no solo desde operaciones básicas de creación, edición y eliminación, sino también desde autenticación, permisos, validaciones, archivos, revisiones, exportaciones, API REST y control de acceso sobre contenido restringido.
+Esta estructura permite evaluar el sistema no solo desde operaciones básicas de creación, edición y eliminación, sino también desde autenticación, permisos, validaciones, archivos, revisiones, etiquetas, exportaciones, API REST y control de acceso sobre contenido restringido.
