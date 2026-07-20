@@ -1,5 +1,3 @@
-![alt](url)# Informe de Casos de Prueba Funcionales del Sistema BookStack
-
 ## Índice
 - [1. Introducción](#1-introduccion)
 - [2. Propósito](#2-proposito)
