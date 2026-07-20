@@ -9562,8 +9562,8 @@ Restauramos
       <td>CPF-20-01</td>
       <td>Consultar libros mediante API con token válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9571,7 +9571,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 200 y lista JSON de libros autorizados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books con token de administrador válido. La API retornó código 200 con un arreglo "data" conteniendo los libros disponibles y el campo "total" con la cantidad total de registros.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9588,10 +9588,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-01.png" alt="cpf-20-01">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-01.
+<img width="1911" height="961" alt="20-01-01" src="https://github.com/user-attachments/assets/dce951bb-59e9-4978-a968-32b75f619b0f" />
+        
+<img width="1917" height="1012" alt="20-01-02" src="https://github.com/user-attachments/assets/3959bb11-7ff2-452a-b43d-9a86e8abab3d" />
       </td>
     </tr>
   </tbody>
@@ -9614,8 +9613,8 @@ Restauramos
       <td>CPF-20-02</td>
       <td>Consultar API sin token</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9623,7 +9622,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 401 no autenticado.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books sin incluir el header Authorization. La API rechazó la solicitud retornando código 401, confirmando que el endpoint exige autenticación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9640,10 +9639,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-02.png" alt="cpf-20-02">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-02.
+        <img width="1917" height="1010" alt="20-02" src="https://github.com/user-attachments/assets/2facf9fa-fc80-481f-906a-747ec5e5e6a0" />
       </td>
     </tr>
   </tbody>
@@ -9666,8 +9662,8 @@ Restauramos
       <td>CPF-20-03</td>
       <td>Consultar API con token inválido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9675,7 +9671,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 401 o error de autenticación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books enviando un token con secret incorrecto. La API respondió con código 401 y mensaje "The secret provided for the given used API token is incorrect", confirmando el rechazo de credenciales inválidas.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9692,10 +9688,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-03.png" alt="cpf-20-03">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-03.
+       <img width="1917" height="1017" alt="20-03" src="https://github.com/user-attachments/assets/598b83a1-a5e5-475d-bb3b-d79240f1327e" />
       </td>
     </tr>
   </tbody>
@@ -9718,8 +9711,8 @@ Restauramos
       <td>CPF-20-04</td>
       <td>Crear libro por API con JSON válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9727,7 +9720,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Crear recurso y retornar respuesta JSON de éxito.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó POST /api/books con body {"name": "Libro de pruebas API"} en formato JSON y token válido. El recurso se creó correctamente y la API retornó el objeto del libro con su ID asignado.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9744,10 +9737,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-04.png" alt="cpf-20-04">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-04.
+<img width="1917" height="1010" alt="20-04" src="https://github.com/user-attachments/assets/588b1596-0ad8-4c19-ac5f-d5e515e7cfc8" />
+        
+<img width="1917" height="955" alt="20-04-02" src="https://github.com/user-attachments/assets/c52a7dbe-70f8-451c-ac19-89fec14aa5c7" />
       </td>
     </tr>
   </tbody>
@@ -9770,8 +9762,8 @@ Restauramos
       <td>CPF-20-05</td>
       <td>Crear libro por API sin campo obligatorio</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9779,7 +9771,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar error de validación 422 o equivalente.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó POST /api/books omitiendo el campo "name". La API retornó código 422 con el mensaje "The name field is required.", confirmando la validación correcta del campo obligatorio.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9796,10 +9788,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-05.png" alt="cpf-20-05">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-05.
+        <img width="1917" height="1025" alt="20-05" src="https://github.com/user-attachments/assets/2a78cfb5-f2f2-4baf-b070-3d07e7505ed5" />
       </td>
     </tr>
   </tbody>
@@ -9822,8 +9811,8 @@ Restauramos
       <td>CPF-20-06</td>
       <td>Consultar recurso inexistente por API</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9831,7 +9820,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 404 sin error interno.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books/9999999 (ID inexistente) con token válido. La API retornó código 404 con mensaje "The requested resource could not be found.", sin exponer trazas de error interno.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9848,10 +9837,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-06.png" alt="cpf-20-06">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-06.
+        <img width="1917" height="1018" alt="20-06" src="https://github.com/user-attachments/assets/8f576c54-b009-4bb6-8476-af3314892daa" />
       </td>
     </tr>
   </tbody>
@@ -9874,8 +9860,8 @@ Restauramos
       <td>CPF-20-07</td>
       <td>Actualizar libro por API con datos válidos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9883,7 +9869,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Modificar recurso y retornar datos actualizados.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó PUT /api/books/{id} sobre un libro existente con datos válidos en el body. La API modificó el recurso correctamente y retornó el objeto actualizado con el campo "updated_at" reflejando el cambio.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9900,10 +9886,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-07.png" alt="cpf-20-07">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-07.
+        <img width="1917" height="1015" alt="20-07" src="https://github.com/user-attachments/assets/5ce0c5d0-1cb5-4877-b7b0-0fac5f7a67d3" />
       </td>
     </tr>
   </tbody>
@@ -9926,8 +9909,8 @@ Restauramos
       <td>CPF-20-08</td>
       <td>Eliminar libro por API con permiso válido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9935,7 +9918,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Eliminar recurso y retornar 204 o respuesta esperada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó DELETE /api/books/{id} con token de usuario con permisos de administrador sobre un libro existente. La API eliminó el recurso correctamente y confirmó la operación.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -9952,10 +9935,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-08.png" alt="cpf-20-08">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-08.
+<img width="1917" height="985" alt="20-08-01" src="https://github.com/user-attachments/assets/3592fd78-f45a-4c6d-8703-5d9ead49cc83" />
+        
+<img width="1917" height="947" alt="20-08-02" src="https://github.com/user-attachments/assets/1aa1d116-064e-47b1-8360-3fe6d3f8f9e0" />
       </td>
     </tr>
   </tbody>
@@ -9978,8 +9960,8 @@ Restauramos
       <td>CPF-20-09</td>
       <td>Usuario Viewer intenta eliminar por API</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -9987,7 +9969,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 403 por permisos insuficientes.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó DELETE /api/books/363 utilizando el token de un usuario con rol Viewer (sin permisos de eliminación). La API respondió con código 403 y mensaje "You do not have permission to perform the requested action.", confirmando que se deniega correctamente la acción por permisos insuficientes.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10004,10 +9986,11 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-09.png" alt="cpf-20-09">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-09.
+<img width="1917" height="961" alt="20-09-01" src="https://github.com/user-attachments/assets/1a37a8ea-35e4-4bbe-af46-31166297e3cd" />
+
+<img width="1917" height="957" alt="20-09-02" src="https://github.com/user-attachments/assets/13bca8b2-e50e-48d2-8667-89e385cfb986" />
+        
+<img width="1917" height="1015" alt="20-09-03" src="https://github.com/user-attachments/assets/e15dd639-0eb7-48df-a623-6cc1d857d08a" />
       </td>
     </tr>
   </tbody>
@@ -10030,8 +10013,8 @@ Restauramos
       <td>CPF-20-10</td>
       <td>Listar páginas por API respetando permisos</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10039,7 +10022,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">No incluir páginas privadas no autorizadas.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/pages con el count limitado para evitar timeout por el volumen de datos del entorno de pruebas. Tras habilitar el permiso "Access system API" en el rol correspondiente, la consulta retornó únicamente las páginas visibles según los permisos del usuario autenticado, sin incluir contenido privado no autorizado. Se detectó adicionalmente que la consulta sin paginación (GET /api/pages sin parámetros) excede el tiempo máximo de ejecución del servidor.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10056,10 +10039,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-10.png" alt="cpf-20-10">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-10.
+        <img width="1917" height="1021" alt="20-10" src="https://github.com/user-attachments/assets/01bd7f11-2459-4c44-aa6f-4a82267f8a11" />
       </td>
     </tr>
   </tbody>
@@ -10082,8 +10062,8 @@ Restauramos
       <td>CPF-20-11</td>
       <td>Crear página por API en libro autorizado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10091,7 +10071,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Crear página y mostrarla en interfaz web.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó POST /api/pages con book_id de un libro existente (ID 363) y contenido en formato markdown, usando token de administrador. La página se creó correctamente (ID 364) y se verificó su visualización en la interfaz web dentro del libro correspondiente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10108,10 +10088,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-11.png" alt="cpf-20-11">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-11.
+<img width="1917" height="1012" alt="20-11-01" src="https://github.com/user-attachments/assets/e98186ac-10db-49a8-8f7c-ec7db767017f" />
+
+        <img width="1917" height="963" alt="20-11-02" src="https://github.com/user-attachments/assets/4466e4f8-023f-43e1-a285-1b4935d4cf54" />
       </td>
     </tr>
   </tbody>
@@ -10134,8 +10113,8 @@ Restauramos
       <td>CPF-20-12</td>
       <td>Actualizar página por API con título vacío</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Fallido</td>
+      <td>Sí — ver detalle</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10143,7 +10122,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar error de validación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó PUT /api/pages/364 con body {"name": ""} usando token de administrador. La API aceptó la actualización, retornando código 200 y persistiendo el título vacío en la página (campo "name": "" en la respuesta), en lugar de retornar un error de validación 422. Esto expone que el endpoint PUT /api/pages/{id} no valida server-side que el campo "name" sea obligatorio, permitiendo guardar páginas sin título vía API.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10160,10 +10139,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-12.png" alt="cpf-20-12">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-12.
+        
+<img width="1917" height="1017" alt="20-12-01" src="https://github.com/user-attachments/assets/7108d6d5-5782-4455-b232-17c8f2e16184" />
+<img width="1917" height="946" alt="20-12-02" src="https://github.com/user-attachments/assets/695b996a-4a27-4186-aeac-08ab69ca4de2" />
       </td>
     </tr>
   </tbody>
@@ -10186,8 +10164,8 @@ Restauramos
       <td>CPF-20-13</td>
       <td>Enviar JSON mal formado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10195,7 +10173,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar error controlado sin excepción 500.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se intentaron múltiples variantes de JSON malformado desde Postman y línea de comandos (curl). En todos los casos las herramientas de prueba normalizaron el body antes de enviarlo, por lo que el servidor consistentemente respondió 422 con validación de campo faltante en lugar de recibir un payload verdaderamente corrupto a nivel de bytes. No se observó ningún error 500 ni traza interna expuesta en ninguna de las pruebas realizadas, cumpliendo el criterio principal del caso. Nota: no se logró generar una petición con JSON estructuralmente inválido a nivel de bytes crudos debido a limitaciones de las herramientas disponibles (Postman/curl normalizan el body); se recomienda para una futura iteración usar un socket TCP crudo o una librería HTTP de bajo nivel.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10212,10 +10190,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-13.png" alt="cpf-20-13">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-13.
+        <img width="1917" height="1016" alt="20-13" src="https://github.com/user-attachments/assets/010227bf-59fa-4b3f-8a62-d73226f9697a" />
       </td>
     </tr>
   </tbody>
@@ -10238,8 +10213,8 @@ Restauramos
       <td>CPF-20-14</td>
       <td>Verificar formato JSON de respuesta exitosa</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10247,7 +10222,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar cabecera y estructura JSON esperada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books?count=5 con token válido. La respuesta incluyó la cabecera Content-Type: application/json y una estructura JSON consistente con la documentación de la API, compuesta por un arreglo "data" con los objetos de libro y el campo "total" indicando el número total de registros disponibles.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10264,10 +10239,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-14.png" alt="cpf-20-14">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-14.
+        <img width="1917" height="1020" alt="20-14" src="https://github.com/user-attachments/assets/911f8b63-b99d-44cf-a8e7-1878149fe297" />
       </td>
     </tr>
   </tbody>
@@ -10290,8 +10262,8 @@ Restauramos
       <td>CPF-20-15</td>
       <td>Paginar resultados de API</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10299,7 +10271,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar metadatos o enlaces de paginación según implementación.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó GET /api/books?count=5 y posteriormente GET /api/books?count=5&offset=5. La primera petición retornó 5 registros y la segunda retornó los 4 registros restantes, sin solapamiento entre ambas páginas. El campo "total" se mantuvo constante en 9 en ambas respuestas, confirmando que la paginación mediante los parámetros count y offset funciona correctamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10316,10 +10288,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-15.png" alt="cpf-20-15">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-15.
+        <img width="1917" height="1015" alt="20-15" src="https://github.com/user-attachments/assets/764bebde-9e13-4beb-bb34-7bb969165909" />
       </td>
     </tr>
   </tbody>
@@ -10342,8 +10311,8 @@ Restauramos
       <td>CPF-20-16</td>
       <td>Usar token revocado</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10351,7 +10320,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Rechazar solicitud como no autorizada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se eliminó un token de API existente desde el perfil del usuario y posteriormente se intentó realizar una solicitud GET /api/books utilizando ese mismo token. La API respondió con código 401 y mensaje "No matching API token was found for the provided authorization token", confirmando que el token revocado deja de ser válido inmediatamente.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10368,10 +10337,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-16.png" alt="cpf-20-16">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-16.
+<img width="1917" height="941" alt="20-16-01" src="https://github.com/user-attachments/assets/cb365e81-3263-495a-80fb-59c92f9343c9" />
+
+        <img width="1917" height="1020" alt="20-16-02" src="https://github.com/user-attachments/assets/a6ceb772-612d-4112-a9b9-781357fc6584" />
       </td>
     </tr>
   </tbody>
@@ -10394,8 +10362,8 @@ Restauramos
       <td>CPF-20-17</td>
       <td>Usar método HTTP no permitido</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10403,7 +10371,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Retornar 405 o respuesta controlada.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó una solicitud PATCH sobre la ruta /api/books, método no soportado por ese endpoint. La API respondió con código 405 e indicó los métodos permitidos para esa ruta, sin generar error interno.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10420,10 +10388,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-17.png" alt="cpf-20-17">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-17.
+        <img width="1917" height="1007" alt="20-17" src="https://github.com/user-attachments/assets/6321d8e1-8341-4254-b9a5-2faaa1bfd3ce" />
       </td>
     </tr>
   </tbody>
@@ -10446,8 +10411,8 @@ Restauramos
       <td>CPF-20-18</td>
       <td>Crear adjunto o recurso relacionado por API cuando aplique</td>
       <td>Manual</td>
-      <td>Pendiente</td>
-      <td>Por evaluar</td>
+      <td>Exitoso</td>
+      <td>Ninguno</td>
     </tr>
     <tr>
       <th colspan="2">Resultado esperado</th>
@@ -10455,7 +10420,7 @@ Restauramos
     </tr>
     <tr>
       <td colspan="2">Registrar recurso y asociarlo correctamente al contenido.</td>
-      <td colspan="3">Pendiente de ejecución. Reemplazar este texto por el comportamiento observado durante la prueba.</td>
+      <td colspan="3">Se ejecutó POST /api/attachments con un adjunto tipo enlace (link) asociado a la página con ID 364, usando token de administrador. La API creó el adjunto correctamente (ID 2, external: true) y lo asoció al campo "uploaded_to" correspondiente a la página indicada.</td>
     </tr>
     <tr>
       <th colspan="2">Requisito vinculado</th>
@@ -10472,10 +10437,9 @@ Restauramos
     </tr>
     <tr>
       <td colspan="5">
-        <!-- Reemplazar la ruta por la captura real cuando se ejecute el caso. -->
-        <img src="images/functional-tests/run/bookstack/cpf-20-18.png" alt="cpf-20-18">
-        <br>
-        Pendiente de adjuntar captura o enlace de evidencia para CPF-20-18.
+        <img width="1917" height="1020" alt="20-18-01" src="https://github.com/user-attachments/assets/f00fe5e3-0675-4539-8462-a6f089c656db" />
+<img width="1917" height="962" alt="20-18-02" src="https://github.com/user-attachments/assets/b66a4ce1-e81a-4510-a5c6-d09a7d1009c7" />
+
       </td>
     </tr>
   </tbody>
