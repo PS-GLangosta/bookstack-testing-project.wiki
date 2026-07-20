@@ -1351,7 +1351,7 @@ La ejecución de los casos se realizará desde el navegador web, validando los r
 
 ## 12. Conclusiones
 
-Se diseñaron **254 casos de prueba funcionales de caja negra** para BookStack, distribuidos en **21 requisitos funcionales**. El catálogo cubre autenticación, usuarios, roles, permisos, estantes, libros, capítulos, páginas, adjuntos, imágenes, búsqueda, comentarios, etiquetas, exportación, importación, papelera y API REST.
+Se diseñaron **246 casos de prueba funcionales de caja negra** para BookStack, distribuidos en **21 requisitos funcionales**. El catálogo cubre autenticación, usuarios, roles, permisos, estantes, libros, capítulos, páginas, adjuntos, imágenes, búsqueda, comentarios, etiquetas, exportación, importación, papelera y API REST.
 
 La numeración modular `CPF-XX-YY` permite identificar directamente el requisito funcional asociado a cada caso y facilita agregar nuevos escenarios sin renumerar todo el catálogo.
 
