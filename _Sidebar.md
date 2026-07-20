@@ -1,6 +1,6 @@
 ## GENERAL
 
-* \[\[HOME\]\]  
+* \[\[INDICE\]\]  
 * \[\[REQUISITOS DEL SISTEMA\]\]
 
 ## Pruebas Unitarias
